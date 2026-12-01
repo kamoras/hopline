@@ -3,7 +3,7 @@
 import { useMemo } from "react";
 import useSWR from "swr";
 import type { BoardLink } from "@/domain/board";
-import { formatBbox, snapBbox } from "@/lib/bbox";
+import { fitToQuestion, formatBbox, snapBbox } from "@/lib/bbox";
 import type { WorldView } from "@/lib/world";
 
 const getJson = (url: string): Promise<BoardLink[]> => fetch(url).then((r) => (r.ok ? (r.json() as Promise<BoardLink[]>) : []));
@@ -14,7 +14,8 @@ const getJson = (url: string): Promise<BoardLink[]> => fetch(url).then((r) => (r
  * so moving back never has to ask again.
  */
 export function useBoards(initial: readonly BoardLink[], view: WorldView | undefined, linked?: { mode: string; regionId: string }): BoardLink[] {
-  const box = view ? formatBbox(snapBbox(view.bbox, 1)) : undefined;
+  // The server answers for areas up to 40 degrees a side; a wider view asks about the part of it around its centre.
+  const box = view ? formatBbox(fitToQuestion(snapBbox(fitToQuestion(view.bbox, 40), 1), 40)) : undefined;
   const seen = useSWR(box ? `/api/boards?bbox=${box}` : null, getJson, { keepPreviousData: true, revalidateOnFocus: false });
   const one = useSWR(linked ? `/api/boards?board=${linked.mode}/${linked.regionId}` : null, getJson, { revalidateOnFocus: false });
   return useMemo(() => {

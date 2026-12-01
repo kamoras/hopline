@@ -644,7 +644,8 @@ export default function TripMap({ region, trips, places, lines, fitLinesKey, fit
     const visible = () => {
       const b = map.getBounds();
       const [dw, dh] = [(b.getEast() - b.getWest()) * VIEW_MARGIN, (b.getNorth() - b.getSouth()) * VIEW_MARGIN];
-      return new LngLatBounds([b.getWest() - dw, b.getSouth() - dh], [b.getEast() + dw, b.getNorth() + dh]);
+      // Zoomed far out the view reaches past the poles, and a latitude beyond them is an error: keep the padding on the map.
+      return new LngLatBounds([b.getWest() - dw, Math.max(-90, b.getSouth() - dh)], [b.getEast() + dw, Math.min(90, b.getNorth() + dh)]);
     };
 
     const draw = () => {

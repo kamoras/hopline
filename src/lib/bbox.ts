@@ -17,6 +17,24 @@ export function parseBbox(raw: string | null | undefined, maxSpanDeg = MAX_BBOX_
 export const inBBox = ([w, s, e, n]: BBox, lat: number, lon: number) => lon >= w && lon <= e && lat >= s && lat <= n;
 
 /**
+ * What to ask the server about for a view that may be bigger than the world or than a question can be: the part of it on the
+ * map (a zoomed-out view reaches past the poles and the date line), shrunk about its centre to at most `maxSpanDeg` a side.
+ */
+export function fitToQuestion([w, s, e, n]: BBox, maxSpanDeg: number): BBox {
+  const lo = (v: number, min: number) => Math.max(min, v);
+  const hi = (v: number, max: number) => Math.min(max, v);
+  const [cw, cs, ce, cn] = [lo(w, -180), lo(s, -90), hi(e, 180), hi(n, 90)];
+  const shrink = (a: number, b: number, min: number, max: number): [number, number] => {
+    if (b - a <= maxSpanDeg) return [a, b];
+    const mid = Math.min(max - maxSpanDeg / 2, Math.max(min + maxSpanDeg / 2, (a + b) / 2));
+    return [mid - maxSpanDeg / 2, mid + maxSpanDeg / 2];
+  };
+  const [w2, e2] = shrink(cw, ce, -180, 180);
+  const [s2, n2] = shrink(cs, cn, -90, 90);
+  return [w2, s2, e2, n2];
+}
+
+/**
  * Rounds a rectangle outward to a grid, so the many slightly different views of a pan share a few cacheable
  * requests (and the edges come with a margin).
  */
