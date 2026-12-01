@@ -29,8 +29,11 @@ describe("lean trips (what the map polls)", () => {
     for (const mode of ["bus", "subway", "ferry"] as const) expect(leanTrip(trip(mode)).stops).toEqual([]);
   });
 
-  it("keeps a flight's first stop, the airport the map points at", () => {
-    expect(leanTrip(trip("flights")).stops.map((s) => s.id)).toEqual(["A"]);
+  it("keeps the airport a flight is bound for, and leaves the aircraft details for the drawer", () => {
+    const flight = { ...trip("flights"), flight: { registration: "N1", eta: 5 } };
+    const lean = leanTrip(flight);
+    expect(lean.stops.map((s) => s.id)).toEqual(["C"]);
+    expect(lean.flight).toBeUndefined();
   });
 
   it("drops a departure that only repeats the arrival, and keeps one that differs (a stop where it waits)", () => {

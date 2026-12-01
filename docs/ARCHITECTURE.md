@@ -129,8 +129,8 @@ normalized name), `searchTrips` (number, station, route),
   airports, with live aircraft on the map. `providers/adsb` reads adsb.lol's ADS-B feed (two overlapping 250-nautical-mile circles that
   together cover Maine to Virginia and Pittsburgh, merged by aircraft and shared by trips and arrivals for 8 seconds, so the
   community API is asked about every 8 seconds however many people look; 29 airports in `adsb/airports.ts`) and the FAA's airport status. ADS-B carries no route or
-  schedule, so no lateness is claimed (delay status is "unknown", `reportsDelay: false`) and a flight's destination
-  is only known when it is descending into a covered airport; `classify` infers arriving, departing or
+  schedule, so no lateness is claimed (delay status is "unknown", `reportsDelay: false`); its destination comes from its
+  route (below), or, without one, from the covered airport it is descending into; `classify` infers arriving, departing or
   overflying from altitude, climb rate and heading, and refuses an airport the plane is too high to land at
   (about 350 ft per nautical mile). Each plane gets a short motion leg along its heading, from when the aircraft
   actually reported, so it glides between the ten-second refreshes like a train. FAA delays, ground stops and
@@ -321,7 +321,13 @@ no longer exist. The home page is all there is, with a plain list of the places 
   kept six hours, a callsign with no route remembered as such, up to 150 new lookups per refresh, so one refresh names nearly the whole
   sky). The route gives both ends: the one its track points at is the destination (`Trip.destinationAt`, so the map
   can point toward an airport off the board, like Orlando); the heading line is cut off 120 miles out, a direction
-  to look rather than a path across the country, and the other end is where it came from ("from Reykjavík (KEF)" in its drawer). Private and charter flights (NetJets and the like) have no published route, so they show neither. On the living model trains, metros and buses leave a short wake in their own color (about 30 s,
+  to look rather than a path across the country, and the other end is where it came from ("from Reykjavík (KEF)" in its drawer).
+  Each flight carries `Trip.flight` (only in its drawer's detail, not the map's polls): the route's two airports wherever they
+  are, miles flown and to go, an estimated arrival (`estimateArrival`: great-circle distance at the current ground speed, plus
+  four minutes for the approach while still cruising; not timed when the plane is not pointed at the route's far end, a sign of a
+  stale route), and what the aircraft reports: type (named from `adsb/aircraft-types.ts`), tail number, vertical rate, the
+  autopilot's altitude, airspeed and Mach, wind, outside temperature, squawk and any declared emergency. An airport's arrivals
+  list every flight bound for it within the hour by its route, not only those already descending into it. Private and charter flights (NetJets and the like) have no published route, so they show neither. On the living model trains, metros and buses leave a short wake in their own color (about 30 s,
   from zoom 9, rebuilt once per step rather than every frame, never for vehicles inside a counted stack). Planes are drawn 1.5x larger with a soft halo so they stay
   findable on any basemap.
 - **Dark mode is a real dark basemap** (OpenFreeMap `dark`), not an inverted light one, so our own colors (white

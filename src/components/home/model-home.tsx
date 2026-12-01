@@ -117,7 +117,12 @@ export function ModelHome({
       },
     [routeFollowed],
   );
-  const world = useWorld(boards, view, modes, routeFocus);
+  // The open vehicle (or the one a shared link asks for) keeps its board loaded at any zoom.
+  const [known, setKnown] = useState<{ trip: Trip; board: BoardLink }>();
+  const [opened, setOpened] = useState(false);
+  const linkedTrip = initial?.kind === "trip" ? initial : undefined;
+  const held = drawn?.kind === "trip" ? (known?.board ?? linkedTrip) : !opened ? linkedTrip : undefined;
+  const world = useWorld(boards, view, modes, routeFocus, held);
   const now = useNow(0);
   const wide = useMediaQuery("(min-width: 1024px)");
   const { pinned, toggle: togglePin } = usePinned();
@@ -228,7 +233,6 @@ export function ModelHome({
   const onFollowEnd = useCallback(() => setFollowing(false), []);
 
   // The vehicle in the drawer. If it leaves the feed (its run ended), the drawer keeps what it last knew.
-  const [known, setKnown] = useState<{ trip: Trip; board: BoardLink }>();
   const live =
     drawn?.kind === "trip"
       ? world.trips.find((t) => t.id === drawn.id)
@@ -241,7 +245,6 @@ export function ModelHome({
 
   // Open what a shared link asked for, once what it points at has loaded. If it is gone (a trip that has ended), the
   // map simply starts at its board.
-  const [opened, setOpened] = useState(false);
   if (!opened && initial?.kind === "trip") {
     const t = world.trips.find((x) => pinKey(x) === initial.key);
     if (t) {

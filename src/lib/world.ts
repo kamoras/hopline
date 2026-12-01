@@ -28,10 +28,14 @@ export interface RouteFocus {
 
 const sameBoard = (a: Pick<BoardLink, "mode" | "regionId">, b: Pick<BoardLink, "mode" | "regionId">) => a.mode === b.mode && a.regionId === b.regionId;
 
-/** The boards that are in view and close enough to be shown, for the modes that are switched on (and a followed route's board, always). */
-export function activeBoards(boards: readonly BoardLink[], view: WorldView | undefined, modes: ReadonlySet<Mode>, focus?: RouteFocus): BoardLink[] {
+/**
+ * The boards that are in view and close enough to be shown, for the modes that are switched on; a followed route's board, and
+ * the board of the vehicle that is open (or that a shared link asks for), always: a flight's drawer must not lose its flight
+ * because the map is zoomed out past where flights are drawn.
+ */
+export function activeBoards(boards: readonly BoardLink[], view: WorldView | undefined, modes: ReadonlySet<Mode>, focus?: RouteFocus, held?: Pick<BoardLink, "mode" | "regionId">): BoardLink[] {
   if (!view) return [];
-  return boards.filter((b) => (focus && sameBoard(b, focus.board)) || (modes.has(b.mode) && view.zoom >= MODE_MIN_ZOOM[b.mode] && intersects(view.bbox, b.bounds)));
+  return boards.filter((b) => (focus && sameBoard(b, focus.board)) || (held && sameBoard(b, held)) || (modes.has(b.mode) && view.zoom >= MODE_MIN_ZOOM[b.mode] && intersects(view.bbox, b.bounds)));
 }
 
 /** What to ask the server for one active board: its trips, track and stations (a big network by area only). */

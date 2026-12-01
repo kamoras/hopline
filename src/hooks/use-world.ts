@@ -42,8 +42,13 @@ export interface World {
  * Every board in view, merged into one model of transit: its trips (live), track and stations. Boards that are
  * out of view, too far away to read, or switched off are not fetched at all.
  */
-export function useWorld(allBoards: readonly BoardLink[], view: WorldView | undefined, modes: ReadonlySet<Mode>, focus?: RouteFocus): World {
-  const boards = useMemo(() => activeBoards(allBoards, view, modes, focus), [allBoards, view, modes, focus]);
+export function useWorld(allBoards: readonly BoardLink[], view: WorldView | undefined, modes: ReadonlySet<Mode>, focus?: RouteFocus, held?: Pick<BoardLink, "mode" | "regionId">): World {
+  const heldMode = held?.mode;
+  const heldRegion = held?.regionId;
+  const boards = useMemo(
+    () => activeBoards(allBoards, view, modes, focus, heldMode && heldRegion ? { mode: heldMode, regionId: heldRegion } : undefined),
+    [allBoards, view, modes, focus, heldMode, heldRegion],
+  );
   const requests = useMemo(() => (view ? boards.map((b) => requestsFor(b, view, focus && sameBoard(b, focus.board) ? focus.route : undefined)) : []), [boards, view, focus]);
 
   const tripData = useAll<Snapshot>(requests.map((r) => r.trips), REFRESH_MS);

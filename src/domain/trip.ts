@@ -59,6 +59,50 @@ export interface DelayReason {
   text: string;
 }
 
+/** An airport at one end of a flight, wherever it is (not only the ones on the map). */
+export interface FlightAirport {
+  /** IATA code, e.g. "LAX". */
+  code: string;
+  name: string;
+  city: string;
+  lat: number;
+  lon: number;
+}
+
+/**
+ * What an aircraft says about itself (ADS-B) and where it is going (its route, looked up by callsign). Everything is
+ * optional: aircraft report different subsets. The arrival time is worked out from distance and speed, never a schedule.
+ */
+export interface FlightInfo {
+  airline?: string;
+  /** Tail number, e.g. "N9002W". */
+  registration?: string;
+  /** ICAO type designator, e.g. "B38M", and what it is ("Boeing 737 MAX 8"). */
+  aircraftType?: string;
+  aircraftName?: string;
+  from?: FlightAirport;
+  to?: FlightAirport;
+  /** Great-circle miles still to fly, and of the whole route. */
+  distanceLeftMi?: number;
+  distanceTotalMi?: number;
+  /** Estimated arrival at `to`, epoch ms (distance at the current speed, plus time for the approach). */
+  eta?: number;
+  groundSpeedKt?: number;
+  /** Feet per minute; positive is climbing. */
+  verticalRateFpm?: number;
+  /** The altitude the crew has set the autopilot to. */
+  selectedAltitudeFt?: number;
+  mach?: number;
+  trueAirspeedKt?: number;
+  /** Wind at the aircraft: the direction it blows from, and its speed. */
+  windFromDeg?: number;
+  windKt?: number;
+  outsideTempC?: number;
+  squawk?: string;
+  /** Set only when the aircraft declares one ("general", "lifeguard", "minfuel", "nordo", "unlawful", "downed"). */
+  emergency?: string;
+}
+
 export interface Trip {
   /** Globally unique and stable across refreshes: `${operatorId}:${tripKey}`. */
   id: string;
@@ -88,6 +132,8 @@ export interface Trip {
   nextStop?: StopCall;
   /** Epoch ms of the provider's last observation of this trip. */
   updatedAt: number;
+  /** Flights only: the aircraft and its route (sent with one trip's detail, not in the map's polls). */
+  flight?: FlightInfo;
 }
 
 /** Credit a data source asks for, shown wherever its data is shown. */

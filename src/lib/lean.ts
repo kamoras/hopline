@@ -7,8 +7,8 @@ import type { StopCall, Trip } from "@/domain/trip";
  * out, and a vehicle's stops are fetched (`/api/trip`) only for the one whose drawer is open.
  *
  * Trains keep the stops that are still ahead, because "A to B", saved commutes and a station's trains are answered from
- * them in the browser; the stops already behind are what the drawer's timeline adds back. Flights keep their first stop
- * (the airport they are descending into), which the map points at.
+ * them in the browser; the stops already behind are what the drawer's timeline adds back. Flights keep the airport they are
+ * bound for (with its estimated arrival); the aircraft details (`flight`) come with the open drawer only.
  */
 export function leanTrip(trip: Trip, mode: Mode = trip.mode): Trip {
   const base: Trip = {
@@ -26,7 +26,7 @@ export function leanTrip(trip: Trip, mode: Mode = trip.mode): Trip {
     destinationAt: trip.destinationAt && { lat: round(trip.destinationAt.lat, 4), lon: round(trip.destinationAt.lon, 4) },
   };
   if (mode === "rail") return { ...base, stops: trip.stops.filter((s) => s.state !== "departed").map(leanStop) };
-  if (mode === "flights") return { ...base, stops: trip.stops.slice(0, 1).map(leanStop) };
+  if (mode === "flights") return { ...base, flight: undefined, stops: trip.stops.filter((s) => s.state !== "departed").slice(0, 1).map(leanStop) };
   return { ...base, stops: [] };
 }
 
