@@ -123,3 +123,51 @@ describe("FAA airport status", () => {
     expect(by.PHL).toMatchObject({ state: "good", alerts: [] });
   });
 });
+
+describe("flights bound anywhere", () => {
+  it("times the arrival at the far end of its route, even an airport the map does not cover, with the aircraft's details", async () => {
+    const { seedRoute, clearRoutes } = await import("@/providers/adsb/routes");
+    clearRoutes();
+    const atl = { iata: "ATL", name: "Hartsfield Jackson Atlanta International Airport", city: "Atlanta", lat: 33.6367, lon: -84.4281 };
+    const bos = { iata: "BOS", name: "Boston Logan International Airport", city: "Boston", lat: 42.3656, lon: -71.0096 };
+    seedRoute("DAL1283", [bos, atl], NOW);
+    // Over New Jersey, cruising southwest toward Atlanta at 450 knots.
+    const cruising: Aircraft = { ...base, lat: 40.0, lon: -75.0, track: 230, alt_baro: 36000, baro_rate: 0, gs: 450, r: "N123DL", squawk: "2241", mach: 0.78, emergency: "none" };
+    const [trip] = build([cruising]);
+    expect(trip!.destination).toBe("Atlanta (ATL)");
+    expect(trip!.origin).toBe("Boston (BOS)");
+    expect(trip!.stops.map((s) => [s.id, s.state])).toEqual([["BOS", "departed"], ["ATL", "upcoming"]]);
+    const f = trip!.flight!;
+    expect(f).toMatchObject({ registration: "N123DL", aircraftType: "B712", aircraftName: "Boeing 717", airline: "Delta", squawk: "2241", mach: 0.78, groundSpeedKt: 450 });
+    expect(f.emergency).toBeUndefined();
+    expect(f.to?.code).toBe("ATL");
+    // About 680 statute miles (590 nm) left: about 79 minutes at 450 knots, plus 4 for the approach.
+    expect(f.distanceLeftMi).toBeGreaterThan(650);
+    expect(f.distanceLeftMi).toBeLessThan(710);
+    const minutes = (f.eta! - NOW) / 60_000;
+    expect(minutes).toBeGreaterThan(78);
+    expect(minutes).toBeLessThan(88);
+    expect(trip!.stops[1]!.arrival).toBe(f.eta);
+    clearRoutes();
+  });
+
+  it("does not time an arrival the plane is flying away from (a stale route)", async () => {
+    const { seedRoute, clearRoutes } = await import("@/providers/adsb/routes");
+    clearRoutes();
+    seedRoute("DAL1283", [{ iata: "ATL", name: "ATL", city: "Atlanta", lat: 33.6, lon: -84.4 }, { iata: "MIA", name: "MIA", city: "Miami", lat: 25.8, lon: -80.3 }], NOW);
+    const [trip] = build([{ ...base, lat: 40.0, lon: -75.0, track: 10, alt_baro: 36000, baro_rate: 0, gs: 450 }]);
+    expect(trip!.flight!.eta).toBeUndefined();
+    clearRoutes();
+  });
+
+  it("lists a flight from anywhere at the airport it is bound for, once it is due within the hour", async () => {
+    const { seedRoute, clearRoutes } = await import("@/providers/adsb/routes");
+    clearRoutes();
+    seedRoute("UAL12", [{ iata: "ORD", name: "O'Hare", city: "Chicago", lat: 41.97, lon: -87.9 }, { iata: "JFK", name: "JFK", city: "New York", lat: jfk.lat, lon: jfk.lon }], NOW);
+    // 200 nm west of JFK, cruising east: about half an hour out, too high to be "descending into" it yet.
+    const ac: Aircraft = { ...base, flight: "UAL12", lat: 40.64, lon: -73.78 - 200 / 45.5, track: 90, alt_baro: 34000, baro_rate: 0, gs: 450 };
+    const due = buildFlightArrivals({ aircraft: [ac], airports: NORTHEAST_AIRPORTS, region: NORTHEAST_AIR, now: NOW, airport: "JFK" });
+    expect(due.map((a) => a.headsign)).toEqual(["UAL12 · B712"]);
+    clearRoutes();
+  });
+});

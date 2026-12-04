@@ -7,6 +7,7 @@ import { isDelayed } from "@/domain/delay";
 import { MODES } from "@/domain/modes";
 import { StatusPill } from "./status-pill";
 import { formatAgo } from "@/lib/format";
+import { FlightFacts } from "./flight-facts";
 import { StopTimeline } from "./stop-timeline";
 import { destinationPhrase, OperatorLine } from "./trip-parts";
 
@@ -62,6 +63,8 @@ export function TripDetailBody({
         </div>
       )}
 
+      {trip.flight && <FlightFacts trip={trip} flight={trip.flight} region={region} now={now} />}
+
       {extra}
 
       <div className="flex gap-2">
@@ -75,7 +78,8 @@ export function TripDetailBody({
         </button>
       </div>
 
-      <StopTimeline stops={trip.stops} routeColor={trip.routeColor} region={region} platformNoun={mode.platformNoun} now={now} />
+      {/* A flight with a known route has its two airports in the card above; a timeline of the same two would only repeat it. */}
+      {!(trip.flight?.from && trip.flight.to) && <StopTimeline stops={trip.stops} routeColor={trip.routeColor} region={region} platformNoun={mode.platformNoun} now={now} />}
     </div>
   );
 }
