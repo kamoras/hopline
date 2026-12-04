@@ -2,6 +2,9 @@
 const NAMES: Record<string, string> = {
   mnr: "Metro-North",
   lirr: "Long Island Rail Road",
+  njt: "NJ Transit",
+  "njt-light-rail": "NJ Transit Light Rail",
+  "njt-bus": "NJ Transit Bus",
   amtrak: "Amtrak",
   "mbta-cr": "MBTA Commuter Rail",
   adsb: "Flights",

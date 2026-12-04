@@ -19,6 +19,9 @@ repo settings, so they can't live in code. Do them once:
    (`workflow_dispatch`) and turn on auto-merge; the dispatched `verify` and `lighthouse` checks count for the pull request like
    any others, so keep those two names as the required checks. Needs step 6 and **Settings → General → Allow auto-merge**.
 5. **Optional secret `WMATA_API_KEY`:** lets the weekly schedule refresh include Washington Metrorail and Metrobus (their downloads need the key). Without it those two are skipped and keep their old data.
+   NJ Transit's schedules are public downloads, so the refresh needs no secret for them. Its live feeds need the developer login
+   (`NJT_USERNAME`, `NJT_PASSWORD`) only where the site runs: set them in the hosting environment (Vercel's environment
+   variables), not as repository secrets. CI's tests never call NJ Transit.
 6. **Settings → Actions → General:** allow GitHub Actions to create pull requests.
 7. **Settings → General → Pull Requests:** enable **Automatically delete head branches**. The
    `delete-merged-branch` workflow is a backstop that does the same, so merged branches never linger.

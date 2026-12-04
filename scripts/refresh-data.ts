@@ -21,6 +21,10 @@ interface Source {
 const SOURCES: Source[] = [
   { id: "mnr", script: "data:mnr" },
   { id: "lirr", script: "data:lirr" },
+  // NJ Transit's schedules are public downloads; only its live feeds need the developer login.
+  { id: "njt", script: "data:njt" },
+  { id: "njt-light-rail", script: "data:njt-light-rail" },
+  { id: "njt-bus", script: "data:njt-bus" },
   { id: "subway", script: "data:subway" },
   { id: "amtrak", script: "data:amtrak" },
   { id: "marc", script: "data:marc" },

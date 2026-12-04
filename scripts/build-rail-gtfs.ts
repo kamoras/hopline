@@ -30,13 +30,15 @@ interface Agency {
   routes?: string[];
   /** Keep only routes of these GTFS route types (2 = rail), in addition to `routes`. */
   routeTypes?: string[];
+  /** Leave out routes with these short names (a feed that also lists another network's routes, as NJ Transit's rail feed does its light rail). */
+  dropRoutes?: string[];
   /** Stations are child platforms (MBTA): name each after its parent station and read its track from the platform. */
   platformStops?: boolean;
   /** Replace the feed's route name/color on every kept route. */
   style?: { name?: string; color?: string };
   /** Strip this from train numbers ("CTrail 4462" -> "4462"). */
   numberPrefix?: RegExp;
-  /** Strip this from headsigns ("Southbound to Hartford" -> "Hartford"). */
+  /** Strip this from headsigns ("Southbound to Hartford" -> "Hartford"); with the `g` flag, every match. */
   headsignPrefix?: RegExp;
   /** Station names to use instead of the feed's, by stop id or tidied name, so a station matches the other operators'. */
   stationNames?: Record<string, string>;
@@ -155,6 +157,77 @@ const AGENCIES: Record<string, Agency> = {
       "North Philadelphia Amtrak": "Philadelphia North",
     },
     coarseGapM: 5_000,
+  },
+  // NJ Transit commuter rail: RailData's own schedule (a public GET), whose trip ids its live feeds use (the website's
+  // rail_data.zip has the same ids). It also lists the light rail lines and their stations, with no trips: they have their own
+  // provider. Stations take the names Amtrak, SEPTA and the LIRR use for the same ones, so each is listed once.
+  njt: {
+    url: process.env.NJT_RAIL_GTFS_URL ?? "https://raildata.njtransit.com/api/GTFSRT/getGTFS",
+    dropRoutes: ["HBLR", "NLR", "RVLN"],
+    stationNames: {
+      "New York Penn Station": "New York Penn",
+      "Newark Penn Station": "Newark Penn",
+      "Newark Airport Railroad Station": "Newark Airport",
+      "Trenton Transit Center": "Trenton",
+      "30th St. Phl.": "Philadelphia 30th Street",
+      "Princeton Jct.": "Princeton Junction",
+      "Secaucus Upper Level": "Secaucus Junction",
+      "Secaucus Lower Level": "Secaucus Junction",
+      "Jersey Ave.": "Jersey Avenue",
+      "Edison Station": "Edison",
+      Msu: "Montclair State University",
+      "Newark Broad St": "Newark Broad Street",
+      "Wayne/Route 23 Transit Center [rr]": "Wayne-Route 23",
+      Hohokus: "Ho-Ho-Kus",
+      "Middletown Nj": "Middletown NJ",
+      "Middletown Ny": "Middletown NY",
+      "Meadowlands Rail Station": "Meadowlands",
+      "Ramsey Route 17 Station": "Ramsey Route 17",
+    },
+    coarseGapM: 5_000,
+  },
+  // NJ Transit light rail (Hudson-Bergen, Newark, River LINE): route type 0 of the bus API's schedule (`GTFSG2`, a public
+  // GET), which the bus API's live feed matches. Its trip updates give predictions for some trips and no vehicle reports a
+  // position, so the timetable is kept and trains are placed by it where there is no prediction.
+  "njt-light-rail": {
+    url: process.env.NJT_BUS_GTFS_URL ?? "https://pcsdata.njtransit.com/api/GTFSG2/getGTFS",
+    routeTypes: ["0"],
+    routeShort: { HBLR: "HBLR", NLR: "NLR", RvLN: "RL" },
+    routeNames: { HBLR: "Hudson-Bergen Light Rail", NLR: "Newark Light Rail", RvLN: "River LINE" },
+    // The bus feed gives none; these are the rail feed's, with Newark's blue darkened to read 4.5:1 with white text.
+    routeColors: { HBLR: "#008080", NLR: "#0076A3", RvLN: "#00008B" },
+    stationClean: [[/\s+(LIGHT RAIL STA(TION)?|HBLR STATION|LIGHT RAIL (ARRIVAL|DEPARTURE))$/i, ""]],
+    headsignPrefix: /^(NLR|RvLN)\s+|\s+(LIGHT RAIL )?STATION$/gi, // "NLR PENN STATION" -> "PENN"
+    stationNames: {
+      "Penn Station": "Newark Penn",
+      Penn: "Newark Penn",
+      "Hoboken Terminal": "Hoboken",
+      "Trenton Transit Center": "Trenton",
+      "Broad Street": "Newark Broad Street",
+      "Broad St": "Newark Broad Street",
+      "Broad St Via Penn": "Newark Broad Street via Penn",
+      "Grove St Via Penn": "Grove Street via Penn",
+      "Walter Rand Transportation Ctr": "Walter Rand Transportation Center",
+      "Walter Rand Transp Cent": "Walter Rand Transportation Center",
+      "Pennsauken Rt 73": "Route 73/Pennsauken",
+      "Mlk Drive": "MLK Drive",
+      "Njpac/Centre Street": "NJPAC/Centre Street",
+      "Burlington Towne Ctr": "Burlington Towne Centre",
+      "Liberty State Park-Ride": "Liberty State Park",
+      "Bergenline Ave": "Bergenline Avenue",
+    },
+    coarseGapM: 5_000,
+  },
+  // NJ Transit buses: the bus API's schedule (`GTFSG2`), whose trip ids its live feeds use. The website's bus_data.zip numbers
+  // trips and routes differently, so nothing live matches it. Every trip is live (GPS), so only stops, routes and track are kept.
+  "njt-bus": {
+    url: process.env.NJT_BUS_GTFS_URL ?? "https://pcsdata.njtransit.com/api/GTFSG2/getGTFS",
+    routeTypes: ["3"],
+    realtimeOnly: true,
+    shortFromFeed: true,
+    scanStops: true,
+    routeTextColor: true,
+    coarseGapM: 1e9, // bus shapes are dense; never rebuild one from stops
   },
   // New England buses with public live feeds. Every trip is live (GPS), so only stops, routes and track are kept.
   cttransit: {
@@ -409,10 +482,10 @@ const AGENCIES: Record<string, Agency> = {
   },
 };
 
-/** "NEW HAVEN UNION STATION" -> "New Haven Union Station"; names already in mixed case are left alone. */
+/** "NEW HAVEN UNION STATION" -> "New Haven Union Station", "COOPER STREET/RUTGERS" -> "Cooper Street/Rutgers"; names already in mixed case are left alone. */
 function tidyName(name: string): string {
   const n = name.trim().replace(/\s+Amtrak Station$/i, "");
-  return n === n.toUpperCase() ? n.toLowerCase().replace(/(^|[\s-])([a-z])/g, (_, a: string, b: string) => a + b.toUpperCase()) : n;
+  return n === n.toUpperCase() ? n.toLowerCase().replace(/(^|[\s/-])([a-z])/g, (_, a: string, b: string) => a + b.toUpperCase()) : n;
 }
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -571,10 +644,13 @@ async function main() {
   };
 
   const routeRows = read("routes.txt").filter(
-    (r) => (!agency.routes || agency.routes.includes(r.route_id!)) && (!agency.routeTypes || agency.routeTypes.includes(r.route_type!)),
+    (r) =>
+      (!agency.routes || agency.routes.includes(r.route_id!)) &&
+      (!agency.routeTypes || agency.routeTypes.includes(r.route_type!)) &&
+      !agency.dropRoutes?.includes(r.route_short_name!),
   );
   const keptRoutes = new Set(routeRows.map((r) => r.route_id!));
-  const filtered = !!(agency.routes || agency.routeTypes || agency.platformStops); // a shared feed lists every operator's routes and stations
+  const filtered = !!(agency.routes || agency.routeTypes || agency.dropRoutes || agency.platformStops); // a shared feed lists every operator's routes and stations
 
   const stopRows = read("stops.txt");
   const stopById = new Map(stopRows.map((s) => [s.stop_id!, s]));
