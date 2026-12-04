@@ -10,6 +10,8 @@ export interface StopUpdate {
   /** Absolute predicted time (ms) when the feed gives one. */
   time?: number;
   delaySec?: number;
+  /** The track the operator has assigned live, which wins over the timetable's. */
+  track?: string;
 }
 
 /** Minutes late at a stop, from the feed's absolute time or its delay field. */
@@ -56,7 +58,7 @@ export function buildStops(
       arrival,
       departure,
       delayMinutes: delay === undefined ? undefined : Math.round(delay),
-      platform: st.track,
+      platform: u?.track ?? st.track,
     });
   }
   return calls;

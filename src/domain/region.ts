@@ -89,6 +89,16 @@ export const CONNECTICUT: Region = {
   timeZone: "America/New_York",
 };
 
+/** The whole state, plus the NJ Transit terminals in Manhattan and Philadelphia: its buses and light rail. */
+export const NEW_JERSEY: Region = {
+  id: "new-jersey",
+  name: "New Jersey",
+  bounds: [-75.6, 38.88, -73.88, 41.4],
+  center: [-74.6, 40.15],
+  zoom: 7.6,
+  timeZone: "America/New_York",
+};
+
 export const PORTLAND_ME: Region = {
   id: "portland-me",
   name: "Portland, Maine",
@@ -154,7 +164,7 @@ export const NORTHEAST_AIR: Region = {
 };
 
 /** Add new regions here; providers declare which ids they can serve. */
-export const REGIONS: readonly Region[] = [NORTHEAST, NYC, BOSTON, WASHINGTON, PHILADELPHIA, CONNECTICUT, PORTLAND_ME, PITTSBURGH, ALLENTOWN, READING, LANCASTER, YORK, NORTHEAST_AIR];
+export const REGIONS: readonly Region[] = [NORTHEAST, NYC, BOSTON, WASHINGTON, PHILADELPHIA, NEW_JERSEY, CONNECTICUT, PORTLAND_ME, PITTSBURGH, ALLENTOWN, READING, LANCASTER, YORK, NORTHEAST_AIR];
 
 /** Regions made at startup from the ingestion catalog (server only); the hand-written ones above always win. */
 const generated = new Map<string, Region>();
