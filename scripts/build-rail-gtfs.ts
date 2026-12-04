@@ -56,6 +56,11 @@ interface Agency {
   routeShort?: Record<string, string>;
   /** Environment variable holding the key the download needs, sent as `api_key` (WMATA). Never logged. */
   apiKeyEnv?: string;
+  /**
+   * Key stops by their public stop_code instead of stop_id. WMATA's Metrobus ids become its stop codes on 9 December
+   * 2026, so keying by code keeps the bundled stops matching the live feeds on both sides of that change.
+   */
+  stopKeyFromCode?: boolean;
   /** Keep each route's text color (`text` in routes.json), for lines whose badge is not white on its color. */
   routeTextColor?: boolean;
   /** Use the feed's own route_short_name as the badge ("1", "SL1"), for bus networks with hundreds of routes. */
@@ -336,6 +341,7 @@ const AGENCIES: Record<string, Agency> = {
     scanStops: true,
     routeTextColor: true,
     coarseGapM: 1e9,
+    stopKeyFromCode: true,
   },
   // NYC buses: MTA publishes one static feed per borough plus the MTA Bus Company's (each lists every NYCT route but
   // only its own trips), so scripts/build-mta-bus.ts builds each with this entry and merges them. Live data is the
@@ -577,6 +583,8 @@ async function main() {
   const filtered = !!(agency.routes || agency.routeTypes || agency.platformStops); // a shared feed lists every operator's routes and stations
 
   const stopRows = read("stops.txt");
+  /** The key a stop is saved under: its stop_code for `stopKeyFromCode` agencies, else its stop_id. */
+  const stopKey = (s: Record<string, string | undefined>): string => (agency.stopKeyFromCode && s.stop_code?.trim()) || s.stop_id!;
   const stopById = new Map(stopRows.map((s) => [s.stop_id!, s]));
   /** The track a child platform serves ("Track 2" -> "2"), where the feed names platforms that way. */
   const platformTrack = (stopId: string): string => {
@@ -709,7 +717,7 @@ async function main() {
     if (filtered && !served.has(s.stop_id!)) continue;
     const parent = agency.platformStops ? stopById.get(s.parent_station ?? "") : undefined;
     const name = tidyName((agency.stationClean ?? []).reduce((n, [re, to]) => n.replace(re, to), (parent ?? s).stop_name!));
-    stops[s.stop_id!] = [agency.stationNames?.[s.stop_id!] ?? agency.stationNames?.[name] ?? name, Number(s.stop_lat), Number(s.stop_lon)];
+    stops[stopKey(s)] = [agency.stationNames?.[s.stop_id!] ?? agency.stationNames?.[name] ?? name, Number(s.stop_lat), Number(s.stop_lon)];
   }
 
   // Coarse shapes have no real geometry. Rebuild them from the stations the longest trip on them serves,

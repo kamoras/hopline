@@ -2,8 +2,10 @@ import type { Trip } from "@/domain/trip";
 import { summarizeRouteAlerts } from "../gtfs/line-status";
 import { buildSubwayArrivals, buildSubwayTrips, subwayPlaces, subwayRoutes } from "../gtfs/subway";
 import type { FetchContext, TransitProvider } from "../types";
-import { fetchWmataFeed as fetchFeed, WMATA_BASE } from "../wmata/feeds";
+import type { FeedMessage } from "../gtfs/feed";
+import { fetchWmataFeed, WMATA_BASE } from "../wmata/feeds";
 import { loadWmataBusStatic, WMATA_BUS_ID } from "./static";
+import { loadLegacyStopIds, rekeyStops } from "./stop-ids";
 
 const FEEDS = {
   trips: process.env.WMATA_BUS_TRIP_UPDATES_URL || `${WMATA_BASE}/bus-gtfsrt-tripupdates.pb`,
@@ -11,6 +13,10 @@ const FEEDS = {
   alerts: process.env.WMATA_BUS_ALERTS_URL || `${WMATA_BASE}/bus-gtfsrt-alerts.pb`,
 };
 const ALERTS_TTL_MS = 30_000;
+
+/** A Metrobus feed with its stops named by stop code, whether WMATA sends old ids or codes (see ./stop-ids). */
+const fetchFeed = async (url: string, signal: AbortSignal, now: number, ttlMs?: number): Promise<FeedMessage> =>
+  rekeyStops(await fetchWmataFeed(url, signal, now, ttlMs), await loadLegacyStopIds());
 
 /** Washington's Metrobus via WMATA's GTFS-Realtime feeds (same key as Metrorail). */
 export const wmataBusProvider: TransitProvider = {

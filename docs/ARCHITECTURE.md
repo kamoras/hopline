@@ -150,7 +150,12 @@ normalized name), `searchTrips` (number, station, route),
   contrast (`readableTextColor`), since the colors differ by operator. `providers/wmata-bus` (Metrobus, region
   `washington`) is the third: the same provider again, using Metrorail's key and feed helpers
   (`providers/wmata/feeds.ts`); the key is read on the server only and the build script's `--zip` path takes the
-  downloaded static feed. `providers/mta-bus` (NYC, region `nyc`, sharing it with the metro) is the fourth. Its live
+  downloaded static feed. Its stops are keyed by their public `stop_code` (`stopKeyFromCode`), not `stop_id`:
+  from 9 December 2026 WMATA makes every Metrobus `stop_id` equal to its stop code (live feeds switch at midnight Eastern).
+  `providers/wmata-bus/stop-ids.ts` rewrites old ids in each decoded live feed to codes, using
+  `data/wmata-bus/legacy-stop-ids.json` (frozen from the last feed with the old ids). So stops match whichever ids a
+  feed sends, and either static feed, old or new, can be live on either side of the switch. Once the old ids stop
+  appearing (from 2027), the table and the rewrite can be deleted. `providers/mta-bus` (NYC, region `nyc`, sharing it with the metro) is the fourth. Its live
   feed needs a BusTime key, sent as a `key` query parameter and read from `MTA_BUSTIME_KEY` on the server only (the
   feed fetcher names only the host in an error, so a failing request cannot leak it, and a missing key says so on
   the status page instead of failing silently). Its static data comes as one feed per borough plus the MTA Bus
