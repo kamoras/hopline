@@ -29,6 +29,9 @@ import { mbtaSubwayProvider } from "./mbta-subway";
 import { mnrProvider } from "./mnr";
 import { mtaBusProvider } from "./mta-bus";
 import { nyctProvider } from "./nyct";
+import { njtProvider } from "./njt";
+import { njtBusProvider } from "./njt-bus";
+import { njtLightRailProvider } from "./njt-light-rail";
 import { nycFerryProvider } from "./nyc-ferry";
 import { nyWaterwayProvider } from "./nywaterway";
 import { rooseveltTramProvider } from "./roosevelt-tram";
@@ -46,7 +49,7 @@ import { wmataBusProvider } from "./wmata-bus";
 import { generatedProviders } from "./generated";
 import { isServed } from "./generated/published";
 
-const HAND_BUILT: readonly TransitProvider[] = [mnrProvider, lirrProvider, mbtaCommuterRailProvider, marcProvider, vreProvider, septaRailProvider, amtrakProvider, shorelineEastProvider, hartfordLineProvider, nyctProvider, mbtaSubwayProvider, wmataProvider, septaMetroProvider, mbtaBusProvider, septaBusProvider, wmataBusProvider, mtaBusProvider, cttransitProvider, norwalkProvider, hartProvider, portlandMeProvider, prtBusProvider, prtRailProvider, fairfaxConnectorProvider, dashProvider, lantaProvider, bartaProvider, redRoseProvider, rabbittransitProvider, nycFerryProvider, nyWaterwayProvider, seastreakProvider, statueFerriesProvider, siFerryProvider, mbtaFerryProvider, rooseveltTramProvider, adsbProvider];
+const HAND_BUILT: readonly TransitProvider[] = [mnrProvider, lirrProvider, njtProvider, mbtaCommuterRailProvider, marcProvider, vreProvider, septaRailProvider, amtrakProvider, shorelineEastProvider, hartfordLineProvider, nyctProvider, mbtaSubwayProvider, wmataProvider, septaMetroProvider, njtLightRailProvider, mbtaBusProvider, septaBusProvider, wmataBusProvider, mtaBusProvider, njtBusProvider, cttransitProvider, norwalkProvider, hartProvider, portlandMeProvider, prtBusProvider, prtRailProvider, fairfaxConnectorProvider, dashProvider, lantaProvider, bartaProvider, redRoseProvider, rabbittransitProvider, nycFerryProvider, nyWaterwayProvider, seastreakProvider, statueFerriesProvider, siFerryProvider, mbtaFerryProvider, rooseveltTramProvider, adsbProvider];
 
 /** Every data source the app knows about. Add new providers above; agencies from the ingestion catalog follow when switched on. */
 export const PROVIDERS: readonly TransitProvider[] =

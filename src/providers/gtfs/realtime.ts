@@ -1,5 +1,6 @@
 import { transit_realtime as rt } from "gtfs-realtime-bindings";
 import { inBounds, type Region } from "@/domain/region";
+import type { Mode } from "@/domain/modes";
 import type { Diagnostics, Position, Trip } from "@/domain/trip";
 import { dateInZone, serviceDayStart } from "@/lib/time";
 import { deriveState, finalizeTrip } from "../finalize";
@@ -16,6 +17,10 @@ export interface RealtimeConfig {
   name: string;
   /** Turns a schedule route name into the display name ("New Haven" -> "New Haven Line"). */
   routeLabel?(routeName: string): string;
+  /** Defaults to rail; a light rail line on a metro board says so. */
+  mode?: Mode;
+  /** The track or platform a stop update assigns, where an operator puts it somewhere nonstandard (NJ Transit). */
+  trackOf?(update: rt.TripUpdate.IStopTimeUpdate): string | undefined;
 }
 
 const MIN = 60_000;
@@ -33,12 +38,13 @@ function toMs(t: number | { toNumber(): number } | null | undefined): number | u
  * protobuf decoding exposes absent numeric fields as 0 via the prototype, which
  * would read as "on time at the epoch". Only trust fields set on the message.
  */
-function updateFor(u: rt.TripUpdate.IStopTimeUpdate): StopUpdate {
+function updateFor(u: rt.TripUpdate.IStopTimeUpdate, trackOf?: RealtimeConfig["trackOf"]): StopUpdate {
+  const track = trackOf?.(u) || undefined;
   const ev = u.arrival ?? u.departure;
-  if (!ev) return {};
+  if (!ev) return track ? { track } : {};
   const time = Object.hasOwn(ev, "time") && Number(ev.time) > 0 ? toMs(ev.time) : undefined;
   const delaySec = Object.hasOwn(ev, "delay") ? (ev.delay ?? undefined) : undefined;
-  return { time, delaySec };
+  return { time, delaySec, ...(track ? { track } : {}) };
 }
 
 /** Resolve the service date for a trip, tolerating feeds that omit start_date. */
@@ -172,7 +178,7 @@ export function buildRealtimeTrips({ config, staticData, realtime, alerts, regio
     const updates = new Map<string, StopUpdate>();
     for (const u of tu.stopTimeUpdate ?? []) {
       const stopId = u.stopId || (tu.stopTimeUpdate?.length === 1 ? vehicle?.stopId : undefined);
-      if (stopId) updates.set(stopId, updateFor(u));
+      if (stopId) updates.set(stopId, updateFor(u, config.trackOf));
     }
 
     const start = serviceStart(tu.trip.startDate || resolved.startDate, trip, now, tz);
@@ -206,8 +212,8 @@ export function buildRealtimeTrips({ config, staticData, realtime, alerts, regio
       finalizeTrip({
         id: `${config.id}:${resolved.id}`,
         operatorId: config.id,
-        mode: "rail",
-        number: trip.number,
+        mode: config.mode ?? "rail",
+        number: trip.number || (route as { short?: string } | undefined)?.short || trip.routeId, // light rail has no train numbers: the line stands in
         routeName: route ? (config.routeLabel?.(route.name) ?? route.name) : config.name,
         routeColor: route?.color ?? "#0b5ea8",
         origin: first.name,

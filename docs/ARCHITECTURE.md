@@ -162,6 +162,38 @@ normalized name), `searchTrips` (number, station, route),
   Company's, each listing every NYCT route but only its own trips, so `scripts/build-mta-bus.ts` builds each with the
   shared build script (`--out`) and merges them by stop, route and shape. A full NYC snapshot is about 2,200 buses
   (2 MB), which is exactly what viewport scoping keeps off the wire.
+- **NJ Transit: three boards on one login.** NJ Transit publishes two developer APIs, RailData for commuter rail
+  (`raildata.njtransit.com/api/GTFSRT`) and a bus API whose current version is `GTFSG2` (`pcsdata.njtransit.com/api/GTFSG2`:
+  buses and light rail; the older `/api/GTFS/` feeds answer "Feed file not found"). Each feed is a POST of a session token, and
+  the token is a POST of the developer login (`NJT_USERNAME`, `NJT_PASSWORD`, one login for both). `providers/njt/session.ts`
+  reads the login on the server only, when a token is needed; the login goes only in the sign-in's form body, never in a URL,
+  a log line or an error (errors name the API). A server instance keeps each API's token and shares it across requests and
+  providers; concurrent requests wait for one sign-in. RailData limits how many tokens an account may get a day, so a token
+  is replaced only when a feed refuses it (`{"errorMessage":"Invalid token."}`, HTTP 500: signed in again once, the request
+  retried once), and after a failed sign-in the next waits five minutes. Feeds are fetched through `fetchGtfsRt`'s `request`
+  hook, so they share the usual short cache (bus and light rail read the same trip updates). The schedules are public
+  GETs of each API's `getGTFS`, built by `scripts/build-rail-gtfs.ts` and refreshed weekly with no secret.
+  - *Rail* (`njt`, on the Northeast board) is a `createRealtimeRailProvider` config: trip updates, vehicle positions and
+    alerts matched to RailData's schedule by trip id (every trip update and every vehicle with a trip matched when checked).
+    RailData puts the track each train is assigned in the stop update's headsign (`Track:7`); `trackOf` (`njtTrack`) reads
+    real platform tracks into the stop's platform, ahead of the timetable's, and ignores the dispatcher's track names
+    (`Track:Single`, `Track:Siding`). Its schedule also lists the light rail routes (with no trips); `dropRoutes` leaves them
+    out. Stations take Amtrak's, SEPTA's and the LIRR's names for shared ones (New York Penn, Newark Penn, Trenton,
+    Philadelphia 30th Street), so each is listed once.
+  - *Buses* (`njt-bus`, a `createLiveProvider` config on a new `new-jersey` region that takes in the terminals in Manhattan
+    and Philadelphia) use the `GTFSG2` feeds over the `GTFSG2` schedule. The website's `bus_data.zip` numbers trips and
+    routes differently (no live trip id appears in it), which is why the ingestion catalog rejected NJ Transit buses for "no
+    live feed".
+  - *Light rail* (`njt-light-rail`, the Hudson-Bergen and Newark Light Rail and the River LINE on the New Jersey metro board)
+    comes from route type 0 of the `GTFSG2` schedule, whose trip ids its trip updates use (RailData's schedule lists these
+    routes with no trips, and its feeds carry none). No light rail vehicle reports a position, and when checked the trip
+    updates gave predictions for the River LINE only ("no data" for the other two). So each trip the feed lists goes through
+    the shared realtime builder (`mode: "subway"`): placed by its predicted times, or by the timetable when it has none, and
+    marked "estimated", with lateness only where the feed gives it; trips the feed does not list yet come from the timetable.
+    A station's next trains are read off the same trips, so the board and the map agree. Without the feed (no login, an
+    outage) it runs from the timetable alone and the status page says why.
+  - The ingestion catalog also has NJ Transit rail and light rail as timetable boards. The generator's `covered` check drops
+    them: the rail one sits inside the Northeast rail board and the light rail one inside the New Jersey metro board.
 - **Timetable-only rail providers.** Shore Line East and the Hartford Line have no public real-time feed, so
   `providers/gtfs/scheduled.ts` builds their trips from the bundled timetable alone: where each train should be
   now, with delay status "unknown" (nothing is claimed about lateness). They share the schedule decoding and
@@ -407,7 +439,7 @@ Known limits on the way to a national network, in the order they will bite:
 
 ## Extending Hopline
 
-### Add an operator (e.g. NJ Transit, SEPTA)
+### Add an operator (e.g. SEPTA)
 1. Create `src/providers/<id>/index.ts` exporting a `TransitProvider` (`id`, `name`, `attribution`,
    `mode`, `regionIds`, `fetchTrips`, `fetchPlaces`). `attribution` is required: read the source's terms
    and credit it as asked; the footer renders it automatically. Map raw data to `Trip`; call `finalizeTrip` for derived fields.
