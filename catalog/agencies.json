@@ -1,6 +1,6 @@
 {
  "source": "https://files.mobilitydatabase.org/feeds_v2.csv",
- "generatedOn": "2026-12-02",
+ "generatedOn": "2026-12-08",
  "agencies": [
   {
    "id": "birmingham-jefferson-county-transit-auth-3434",
@@ -249,20 +249,6 @@
    ]
   },
   {
-   "id": "grand-canyon-national-park-1905",
-   "name": "Grand Canyon National Park (South Rim Shuttle)",
-   "state": "Arizona",
-   "municipality": "Coconino County",
-   "mdbId": "mdb-1905",
-   "staticUrl": "https://www.nps.gov/external-resources/gtfs/grca/south-rim-shuttle-service.zip",
-   "bbox": [
-    -112.21,
-    35.97,
-    -112.083,
-    36.073
-   ]
-  },
-  {
    "id": "maricopa-express-transit-tld-6743",
    "name": "Maricopa Express Transit",
    "state": "Arizona",
@@ -382,7 +368,7 @@
     -94.225,
     36.033,
     -94.094,
-    36.385
+    36.38
    ]
   },
   {
@@ -506,7 +492,7 @@
    "id": "big-blue-bus-37",
    "name": "Big Blue Bus",
    "state": "California",
-   "municipality": "Los Angeles",
+   "municipality": "Los Angeles County",
    "mdbId": "mdb-37",
    "staticUrl": "http://gtfs.bigbluebus.com/current.zip",
    "bbox": [
@@ -1148,7 +1134,7 @@
     -117.8,
     33.476,
     -117.717,
-    33.656
+    33.558
    ]
   },
   {
@@ -1752,21 +1738,6 @@
    ]
   },
   {
-   "id": "sacramento-regional-transit-sacrt-3621",
-   "name": "Sacramento Regional Transit (SacRT)",
-   "state": "California",
-   "municipality": "Sacramento",
-   "mdbId": "mdb-3621",
-   "staticUrl": "https://apps.sacrt.com/gtfs/srtd/google_transit.zip",
-   "license": "https://www.sacrt.com/transit-data-portal/",
-   "bbox": [
-    -121.764,
-    38.393,
-    -121.092,
-    38.723
-   ]
-  },
-  {
    "id": "san-benito-county-express-sbce-58",
    "name": "San Benito County Express (SBCE)",
    "state": "California",
@@ -1924,7 +1895,7 @@
    "id": "santa-cruz-metro-scmtd-2425",
    "name": "Santa Cruz Metro (SCMTD)",
    "state": "California",
-   "municipality": "Santa Clara County",
+   "municipality": "Santa Cruz County",
    "mdbId": "mdb-2425",
    "staticUrl": "https://developer.scmetro.org/gtfs.zip",
    "license": "https://developer.scmetro.org/",
@@ -2141,14 +2112,14 @@
    }
   },
   {
-   "id": "tahoe-area-regional-transit-tart-north-l-94",
-   "name": "Tahoe Area Regional Transit (TART), North Lake Tahoe Express (Placer County)",
+   "id": "tahoe-area-regional-transit-tart-3727",
+   "name": "Tahoe Area Regional Transit (TART) (Placer County)",
    "state": "California",
-   "municipality": "Placer County",
-   "mdbId": "mdb-94",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/laketahoe-ca-us/laketahoe-ca-us.zip",
+   "municipality": "Truckee",
+   "mdbId": "mdb-3727",
+   "staticUrl": "https://feed.actionfigure.ai/tahoe-area-regional-transit.zip",
    "bbox": [
-    -120.389,
+    -120.236,
     39.058,
     -119.929,
     39.342
@@ -2228,7 +2199,7 @@
    "id": "tulare-county-area-transit-tcat-646",
    "name": "Tulare County Area Transit (TCAT)",
    "state": "California",
-   "municipality": "Tulare",
+   "municipality": "Tulare County",
    "mdbId": "mdb-646",
    "staticUrl": "https://data.trilliumtransit.com/gtfs/tcrta-ca-us/tcrta-ca-us.zip",
    "bbox": [
@@ -2337,8 +2308,8 @@
    "mdbId": "mdb-78",
    "staticUrl": "http://data.trilliumtransit.com/gtfs/westcat-ca-us/westcat-ca-us.zip",
    "bbox": [
-    -122.397,
-    37.789,
+    -122.396,
+    37.79,
     -122.114,
     38.056
    ]
@@ -2825,7 +2796,7 @@
    "id": "regional-transportation-district-rtd-178",
    "name": "Regional Transportation District (RTD)",
    "state": "Colorado",
-   "municipality": "Adams County",
+   "municipality": "Denver County",
    "mdbId": "mdb-178",
    "staticUrl": "https://www.rtd-denver.com/files/gtfs/google_transit.zip",
    "license": "https://www.rtd-denver.com/business-center/open-spatial-data/gtfs-license-agreement",
@@ -2937,10 +2908,10 @@
    "mdbId": "mdb-164",
    "staticUrl": "http://data.trilliumtransit.com/gtfs/snowmassvillagetransportation-co-us/snowmassvillagetransportation-co-us.zip",
    "bbox": [
-    -106.957,
-    39.207,
-    -106.883,
-    39.251
+    -106.958,
+    39.204,
+    -106.921,
+    39.234
    ]
   },
   {
@@ -3922,10 +3893,10 @@
    "mdbId": "ntd-90241",
    "staticUrl": "https://mauibus.org/gtfs",
    "bbox": [
-    -156.694,
-    20.687,
+    -156.695,
+    20.674,
     -156.311,
-    20.998
+    21.003
    ]
   },
   {
@@ -4115,7 +4086,7 @@
    "mdbId": "mdb-2267",
    "staticUrl": "https://rideconnecttransit.com/gtfs",
    "bbox": [
-    -89.056,
+    -89.057,
     40.449,
     -88.91,
     40.537
@@ -4262,7 +4233,7 @@
    "id": "bloomington-transit-2066",
    "name": "Bloomington Transit",
    "state": "Indiana",
-   "municipality": "Bloomington",
+   "municipality": "Monroe County",
    "mdbId": "mdb-2066",
    "staticUrl": "https://s3.amazonaws.com/etatransit.gtfs/bloomingtontransit.etaspot.net/gtfs.zip",
    "bbox": [
@@ -4533,7 +4504,7 @@
    "id": "des-moines-area-regional-transit-authori-193",
    "name": "Des Moines Area Regional Transit Authority (DART)",
    "state": "Iowa",
-   "municipality": "Altoona",
+   "municipality": "Polk County",
    "mdbId": "mdb-193",
    "staticUrl": "https://www.ridedart.com/gtfs/data/gtfsdata",
    "bbox": [
@@ -4588,20 +4559,6 @@
     42.001,
     -92.884,
     42.063
-   ]
-  },
-  {
-   "id": "mason-city-public-transit-204",
-   "name": "Mason City Public Transit",
-   "state": "Iowa",
-   "municipality": "Mason City",
-   "mdbId": "mdb-204",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/masoncity-ia-us/masoncity-ia-us.zip",
-   "bbox": [
-    -93.268,
-    43.13,
-    -93.131,
-    43.169
    ]
   },
   {
@@ -4809,12 +4766,12 @@
    "id": "blue-grass-community-action-partnership-362",
    "name": "Blue Grass Community Action Partnership (Bluegrass Ultra-Transit Service)",
    "state": "Kentucky",
-   "municipality": "Jessamine County",
+   "municipality": "Scott County",
    "mdbId": "mdb-362",
    "staticUrl": "http://data.trilliumtransit.com/gtfs/bgcap-ky-us/bgcap-ky-us.zip",
    "bbox": [
-    -84.805,
-    37.615,
+    -84.779,
+    37.645,
     -84.479,
     38.269
    ]
@@ -4859,6 +4816,20 @@
     38.616,
     -83.732,
     38.658
+   ]
+  },
+  {
+   "id": "lextran-2067",
+   "name": "Lextran",
+   "state": "Kentucky",
+   "municipality": "Fayette County",
+   "mdbId": "mdb-2067",
+   "staticUrl": "https://mystop.lextran.com/InfoPoint/gtfs-zip.ashx",
+   "bbox": [
+    -84.605,
+    37.971,
+    -84.406,
+    38.11
    ]
   },
   {
@@ -5099,7 +5070,7 @@
    "id": "frederick-county-transit-2432",
    "name": "Frederick County TransIT",
    "state": "Maryland",
-   "municipality": "Emmitsburg",
+   "municipality": "Frederick County",
    "mdbId": "mdb-2432",
    "staticUrl": "https://passio3.com/frederick/passioTransit/gtfs/google_transit.zip",
    "bbox": [
@@ -5264,20 +5235,6 @@
    ]
   },
   {
-   "id": "bay-state-cruise-company-435",
-   "name": "Bay State Cruise Company",
-   "state": "Massachusetts",
-   "municipality": "Barnstable County",
-   "mdbId": "mdb-435",
-   "staticUrl": "https://data.trilliumtransit.com/gtfs/baystatecruisecompany-ma-us/baystatecruisecompany-ma-us.zip",
-   "bbox": [
-    -71.04,
-    42.049,
-    -70.182,
-    42.351
-   ]
-  },
-  {
    "id": "berkshire-regional-transit-authority-brt-537",
    "name": "Berkshire Regional Transit Authority (BRTA)",
    "state": "Massachusetts",
@@ -5289,20 +5246,6 @@
     42.174,
     -72.601,
     42.717
-   ]
-  },
-  {
-   "id": "block-island-ferry-554",
-   "name": "Block Island Ferry",
-   "state": "Massachusetts",
-   "municipality": "Fall River",
-   "mdbId": "mdb-554",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/blockislandferry-ri-us/blockislandferry-ri-us.zip",
-   "bbox": [
-    -71.557,
-    41.174,
-    -71.164,
-    41.705
    ]
   },
   {
@@ -6247,7 +6190,7 @@
    "id": "skyline-bus-ntd-80255",
    "name": "Skyline Bus",
    "state": "Montana",
-   "municipality": "Bozeman",
+   "municipality": "Gallatin County",
    "mdbId": "ntd-80255",
    "staticUrl": "http://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11497/Skyline_GTFS.zip",
    "bbox": [
@@ -6475,20 +6418,6 @@
    ]
   },
   {
-   "id": "tri-valley-transit-852",
-   "name": "Tri-Valley Transit",
-   "state": "New Hampshire",
-   "municipality": "Grafton County",
-   "mdbId": "mdb-852",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/trivalleytransit-vt-us/trivalleytransit-vt-us.zip",
-   "bbox": [
-    -73.345,
-    43.586,
-    -72.024,
-    44.481
-   ]
-  },
-  {
    "id": "academy-lines-ntd-20122",
    "name": "Academy Lines",
    "state": "New Jersey",
@@ -6667,7 +6596,7 @@
    "mdbId": "mdb-2346",
    "staticUrl": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/5372/Navajo_Transit_GTFS.zip",
    "bbox": [
-    -110.33,
+    -111.238,
     35.197,
     -108.228,
     36.806
@@ -6831,7 +6760,7 @@
    "bbox": [
     -79.712,
     40.73,
-    -73.422,
+    -73.496,
     45.525
    ]
   },
@@ -7844,6 +7773,20 @@
    }
   },
   {
+   "id": "transport-of-rockland-tld-3368",
+   "name": "Transport of Rockland",
+   "state": "New York",
+   "municipality": "Rockland County",
+   "mdbId": "tld-3368",
+   "staticUrl": "https://s3.amazonaws.com/datatools-511ny/public/TOR_Transport_of_Rockland.zip",
+   "bbox": [
+    -74.185,
+    41.019,
+    -73.92,
+    41.251
+   ]
+  },
+  {
    "id": "ulster-county-area-transit-526",
    "name": "Ulster County Area Transit",
    "state": "New York",
@@ -8296,6 +8239,25 @@
    }
   },
   {
+   "id": "cincinnati-metro-307",
+   "name": "Cincinnati Metro",
+   "state": "Ohio",
+   "municipality": "Cincinnati",
+   "mdbId": "mdb-307",
+   "staticUrl": "http://www.go-metro.com/uploads/GTFS/google_transit_info.zip",
+   "bbox": [
+    -84.794,
+    39.064,
+    -84.26,
+    39.356
+   ],
+   "rt": {
+    "tripUpdates": "https://tmgtfsprd.sorttrpcloud.com/TMGTFSRealTimeWebService/tripupdate/tripupdates.pb",
+    "vehicles": "https://tmgtfsprd.sorttrpcloud.com/TMGTFSRealTimeWebService/vehicle/vehiclepositions.pb",
+    "alerts": "https://tmgtfsprd.sorttrpcloud.com/TMGTFSRealTimeWebService/alert/alerts.pb"
+   }
+  },
+  {
    "id": "greater-cleveland-regional-transit-autho-406",
    "name": "Greater Cleveland Regional Transit Authority",
    "state": "Ohio",
@@ -8478,7 +8440,7 @@
    "id": "embark-2062",
    "name": "Embark",
    "state": "Oklahoma",
-   "municipality": "Bethany",
+   "municipality": "Oklahoma City",
    "mdbId": "mdb-2062",
    "staticUrl": "https://mna.mecatran.com/utw/ws/gtfsfeed/static/okc?apiKey=6a3b186a334d1e3e064f42782f6002520e60394c",
    "bbox": [
@@ -8492,7 +8454,7 @@
    "id": "metropolitan-tulsa-transit-authority-tld-235",
    "name": "Metropolitan Tulsa Transit Authority",
    "state": "Oklahoma",
-   "municipality": "Osage County",
+   "municipality": "Tulsa County",
    "mdbId": "tld-235",
    "staticUrl": "https://tulsa.rideralerts.com/InfoPoint/GTFS-Zip.ashx",
    "bbox": [
@@ -8641,20 +8603,6 @@
     45.152,
     -122.604,
     45.36
-   ]
-  },
-  {
-   "id": "canby-ferry-605",
-   "name": "Canby Ferry",
-   "state": "Oregon",
-   "municipality": "Clackamas County",
-   "mdbId": "mdb-605",
-   "staticUrl": "https://oregon-gtfs.trilliumtransit.com/gtfs_data/canbyferry-or-us/canbyferry-or-us.zip",
-   "bbox": [
-    -122.693,
-    45.299,
-    -122.693,
-    45.301
    ]
   },
   {
@@ -9126,6 +9074,25 @@
    ]
   },
   {
+   "id": "rogue-valley-transportation-district-rvt-3219",
+   "name": "Rogue Valley Transportation District (RVTD)",
+   "state": "Oregon",
+   "municipality": "Medford",
+   "mdbId": "mdb-3219",
+   "staticUrl": "https://gtfs.rvtd.cadavl.com/RVTD/GTFS/GTFS_RVTD.zip",
+   "bbox": [
+    -122.965,
+    42.176,
+    -122.672,
+    42.444
+   ],
+   "rt": {
+    "alerts": "https://gtfsrt.rvtd.cadavl.com/ProfilGtfsRt2_0RSProducer-RVTD/Alert.pb",
+    "tripUpdates": "https://gtfsrt.rvtd.cadavl.com/ProfilGtfsRt2_0RSProducer-RVTD/TripUpdate.pb",
+    "vehicles": "https://gtfsrt.rvtd.cadavl.com/ProfilGtfsRt2_0RSProducer-RVTD/VehiclePosition.pb"
+   }
+  },
+  {
    "id": "sandy-area-metro-sam-261",
    "name": "Sandy Area Metro (SAM)",
    "state": "Oregon",
@@ -9245,20 +9212,6 @@
     45.285,
     -122.333,
     45.638
-   ]
-  },
-  {
-   "id": "wahkiakum-ferry-2193",
-   "name": "Wahkiakum Ferry",
-   "state": "Oregon",
-   "municipality": "Clatsop County",
-   "mdbId": "mdb-2193",
-   "staticUrl": "https://data.trilliumtransit.com/gtfs/wahkiakumferry-wa-us/wahkiakumferry-wa-us.zip",
-   "bbox": [
-    -123.379,
-    46.137,
-    -123.377,
-    46.153
    ]
   },
   {
@@ -9555,7 +9508,7 @@
    "id": "hazleton-public-transit-tld-4665",
    "name": "Hazleton Public Transit",
    "state": "Pennsylvania",
-   "municipality": "Banks Township",
+   "municipality": "Luzerne County",
    "mdbId": "tld-4665",
    "staticUrl": "https://realtimehpts.availtec.com/InfoPoint/gtfs-zip.ashx",
    "bbox": [
@@ -9643,6 +9596,25 @@
     "alerts": "https://mmvta.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=alert",
     "tripUpdates": "https://mmvta.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=tripupdate",
     "vehicles": "https://mmvta.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=vehicleposition"
+   }
+  },
+  {
+   "id": "monroe-county-transportation-authority-m-3460",
+   "name": "Monroe County Transportation Authority (MCTA)",
+   "state": "Pennsylvania",
+   "municipality": "Coolbaugh Township",
+   "mdbId": "mdb-3460",
+   "staticUrl": "https://ponytracker.availtec.com/InfoPoint/gtfs-zip.ashx",
+   "bbox": [
+    -75.416,
+    40.983,
+    -75.038,
+    41.219
+   ],
+   "rt": {
+    "tripUpdates": "https://ponytracker.availtec.com/InfoPoint/gtfs-realtime.ashx?type=tripupdate",
+    "vehicles": "https://ponytracker.availtec.com/InfoPoint/gtfs-realtime.ashx?type=vehicleposition",
+    "alerts": "https://ponytracker.availtec.com/InfoPoint/gtfs-realtime.ashx?type=alert"
    }
   },
   {
@@ -9934,6 +9906,20 @@
    ]
   },
   {
+   "id": "block-island-ferry-554",
+   "name": "Block Island Ferry",
+   "state": "Rhode Island",
+   "municipality": "South County",
+   "mdbId": "mdb-554",
+   "staticUrl": "http://data.trilliumtransit.com/gtfs/blockislandferry-ri-us/blockislandferry-ri-us.zip",
+   "bbox": [
+    -71.557,
+    41.174,
+    -71.511,
+    41.379
+   ]
+  },
+  {
    "id": "charleston-area-regional-transportation--352",
    "name": "Charleston Area Regional Transportation Authority (CARTA)",
    "state": "South Carolina",
@@ -10106,6 +10092,20 @@
     35.733,
     -83.522,
     35.839
+   ]
+  },
+  {
+   "id": "cleveland-urban-area-transit-system-tld-7827",
+   "name": "Cleveland Urban Area Transit System",
+   "state": "Tennessee",
+   "municipality": "Bradley County",
+   "mdbId": "tld-7827",
+   "staticUrl": "https://passio3.com/cuats/passioTransit/gtfs/google_transit.zip",
+   "bbox": [
+    -84.897,
+    35.126,
+    -84.824,
+    35.216
    ]
   },
   {
@@ -10487,20 +10487,6 @@
    ]
   },
   {
-   "id": "high-valley-transit-tld-7037",
-   "name": "High Valley Transit",
-   "state": "Utah",
-   "municipality": "Summit County",
-   "mdbId": "tld-7037",
-   "staticUrl": "https://gtfs.remix.com/highvalleytransit_parkcity_ut_us.zip",
-   "bbox": [
-    -111.909,
-    40.49,
-    -111.28,
-    40.77
-   ]
-  },
-  {
    "id": "suntran-utah-111",
    "name": "SunTran Utah",
    "state": "Utah",
@@ -10512,6 +10498,21 @@
     37.062,
     -113.491,
     37.188
+   ]
+  },
+  {
+   "id": "utah-transit-authority-uta-170",
+   "name": "Utah Transit Authority (UTA)",
+   "state": "Utah",
+   "municipality": "Salt Lake County",
+   "mdbId": "mdb-170",
+   "staticUrl": "https://gtfsfeed.rideuta.com/GTFS.zip",
+   "license": "http://developer.rideuta.com/TermsOfUse.aspx",
+   "bbox": [
+    -112.304,
+    39.976,
+    -111.578,
+    41.528
    ]
   },
   {
@@ -10624,6 +10625,20 @@
     44.141,
     -71.741,
     45.004
+   ]
+  },
+  {
+   "id": "tri-valley-transit-852",
+   "name": "Tri-Valley Transit",
+   "state": "Vermont",
+   "municipality": "Addison County",
+   "mdbId": "mdb-852",
+   "staticUrl": "http://data.trilliumtransit.com/gtfs/trivalleytransit-vt-us/trivalleytransit-vt-us.zip",
+   "bbox": [
+    -73.263,
+    43.606,
+    -72.024,
+    44.481
    ]
   },
   {
@@ -11242,20 +11257,6 @@
    ]
   },
   {
-   "id": "central-puget-sound-regional-transit-aut-ntd-40-2",
-   "name": "Central Puget Sound Regional Transit Authority",
-   "state": "Washington",
-   "municipality": "Tacoma",
-   "mdbId": "ntd-40-2",
-   "staticUrl": "https://www.soundtransit.org/GTFS-PT/gtfs.zip",
-   "bbox": [
-    -122.64,
-    47.069,
-    -122.185,
-    47.621
-   ]
-  },
-  {
    "id": "central-puget-sound-regional-transit-aut-ntd-40-3",
    "name": "Central Puget Sound Regional Transit Authority, Central Puget Sound Regional Transit Authority",
    "state": "Washington",
@@ -11265,7 +11266,7 @@
    "bbox": [
     -122.499,
     47.153,
-    -122.107,
+    -122.108,
     47.975
    ]
   },
@@ -11357,7 +11358,7 @@
    "id": "community-transit-ct-287",
    "name": "Community Transit (CT)",
    "state": "Washington",
-   "municipality": "Arlington",
+   "municipality": "Snohomish County",
    "mdbId": "mdb-287",
    "staticUrl": "https://www.communitytransit.org/docs/default-source/open-data/gtfs/current.zip",
    "bbox": [
@@ -11484,7 +11485,7 @@
    "id": "king-county-metro-1330",
    "name": "King County Metro",
    "state": "Washington",
-   "municipality": "Auburn",
+   "municipality": "King County",
    "mdbId": "mdb-1330",
    "staticUrl": "https://gtfs.sound.obaweb.org/prod/1_gtfs.zip",
    "bbox": [
@@ -11512,24 +11513,6 @@
     -120.038,
     48.309
    ]
-  },
-  {
-   "id": "link-transit-275",
-   "name": "Link Transit",
-   "state": "Washington",
-   "municipality": "Chelan County",
-   "mdbId": "mdb-275",
-   "staticUrl": "https://link.rideralerts.com/InfoPoint/gtfs-zip.ashx",
-   "bbox": [
-    -120.674,
-    47.292,
-    -119.98,
-    47.885
-   ],
-   "rt": {
-    "tripUpdates": "https://link.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://link.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   }
   },
   {
    "id": "lower-columbia-cap-community-action-prog-568",
@@ -11689,7 +11672,7 @@
    "id": "pierce-transit-265",
    "name": "Pierce Transit",
    "state": "Washington",
-   "municipality": "Burien",
+   "municipality": "Pierce County",
    "mdbId": "mdb-265",
    "staticUrl": "https://gtfs.sound.obaweb.org/prod/3_gtfs.zip",
    "bbox": [
@@ -11831,18 +11814,23 @@
    ]
   },
   {
-   "id": "sound-transit-268",
+   "id": "sound-transit-3728",
    "name": "Sound Transit",
    "state": "Washington",
-   "municipality": "Bellevue",
-   "mdbId": "mdb-268",
-   "staticUrl": "https://gtfs.sound.obaweb.org/prod/40_gtfs.zip",
+   "municipality": "Seattle",
+   "mdbId": "mdb-3728",
+   "staticUrl": "https://feeds.soundtransit.org/schedule.zip",
    "bbox": [
     -122.499,
     47.153,
-    -122.107,
+    -122.108,
     47.975
-   ]
+   ],
+   "rt": {
+    "vehicles": "https://feeds.soundtransit.org/vehicle_positions.pb",
+    "alerts": "https://s3.amazonaws.com/st-service-alerts-prod/alerts.pb",
+    "tripUpdates": "https://feeds.soundtransit.org/trip_updates.pb"
+   }
   },
   {
    "id": "sound-transit-metro-transit-city-of-seat-267",
@@ -12251,7 +12239,7 @@
    "id": "ryde-racine-2246",
    "name": "Ryde Racine",
    "state": "Wisconsin",
-   "municipality": "Racine",
+   "municipality": "Racine County",
    "mdbId": "mdb-2246",
    "staticUrl": "https://racine.connexionz.net/rtt/public/utility/gtfs.aspx",
    "bbox": [
