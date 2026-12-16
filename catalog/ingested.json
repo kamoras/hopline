@@ -1,5 +1,5 @@
 {
- "checkedOn": "2026-12-08",
+ "checkedOn": "2026-12-16",
  "served": [
   {
    "id": "akron-metro-regional-transit-authority-m-2071",
@@ -14,18 +14,18 @@
     -81.383,
     41.514
    ],
-   "stops": 1844,
+   "stops": 1832,
    "routes": 24,
-   "bytes": 180163,
+   "bytes": 179484,
    "feeds": {
     "alerts": "https://realtimemetro.availtec.com/infopoint/GTFS-Realtime.ashx?&Type=Alert",
     "tripUpdates": "https://realtimemetro.availtec.com/infopoint/GTFS-Realtime.ashx?&Type=TripUpdate",
     "vehicles": "https://realtimemetro.availtec.com/infopoint/GTFS-Realtime.ashx?&Type=VehiclePosition&serverid=0"
    },
    "live": {
-    "vehicles": 72,
-    "matched": 72,
-    "withRoute": 72
+    "vehicles": 45,
+    "matched": 45,
+    "withRoute": 45
    }
   },
   {
@@ -50,9 +50,9 @@
     "vehicles": "https://amtran.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 19,
-    "matched": 19,
-    "withRoute": 19
+    "vehicles": 1,
+    "matched": 1,
+    "withRoute": 1
    }
   },
   {
@@ -70,7 +70,7 @@
    ],
    "stops": 18,
    "routes": 1,
-   "bytes": 6848
+   "bytes": 6776
   },
   {
    "id": "amtrak-vermonter-2297",
@@ -90,60 +90,6 @@
    "bytes": 178462
   },
   {
-   "id": "area-transit-authority-tld-4551",
-   "key": "area-transit-authority-tld-4551",
-   "name": "Area Transit Authority",
-   "state": "Pennsylvania",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -79.395,
-    40.928,
-    -78.224,
-    41.98
-   ],
-   "stops": 204,
-   "routes": 20,
-   "bytes": 149247,
-   "feeds": {
-    "alerts": "https://rideata.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://rideata.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://rideata.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 13,
-    "matched": 13,
-    "withRoute": 13
-   }
-  },
-  {
-   "id": "athens-clarke-county-transit-tld-4777",
-   "key": "athens-clarke-county-transit-tld-4777",
-   "name": "Athens Clarke County Transit",
-   "state": "Georgia",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -83.475,
-    33.911,
-    -83.303,
-    34.029
-   ],
-   "stops": 509,
-   "routes": 18,
-   "bytes": 62687,
-   "feeds": {
-    "alerts": "https://bustracker.accgov.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://bustracker.accgov.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://bustracker.accgov.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 19,
-    "matched": 19,
-    "withRoute": 19
-   }
-  },
-  {
    "id": "bay-area-rapid-transit-bart-53",
    "key": "bay-area-rapid-transit-bart-53-subway",
    "name": "Bay Area Rapid Transit (BART)",
@@ -158,7 +104,7 @@
    ],
    "stops": 103,
    "routes": 12,
-   "bytes": 735573,
+   "bytes": 662106,
    "feeds": {
     "alerts": "http://api.bart.gov/gtfsrt/alerts.aspx",
     "tripUpdates": "http://api.bart.gov/gtfsrt/tripupdate.aspx"
@@ -177,18 +123,18 @@
     -119.045,
     46.351
    ],
-   "stops": 874,
+   "stops": 875,
    "routes": 31,
-   "bytes": 254285,
+   "bytes": 257954,
    "feeds": {
     "alerts": "https://myride.bft.org/Realtime/GTFS_ServiceAlerts.pb",
     "tripUpdates": "https://myride.bft.org/Realtime/GTFS_TripUpdates.pb",
     "vehicles": "https://myride.bft.org/Realtime/GTFS_VehiclePositions.pb"
    },
    "live": {
-    "vehicles": 49,
-    "matched": 49,
-    "withRoute": 49
+    "vehicles": 38,
+    "matched": 38,
+    "withRoute": 38
    }
   },
   {
@@ -213,9 +159,9 @@
     "vehicles": "https://passio3.com/billings/passioTransit/gtfs/realtime/vehiclePositions"
    },
    "live": {
-    "vehicles": 12,
-    "matched": 12,
-    "withRoute": 12
+    "vehicles": 10,
+    "matched": 10,
+    "withRoute": 10
    }
   },
   {
@@ -260,7 +206,7 @@
    ],
    "stops": 2,
    "routes": 1,
-   "bytes": 1830
+   "bytes": 2258
   },
   {
    "id": "bloomington-transit-2066",
@@ -284,8 +230,8 @@
     "vehicles": "https://s3.amazonaws.com/etatransit.gtfs/bloomingtontransit.etaspot.net/position_updates.pb"
    },
    "live": {
-    "vehicles": 27,
-    "matched": 27,
+    "vehicles": 3,
+    "matched": 3,
     "withRoute": 0
    }
   },
@@ -304,7 +250,7 @@
    ],
    "stops": 6,
    "routes": 1,
-   "bytes": 57375
+   "bytes": 55071
   },
   {
    "id": "broward-county-transit-3534",
@@ -328,9 +274,9 @@
     "tripUpdates": "https://myride2.broward.org/gtfsrealtime/api/trips"
    },
    "live": {
-    "vehicles": 143,
-    "matched": 143,
-    "withRoute": 143
+    "vehicles": 117,
+    "matched": 117,
+    "withRoute": 117
    }
   },
   {
@@ -349,33 +295,6 @@
    "stops": 2,
    "routes": 1,
    "bytes": 19722
-  },
-  {
-   "id": "butler-transit-authority-tld-4659",
-   "key": "butler-transit-authority-tld-4659",
-   "name": "Butler Transit Authority",
-   "state": "Pennsylvania",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -80.115,
-    40.441,
-    -79.876,
-    40.901
-   ],
-   "stops": 203,
-   "routes": 8,
-   "bytes": 63636,
-   "feeds": {
-    "alerts": "https://butlerivl.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://butlerivl.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://butlerivl.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 4,
-    "matched": 4,
-    "withRoute": 4
-   }
   },
   {
    "id": "butte-regional-transit-b-line-ntd-90208",
@@ -399,9 +318,9 @@
     "alerts": "https://planmyride.blinetransit.com/gtfsrealtime/GTFS_ServiceAlerts.pb"
    },
    "live": {
-    "vehicles": 15,
-    "matched": 15,
-    "withRoute": 15
+    "vehicles": 7,
+    "matched": 7,
+    "withRoute": 7
    }
   },
   {
@@ -419,7 +338,7 @@
    ],
    "stops": 60,
    "routes": 5,
-   "bytes": 103294
+   "bytes": 103222
   },
   {
    "id": "cambria-county-transit-authority-tld-4671",
@@ -442,10 +361,27 @@
     "vehicles": "https://live.camtranbus.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 24,
-    "matched": 24,
-    "withRoute": 24
+    "vehicles": 1,
+    "matched": 1,
+    "withRoute": 1
    }
+  },
+  {
+   "id": "canby-ferry-605",
+   "key": "canby-ferry-605",
+   "name": "Canby Ferry",
+   "state": "Oregon",
+   "mode": "ferry",
+   "kind": "timetable",
+   "bbox": [
+    -122.693,
+    45.299,
+    -122.693,
+    45.301
+   ],
+   "stops": 2,
+   "routes": 1,
+   "bytes": 5848
   },
   {
    "id": "cape-lookout-national-seashore-3205",
@@ -486,9 +422,9 @@
     "vehicles": "https://www.goraleighlive.org/gtfsrt/vehicles"
    },
    "live": {
-    "vehicles": 79,
-    "matched": 79,
-    "withRoute": 79
+    "vehicles": 42,
+    "matched": 41,
+    "withRoute": 41
    }
   },
   {
@@ -513,63 +449,9 @@
     "vehicles": "https://cats.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=vehicleposition"
    },
    "live": {
-    "vehicles": 31,
-    "matched": 31,
-    "withRoute": 31
-   }
-  },
-  {
-   "id": "capital-area-transit-tld-4298",
-   "key": "capital-area-transit-tld-4298",
-   "name": "Capital Area Transit",
-   "state": "Pennsylvania",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -77.545,
-    40.048,
-    -76.646,
-    40.557
-   ],
-   "stops": 1394,
-   "routes": 29,
-   "bytes": 307083,
-   "feeds": {
-    "alerts": "https://cat.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=alert",
-    "tripUpdates": "https://cat.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=tripupdate",
-    "vehicles": "https://cat.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=vehicleposition"
-   },
-   "live": {
     "vehicles": 22,
     "matched": 22,
     "withRoute": 22
-   }
-  },
-  {
-   "id": "capital-area-transportation-authority-ca-402",
-   "key": "capital-area-transportation-authority-ca-402",
-   "name": "Capital Area Transportation Authority (CATA)",
-   "state": "Michigan",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -84.631,
-    42.567,
-    -84.174,
-    42.775
-   ],
-   "stops": 1367,
-   "routes": 64,
-   "bytes": 156378,
-   "feeds": {
-    "vehicles": "http://developers.cata.org/gtfsrt/vehicle/vehiclepositions.pb",
-    "alerts": "http://developers.cata.org/gtfsrt/alert/alerts.pb",
-    "tripUpdates": "http://developers.cata.org/gtfsrt/tripupdate/tripupdates.pb"
-   },
-   "live": {
-    "vehicles": 54,
-    "matched": 54,
-    "withRoute": 54
    }
   },
   {
@@ -587,16 +469,16 @@
    ],
    "stops": 2329,
    "routes": 69,
-   "bytes": 4896846,
+   "bytes": 4632730,
    "feeds": {
     "vehicles": "https://data.texas.gov/download/eiei-9rpf/application%2Foctet-stream",
     "alerts": "https://data.texas.gov/download/9zu9-jwr2/text%2Fplain",
     "tripUpdates": "https://data.texas.gov/download/rmk2-acnw/application%2Foctet-stream"
    },
    "live": {
-    "vehicles": 379,
-    "matched": 235,
-    "withRoute": 235
+    "vehicles": 266,
+    "matched": 168,
+    "withRoute": 168
    }
   },
   {
@@ -614,16 +496,16 @@
    ],
    "stops": 10,
    "routes": 1,
-   "bytes": 47976,
+   "bytes": 47922,
    "feeds": {
     "vehicles": "https://data.texas.gov/download/eiei-9rpf/application%2Foctet-stream",
     "alerts": "https://data.texas.gov/download/9zu9-jwr2/text%2Fplain",
     "tripUpdates": "https://data.texas.gov/download/rmk2-acnw/application%2Foctet-stream"
    },
    "live": {
-    "vehicles": 379,
-    "matched": 235,
-    "withRoute": 235
+    "vehicles": 266,
+    "matched": 168,
+    "withRoute": 168
    }
   },
   {
@@ -639,18 +521,18 @@
     -120.844,
     44.973
    ],
-   "stops": 233,
-   "routes": 22,
-   "bytes": 86757,
+   "stops": 237,
+   "routes": 21,
+   "bytes": 107055,
    "feeds": {
     "alerts": "https://passio3.com/cet/passioTransit/gtfs/realtime/serviceAlerts",
     "tripUpdates": "https://passio3.com/cet/passioTransit/gtfs/realtime/tripUpdates",
     "vehicles": "https://passio3.com/cet/passioTransit/gtfs/realtime/vehiclePositions"
    },
    "live": {
-    "vehicles": 18,
-    "matched": 18,
-    "withRoute": 18
+    "vehicles": 11,
+    "matched": 11,
+    "withRoute": 11
    }
   },
   {
@@ -683,9 +565,9 @@
     -122.108,
     47.975
    ],
-   "stops": 20,
+   "stops": 19,
    "routes": 2,
-   "bytes": 34876
+   "bytes": 33983
   },
   {
    "id": "central-puget-sound-regional-transit-aut-ntd-40-3",
@@ -702,7 +584,7 @@
    ],
    "stops": 100,
    "routes": 3,
-   "bytes": 1451900
+   "bytes": 2247393
   },
   {
    "id": "central-puget-sound-regional-transit-aut-ntd-40-4",
@@ -753,16 +635,16 @@
    ],
    "stops": 1916,
    "routes": 90,
-   "bytes": 536663,
+   "bytes": 487095,
    "feeds": {
     "alerts": "https://gtfs-rt.mtd.org/service-alerts",
     "tripUpdates": "https://gtfs-rt.mtd.org/trip-updates",
     "vehicles": "https://gtfs-rt.mtd.org/vehicle-positions"
    },
    "live": {
-    "vehicles": 72,
-    "matched": 71,
-    "withRoute": 71
+    "vehicles": 30,
+    "matched": 30,
+    "withRoute": 30
    }
   },
   {
@@ -787,8 +669,8 @@
     "vehicles": "http://mychtransit.org/gtfs-rt/vehiclepositions"
    },
    "live": {
-    "vehicles": 38,
-    "matched": 38,
+    "vehicles": 9,
+    "matched": 9,
     "withRoute": 0
    }
   },
@@ -814,9 +696,9 @@
     "vehicles": "https://gtfsrealtime.ridetransit.org/GTFSRealTime/Vehicle/VehiclePositions.pb"
    },
    "live": {
-    "vehicles": 126,
-    "matched": 126,
-    "withRoute": 126
+    "vehicles": 79,
+    "matched": 79,
+    "withRoute": 79
    }
   },
   {
@@ -841,9 +723,9 @@
     "vehicles": "https://gtfsrealtime.ridetransit.org/GTFSRealTime/Vehicle/VehiclePositions.pb"
    },
    "live": {
-    "vehicles": 126,
-    "matched": 126,
-    "withRoute": 126
+    "vehicles": 79,
+    "matched": 79,
+    "withRoute": 79
    }
   },
   {
@@ -885,9 +767,9 @@
     "alerts": "https://tmgtfsprd.sorttrpcloud.com/TMGTFSRealTimeWebService/alert/alerts.pb"
    },
    "live": {
-    "vehicles": 182,
-    "matched": 182,
-    "withRoute": 182
+    "vehicles": 103,
+    "matched": 103,
+    "withRoute": 103
    }
   },
   {
@@ -912,9 +794,9 @@
     "alerts": "https://tmgtfsprd.sorttrpcloud.com/TMGTFSRealTimeWebService/alert/alerts.pb"
    },
    "live": {
-    "vehicles": 182,
-    "matched": 182,
-    "withRoute": 182
+    "vehicles": 103,
+    "matched": 103,
+    "withRoute": 103
    }
   },
   {
@@ -939,62 +821,9 @@
     "vehicles": "https://passio3.com/irvine/passioTransit/gtfs/realtime/vehiclePositions"
    },
    "live": {
-    "vehicles": 6,
-    "matched": 6,
-    "withRoute": 6
-   }
-  },
-  {
-   "id": "city-of-jacksonville-tld-6735",
-   "key": "city-of-jacksonville-tld-6735",
-   "name": "City of Jacksonville",
-   "state": "North Carolina",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -77.473,
-    34.583,
-    -77.321,
-    34.802
-   ],
-   "stops": 198,
-   "routes": 5,
-   "bytes": 33804,
-   "feeds": {
-    "alerts": "https://passio3.com/jacksonville/passioTransit/gtfs/realtime/serviceAlerts",
-    "tripUpdates": "https://passio3.com/jacksonville/passioTransit/gtfs/realtime/tripUpdates",
-    "vehicles": "https://passio3.com/jacksonville/passioTransit/gtfs/realtime/vehiclePositions"
-   },
-   "live": {
-    "vehicles": 4,
-    "matched": 4,
-    "withRoute": 4
-   }
-  },
-  {
-   "id": "city-of-kokomo-ntd-50145",
-   "key": "city-of-kokomo-ntd-50145",
-   "name": "City of Kokomo",
-   "state": "Indiana",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -86.166,
-    40.42,
-    -86.099,
-    40.52
-   ],
-   "stops": 241,
-   "routes": 6,
-   "bytes": 22696,
-   "feeds": {
-    "tripUpdates": "https://drive.google.com/uc?export=download&id=1Ytg04NVUpr7b069y7GOn1kzdawhkemXm",
-    "vehicles": "https://drive.google.com/uc?export=download&id=12OWJm28dWakSVM3TnmajNWmUrmcytZPq"
-   },
-   "live": {
-    "vehicles": 4,
-    "matched": 4,
-    "withRoute": 4
+    "vehicles": 5,
+    "matched": 5,
+    "withRoute": 5
    }
   },
   {
@@ -1013,33 +842,6 @@
    "stops": 2,
    "routes": 1,
    "bytes": 3156
-  },
-  {
-   "id": "city-of-mobile-tld-6773",
-   "key": "city-of-mobile-tld-6773",
-   "name": "City of Mobile",
-   "state": "Alabama",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -88.201,
-    30.589,
-    -88.039,
-    30.739
-   ],
-   "stops": 610,
-   "routes": 11,
-   "bytes": 58522,
-   "feeds": {
-    "alerts": "https://realtimemobile.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://realtimemobile.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://realtimemobile.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 14,
-    "matched": 14,
-    "withRoute": 14
-   }
   },
   {
    "id": "city-of-santa-clarita-transit-tld-1256",
@@ -1063,8 +865,8 @@
     "vehicles": "http://apps.santaclaritatransit.com/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
    },
    "live": {
-    "vehicles": 22,
-    "matched": 21,
+    "vehicles": 29,
+    "matched": 28,
     "withRoute": 0
    }
   },
@@ -1106,9 +908,9 @@
     "vehicles": "https://bus.gocitybus.com/GTFSRT/GTFS_VehiclePositions.pb"
    },
    "live": {
-    "vehicles": 28,
-    "matched": 28,
-    "withRoute": 28
+    "vehicles": 6,
+    "matched": 6,
+    "withRoute": 6
    }
   },
   {
@@ -1133,9 +935,9 @@
     "vehicles": "https://passio3.com/clackamas/passioTransit/gtfs/realtime/vehiclePositions"
    },
    "live": {
-    "vehicles": 2,
-    "matched": 2,
-    "withRoute": 2
+    "vehicles": 5,
+    "matched": 5,
+    "withRoute": 5
    }
   },
   {
@@ -1160,9 +962,9 @@
     "vehicles": "https://passio3.com/clovis/passioTransit/gtfs/realtime/vehiclePositions"
    },
    "live": {
-    "vehicles": 15,
-    "matched": 15,
-    "withRoute": 15
+    "vehicles": 9,
+    "matched": 9,
+    "withRoute": 9
    }
   },
   {
@@ -1197,15 +999,15 @@
    ],
    "stops": 225,
    "routes": 7,
-   "bytes": 88730,
+   "bytes": 88694,
    "feeds": {
     "vehicles": "https://citycommbus.com/gtfs-rt/vehiclepositions",
     "tripUpdates": "https://citycommbus.com/gtfs-rt/tripupdates",
     "alerts": "https://citycommbus.com/gtfs-rt/alerts"
    },
    "live": {
-    "vehicles": 11,
-    "matched": 11,
+    "vehicles": 9,
+    "matched": 9,
     "withRoute": 0
    }
   },
@@ -1231,9 +1033,9 @@
     "tripUpdates": "https://s3.amazonaws.com/commtrans-realtime-prod/tripupdates.pb"
    },
    "live": {
-    "vehicles": 117,
-    "matched": 117,
-    "withRoute": 117
+    "vehicles": 114,
+    "matched": 114,
+    "withRoute": 114
    }
   },
   {
@@ -1268,43 +1070,16 @@
    ],
    "stops": 1423,
    "routes": 24,
-   "bytes": 171862,
+   "bytes": 518280,
    "feeds": {
     "alerts": "https://coltsivl.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
     "tripUpdates": "https://coltsivl.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
     "vehicles": "https://coltsivl.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 21,
-    "matched": 21,
-    "withRoute": 21
-   }
-  },
-  {
-   "id": "crawford-area-transportation-authority-tld-4674",
-   "key": "crawford-area-transportation-authority-tld-4674",
-   "name": "Crawford Area Transportation Authority",
-   "state": "Pennsylvania",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -80.307,
-    41.349,
-    -79.667,
-    41.729
-   ],
-   "stops": 270,
-   "routes": 23,
-   "bytes": 55986,
-   "feeds": {
-    "alerts": "https://catabus.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://catabus.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://catabus.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 7,
-    "matched": 7,
-    "withRoute": 7
+    "vehicles": 3,
+    "matched": 2,
+    "withRoute": 2
    }
   },
   {
@@ -1339,7 +1114,7 @@
    ],
    "stops": 22,
    "routes": 2,
-   "bytes": 50937
+   "bytes": 51342
   },
   {
    "id": "dallas-area-rapid-transit-dart-152",
@@ -1356,7 +1131,7 @@
    ],
    "stops": 67,
    "routes": 4,
-   "bytes": 514673
+   "bytes": 514916
   },
   {
    "id": "des-moines-area-regional-transit-authori-193",
@@ -1380,9 +1155,9 @@
     "vehicles": "https://www.ridedart.com/gtfs/real-time/vehicle-positions"
    },
    "live": {
-    "vehicles": 34,
-    "matched": 34,
-    "withRoute": 34
+    "vehicles": 16,
+    "matched": 16,
+    "withRoute": 16
    }
   },
   {
@@ -1417,7 +1192,7 @@
    ],
    "stops": 2,
    "routes": 1,
-   "bytes": 2949
+   "bytes": 2958
   },
   {
    "id": "embark-2062",
@@ -1451,43 +1226,16 @@
    ],
    "stops": 41,
    "routes": 5,
-   "bytes": 141313,
+   "bytes": 141196,
    "feeds": {
     "alerts": "https://emerygoround.tripshot.com/v1/gtfs/realtime/feed/egr?types=Alert",
     "tripUpdates": "https://emerygoround.tripshot.com/v1/gtfs/realtime/feed/egr?types=TripUpdate",
     "vehicles": "https://emerygoround.tripshot.com/v1/gtfs/realtime/feed/egr?types=VehiclePosition"
    },
    "live": {
-    "vehicles": 13,
-    "matched": 13,
+    "vehicles": 7,
+    "matched": 7,
     "withRoute": 0
-   }
-  },
-  {
-   "id": "endless-mountains-transportation-authori-tld-7021",
-   "key": "endless-mountains-transportation-authori-tld-7021",
-   "name": "Endless Mountains Transportation Authority",
-   "state": "New York",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -77.546,
-    41.424,
-    -76.25,
-    42.002
-   ],
-   "stops": 144,
-   "routes": 11,
-   "bytes": 212240,
-   "feeds": {
-    "alerts": "https://best.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://best.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://best.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 9,
-    "matched": 9,
-    "withRoute": 9
    }
   },
   {
@@ -1512,9 +1260,9 @@
     "vehicles": "https://fact.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 2,
-    "matched": 2,
-    "withRoute": 2
+    "vehicles": 1,
+    "matched": 1,
+    "withRoute": 1
    }
   },
   {
@@ -1532,7 +1280,7 @@
    ],
    "stops": 17,
    "routes": 1,
-   "bytes": 13937
+   "bytes": 14162
   },
   {
    "id": "fort-matanzas-national-monument-tld-6905",
@@ -1549,7 +1297,7 @@
    ],
    "stops": 2,
    "routes": 1,
-   "bytes": 1603
+   "bytes": 1549
   },
   {
    "id": "fort-sumter-and-fort-moultrie-national-h-tld-6906",
@@ -1567,76 +1315,6 @@
    "stops": 3,
    "routes": 2,
    "bytes": 3147
-  },
-  {
-   "id": "fort-worth-transit-authority-885",
-   "key": "fort-worth-transit-authority-885-subway",
-   "name": "Fort Worth Transit Authority",
-   "state": "Texas",
-   "mode": "subway",
-   "kind": "timetable",
-   "bbox": [
-    -97.479,
-    32.563,
-    -97.038,
-    32.958
-   ],
-   "stops": 9,
-   "routes": 1,
-   "bytes": 45408
-  },
-  {
-   "id": "frederick-county-transit-2432",
-   "key": "frederick-county-transit-2432",
-   "name": "Frederick County TransIT",
-   "state": "Maryland",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -77.665,
-    39.274,
-    -77.318,
-    39.705
-   ],
-   "stops": 355,
-   "routes": 17,
-   "bytes": 79780,
-   "feeds": {
-    "tripUpdates": "https://passio3.com/frederick/passioTransit/gtfs/realtime/tripUpdates",
-    "vehicles": "https://passio3.com/frederick/passioTransit/gtfs/realtime/vehiclePositions"
-   },
-   "live": {
-    "vehicles": 15,
-    "matched": 15,
-    "withRoute": 15
-   }
-  },
-  {
-   "id": "freedom-transit-tld-4134",
-   "key": "freedom-transit-tld-4134",
-   "name": "Freedom Transit",
-   "state": "Pennsylvania",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -80.283,
-    40.156,
-    -79.926,
-    40.445
-   ],
-   "stops": 139,
-   "routes": 7,
-   "bytes": 113446,
-   "feeds": {
-    "alerts": "https://freedom.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://freedom.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://freedom.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 7,
-    "matched": 7,
-    "withRoute": 7
-   }
   },
   {
    "id": "galveston-island-transit-2861",
@@ -1677,9 +1355,9 @@
     "vehicles": "https://www.gocarylive.org/gtfs/Realtime/GTFS_VehiclePositions.pb"
    },
    "live": {
-    "vehicles": 16,
-    "matched": 16,
-    "withRoute": 16
+    "vehicles": 3,
+    "matched": 3,
+    "withRoute": 3
    }
   },
   {
@@ -1695,19 +1373,36 @@
     -78.779,
     36.101
    ],
-   "stops": 831,
+   "stops": 852,
    "routes": 17,
-   "bytes": 111698,
+   "bytes": 170826,
    "feeds": {
     "alerts": "https://godurham.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
     "tripUpdates": "https://godurham.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
     "vehicles": "https://godurham.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 48,
-    "matched": 48,
-    "withRoute": 48
+    "vehicles": 35,
+    "matched": 35,
+    "withRoute": 35
    }
+  },
+  {
+   "id": "golden-gate-national-recreation-area-alc-3208",
+   "key": "golden-gate-national-recreation-area-alc-3208",
+   "name": "Golden Gate National Recreation Area (Alcatraz Island) (Alcatraz Cruises Ferry)",
+   "state": "California",
+   "mode": "ferry",
+   "kind": "timetable",
+   "bbox": [
+    -122.421,
+    37.807,
+    -122.404,
+    37.827
+   ],
+   "stops": 2,
+   "routes": 2,
+   "bytes": 3896
   },
   {
    "id": "golden-gate-transit-67",
@@ -1724,34 +1419,7 @@
    ],
    "stops": 6,
    "routes": 5,
-   "bytes": 20278
-  },
-  {
-   "id": "greater-cleveland-regional-transit-autho-406",
-   "key": "greater-cleveland-regional-transit-autho-406-bus",
-   "name": "Greater Cleveland Regional Transit Authority",
-   "state": "Ohio",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -81.967,
-    41.283,
-    -81.438,
-    41.637
-   ],
-   "stops": 5413,
-   "routes": 44,
-   "bytes": 15123966,
-   "feeds": {
-    "vehicles": "https://gtfs-rt.gcrta.vontascloud.com/TMGTFSRealTimeWebService/Vehicle/VehiclePositions.pb",
-    "tripUpdates": "https://gtfs-rt.gcrta.vontascloud.com/TMGTFSRealTimeWebService/TripUpdate/TripUpdates.pb",
-    "alerts": "https://gtfs-rt.gcrta.vontascloud.com/TMGTFSRealTimeWebService/Alert/Alerts.pb"
-   },
-   "live": {
-    "vehicles": 319,
-    "matched": 203,
-    "withRoute": 203
-   }
+   "bytes": 20498
   },
   {
    "id": "greater-cleveland-regional-transit-autho-406",
@@ -1759,7 +1427,7 @@
    "name": "Greater Cleveland Regional Transit Authority",
    "state": "Ohio",
    "mode": "subway",
-   "kind": "live",
+   "kind": "timetable",
    "bbox": [
     -81.967,
     41.283,
@@ -1768,16 +1436,16 @@
    ],
    "stops": 104,
    "routes": 4,
-   "bytes": 699473,
+   "bytes": 607907,
    "feeds": {
     "vehicles": "https://gtfs-rt.gcrta.vontascloud.com/TMGTFSRealTimeWebService/Vehicle/VehiclePositions.pb",
     "tripUpdates": "https://gtfs-rt.gcrta.vontascloud.com/TMGTFSRealTimeWebService/TripUpdate/TripUpdates.pb",
     "alerts": "https://gtfs-rt.gcrta.vontascloud.com/TMGTFSRealTimeWebService/Alert/Alerts.pb"
    },
    "live": {
-    "vehicles": 319,
-    "matched": 203,
-    "withRoute": 203
+    "vehicles": 211,
+    "matched": 106,
+    "withRoute": 106
    }
   },
   {
@@ -1802,9 +1470,9 @@
     "vehicles": "https://clk.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=vehicleposition"
    },
    "live": {
-    "vehicles": 20,
-    "matched": 20,
-    "withRoute": 20
+    "vehicles": 14,
+    "matched": 12,
+    "withRoute": 12
    }
   },
   {
@@ -1828,9 +1496,9 @@
     "vehicles": "https://gtfsrt.greenlink.cadavl.com/ProfilGtfsRt2_0RSProducer-GTA/VehiclePosition.pb"
    },
    "live": {
-    "vehicles": 19,
-    "matched": 18,
-    "withRoute": 18
+    "vehicles": 14,
+    "matched": 12,
+    "withRoute": 12
    }
   },
   {
@@ -1872,36 +1540,9 @@
     "vehicles": "https://realtimegwinnett.availtec.com/InfoPoint/gtfs-realtime.ashx?type=vehicleposition"
    },
    "live": {
-    "vehicles": 28,
-    "matched": 28,
-    "withRoute": 28
-   }
-  },
-  {
-   "id": "hazleton-public-transit-tld-4665",
-   "key": "hazleton-public-transit-tld-4665",
-   "name": "Hazleton Public Transit",
-   "state": "Pennsylvania",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -76.104,
-    40.901,
-    -75.812,
-    41.268
-   ],
-   "stops": 106,
-   "routes": 11,
-   "bytes": 51765,
-   "feeds": {
-    "alerts": "https://realtimehpts.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://realtimehpts.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://realtimehpts.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 8,
-    "matched": 8,
-    "withRoute": 8
+    "vehicles": 2,
+    "matched": 2,
+    "withRoute": 2
    }
   },
   {
@@ -1919,7 +1560,7 @@
    ],
    "stops": 14,
    "routes": 2,
-   "bytes": 233937,
+   "bytes": 316795,
    "feeds": {
     "tripUpdates": "http://api.tampa.onebusaway.org:8088/trip-updates",
     "vehicles": "http://api.tampa.onebusaway.org:8088/vehicle-positions"
@@ -1964,9 +1605,9 @@
     "vehicles": "https://indigobus.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 8,
-    "matched": 8,
-    "withRoute": 8
+    "vehicles": 1,
+    "matched": 1,
+    "withRoute": 1
    }
   },
   {
@@ -2001,43 +1642,16 @@
    ],
    "stops": 1118,
    "routes": 30,
-   "bytes": 155069,
+   "bytes": 146943,
    "feeds": {
     "vehicles": "https://its.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition",
     "alerts": "https://its.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
     "tripUpdates": "https://its.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate"
    },
    "live": {
-    "vehicles": 61,
-    "matched": 61,
-    "withRoute": 61
-   }
-  },
-  {
-   "id": "kalamazoo-metro-transit-tld-674",
-   "key": "kalamazoo-metro-transit-tld-674",
-   "name": "Kalamazoo Metro Transit",
-   "state": "Michigan",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -85.691,
-    42.165,
-    -85.51,
-    42.333
-   ],
-   "stops": 701,
-   "routes": 21,
-   "bytes": 86569,
-   "feeds": {
-    "alerts": "https://trackmybus.kmetro.org/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://trackmybus.kmetro.org/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://trackmybus.kmetro.org/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 29,
-    "matched": 29,
-    "withRoute": 29
+    "vehicles": 60,
+    "matched": 60,
+    "withRoute": 60
    }
   },
   {
@@ -2055,7 +1669,7 @@
    ],
    "stops": 34,
    "routes": 1,
-   "bytes": 317506
+   "bytes": 317434
   },
   {
    "id": "ketchikan-gateway-borough-244",
@@ -2096,9 +1710,9 @@
     "vehicles": "https://s3.amazonaws.com/kcm-alerts-realtime-prod/vehiclepositions.pb"
    },
    "live": {
-    "vehicles": 513,
-    "matched": 513,
-    "withRoute": 513
+    "vehicles": 512,
+    "matched": 512,
+    "withRoute": 512
    }
   },
   {
@@ -2123,9 +1737,9 @@
     "vehicles": "https://s3.amazonaws.com/kcm-alerts-realtime-prod/vehiclepositions.pb"
    },
    "live": {
-    "vehicles": 513,
-    "matched": 513,
-    "withRoute": 513
+    "vehicles": 512,
+    "matched": 512,
+    "withRoute": 512
    }
   },
   {
@@ -2150,9 +1764,9 @@
     "vehicles": "https://s3.amazonaws.com/kcm-alerts-realtime-prod/vehiclepositions.pb"
    },
    "live": {
-    "vehicles": 513,
-    "matched": 513,
-    "withRoute": 513
+    "vehicles": 512,
+    "matched": 512,
+    "withRoute": 512
    }
   },
   {
@@ -2177,8 +1791,8 @@
     "vehicles": "http://kart.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
    },
    "live": {
-    "vehicles": 14,
-    "matched": 14,
+    "vehicles": 10,
+    "matched": 9,
     "withRoute": 0
    }
   },
@@ -2204,8 +1818,8 @@
     "alerts": "https://knoxville.syncromatics.com/gtfs-rt/alerts"
    },
    "live": {
-    "vehicles": 33,
-    "matched": 33,
+    "vehicles": 19,
+    "matched": 19,
     "withRoute": 0
    }
   },
@@ -2282,9 +1896,35 @@
     "vehicles": "https://realtime.lebanontransit.org/InfoPoint/gtfs-realtime.ashx?type=vehicleposition"
    },
    "live": {
-    "vehicles": 9,
-    "matched": 9,
-    "withRoute": 9
+    "vehicles": 1,
+    "matched": 1,
+    "withRoute": 1
+   }
+  },
+  {
+   "id": "link-transit-275",
+   "key": "link-transit-275",
+   "name": "Link Transit",
+   "state": "Washington",
+   "mode": "bus",
+   "kind": "live",
+   "bbox": [
+    -120.674,
+    47.292,
+    -119.98,
+    47.885
+   ],
+   "stops": 629,
+   "routes": 22,
+   "bytes": 134561,
+   "feeds": {
+    "tripUpdates": "https://link.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
+    "vehicles": "https://link.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
+   },
+   "live": {
+    "vehicles": 18,
+    "matched": 18,
+    "withRoute": 18
    }
   },
   {
@@ -2302,7 +1942,7 @@
    ],
    "stops": 114,
    "routes": 6,
-   "bytes": 2136473
+   "bytes": 1803651
   },
   {
    "id": "lummi-island-ferry-2319",
@@ -2319,7 +1959,7 @@
    ],
    "stops": 2,
    "routes": 1,
-   "bytes": 26027
+   "bytes": 25955
   },
   {
    "id": "luzerne-county-transportation-authority-tld-4555",
@@ -2342,9 +1982,9 @@
     "vehicles": "https://realtimelctabus.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 25,
-    "matched": 25,
-    "withRoute": 25
+    "vehicles": 3,
+    "matched": 3,
+    "withRoute": 3
    }
   },
   {
@@ -2369,9 +2009,9 @@
     "vehicles": "https://realtimemcat.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 19,
-    "matched": 19,
-    "withRoute": 19
+    "vehicles": 2,
+    "matched": 2,
+    "withRoute": 2
    }
   },
   {
@@ -2389,7 +2029,7 @@
    ],
    "stops": 67,
    "routes": 1,
-   "bytes": 213792
+   "bytes": 214116
   },
   {
    "id": "maryland-transit-administration-metro-su-470",
@@ -2406,7 +2046,7 @@
    ],
    "stops": 26,
    "routes": 1,
-   "bytes": 84345
+   "bytes": 84669
   },
   {
    "id": "mckinney-avenue-transit-authority-ntd-60133",
@@ -2440,7 +2080,7 @@
    ],
    "stops": 80,
    "routes": 3,
-   "bytes": 379001
+   "bytes": 378992
   },
   {
    "id": "metro-north-railroad-524",
@@ -2457,7 +2097,7 @@
    ],
    "stops": 113,
    "routes": 6,
-   "bytes": 4155013,
+   "bytes": 3708677,
    "feeds": {
     "alerts": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fmnr-alerts",
     "tripUpdates": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/mnr%2Fgtfs-mnr"
@@ -2476,18 +2116,18 @@
     -92.806,
     45.333
    ],
-   "stops": 8194,
+   "stops": 8207,
    "routes": 123,
-   "bytes": 1028057,
+   "bytes": 1030888,
    "feeds": {
     "tripUpdates": "https://svc.metrotransit.org/mtgtfs/tripupdates.pb",
     "alerts": "https://svc.metrotransit.org/mtgtfs/alerts.pb",
     "vehicles": "https://svc.metrotransit.org/mtgtfs/vehiclepositions.pb"
    },
    "live": {
-    "vehicles": 810,
-    "matched": 810,
-    "withRoute": 810
+    "vehicles": 427,
+    "matched": 427,
+    "withRoute": 427
    }
   },
   {
@@ -2512,9 +2152,9 @@
     "vehicles": "https://svc.metrotransit.org/mtgtfs/vehiclepositions.pb"
    },
    "live": {
-    "vehicles": 810,
-    "matched": 810,
-    "withRoute": 810
+    "vehicles": 427,
+    "matched": 427,
+    "withRoute": 427
    }
   },
   {
@@ -2532,16 +2172,16 @@
    ],
    "stops": 1660,
    "routes": 29,
-   "bytes": 401374,
+   "bytes": 402427,
    "feeds": {
     "alerts": "https://metromap.cityofmadison.com/gtfsrt/alerts",
     "tripUpdates": "https://metromap.cityofmadison.com/gtfsrt/trips",
     "vehicles": "https://metromap.cityofmadison.com/gtfsrt/vehicles"
    },
    "live": {
-    "vehicles": 91,
-    "matched": 86,
-    "withRoute": 86
+    "vehicles": 44,
+    "matched": 40,
+    "withRoute": 40
    }
   },
   {
@@ -2559,7 +2199,7 @@
    ],
    "stops": 67,
    "routes": 7,
-   "bytes": 49911,
+   "bytes": 49902,
    "feeds": {
     "alerts": "https://cdn.simplifytransit.com/metrolink/alerts/service-alerts.pb"
    }
@@ -2579,7 +2219,7 @@
    ],
    "stops": 42,
    "routes": 1,
-   "bytes": 199655
+   "bytes": 154610
   },
   {
    "id": "metropolitan-transit-authority-mta-511",
@@ -2596,7 +2236,7 @@
    ],
    "stops": 949,
    "routes": 28,
-   "bytes": 29965811
+   "bytes": 29687455
   },
   {
    "id": "metropolitan-transit-authority-mta-516",
@@ -2674,9 +2314,9 @@
     "vehicles": "https://tulsa.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 41,
-    "matched": 41,
-    "withRoute": 41
+    "vehicles": 6,
+    "matched": 6,
+    "withRoute": 6
    }
   },
   {
@@ -2726,18 +2366,18 @@
     -79.84,
     40.454
    ],
-   "stops": 286,
-   "routes": 10,
-   "bytes": 129351,
+   "stops": 284,
+   "routes": 8,
+   "bytes": 112757,
    "feeds": {
     "alerts": "https://mmvta.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=alert",
     "tripUpdates": "https://mmvta.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=tripupdate",
     "vehicles": "https://mmvta.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=vehicleposition"
    },
    "live": {
-    "vehicles": 11,
-    "matched": 11,
-    "withRoute": 11
+    "vehicles": 1,
+    "matched": 1,
+    "withRoute": 1
    }
   },
   {
@@ -2761,9 +2401,9 @@
     "vehicles": "https://passio3.com/9town/passioTransit/gtfs/realtime"
    },
    "live": {
-    "vehicles": 12,
-    "matched": 12,
-    "withRoute": 12
+    "vehicles": 4,
+    "matched": 4,
+    "withRoute": 4
    }
   },
   {
@@ -2788,9 +2428,9 @@
     "alerts": "https://ponytracker.availtec.com/InfoPoint/gtfs-realtime.ashx?type=alert"
    },
    "live": {
-    "vehicles": 7,
-    "matched": 7,
-    "withRoute": 7
+    "vehicles": 3,
+    "matched": 3,
+    "withRoute": 3
    }
   },
   {
@@ -2815,36 +2455,9 @@
     "tripUpdates": "https://mbl.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate"
    },
    "live": {
-    "vehicles": 37,
-    "matched": 37,
-    "withRoute": 37
-   }
-  },
-  {
-   "id": "mountain-line-292",
-   "key": "mountain-line-292",
-   "name": "Mountain Line",
-   "state": "Montana",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -114.088,
-    46.82,
-    -113.865,
-    46.924
-   ],
-   "stops": 334,
-   "routes": 13,
-   "bytes": 278630,
-   "feeds": {
-    "alerts": "https://bt.mountainline.com/gtfsrt/alerts",
-    "tripUpdates": "https://bt.mountainline.com/gtfsrt/trips",
-    "vehicles": "https://bt.mountainline.com/gtfsrt/vehicles"
-   },
-   "live": {
-    "vehicles": 24,
-    "matched": 16,
-    "withRoute": 16
+    "vehicles": 36,
+    "matched": 36,
+    "withRoute": 36
    }
   },
   {
@@ -2862,124 +2475,43 @@
    ],
    "stops": 178,
    "routes": 9,
-   "bytes": 430271,
+   "bytes": 804698,
    "feeds": {
     "vehicles": "https://mountainline.syncromatics.com/gtfs-rt/vehiclepositions",
     "tripUpdates": "https://mountainline.syncromatics.com/gtfs-rt/tripupdates",
     "alerts": "https://mountainline.syncromatics.com/gtfs-rt/alerts"
    },
    "live": {
-    "vehicles": 22,
-    "matched": 22,
-    "withRoute": 0
-   }
-  },
-  {
-   "id": "muskegon-area-transit-system-tld-4831",
-   "key": "muskegon-area-transit-system-tld-4831",
-   "name": "Muskegon Area Transit System",
-   "state": "Michigan",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -86.278,
-    43.132,
-    -86.172,
-    43.248
-   ],
-   "stops": 313,
-   "routes": 7,
-   "bytes": 65323,
-   "feeds": {
-    "alerts": "https://muskegon.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/alert",
-    "tripUpdates": "https://muskegon.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/tripupdate",
-    "vehicles": "https://muskegon.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
-   },
-   "live": {
-    "vehicles": 8,
-    "matched": 8,
-    "withRoute": 0
-   }
-  },
-  {
-   "id": "nashville-mta-wego-public-transit-360",
-   "key": "nashville-mta-wego-public-transit-360-bus",
-   "name": "Nashville MTA WeGo Public Transit",
-   "state": "Tennessee",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -87.379,
-    35.742,
-    -86.297,
-    36.525
-   ],
-   "stops": 1603,
-   "routes": 36,
-   "bytes": 3567541,
-   "feeds": {
-    "tripUpdates": "http://transitdata.nashvillemta.org/TMGTFSRealTimeWebService/tripupdate/tripupdates.pb",
-    "alerts": "http://transitdata.nashvillemta.org/TMGTFSRealTimeWebService/alert/alerts.pb",
-    "vehicles": "http://transitdata.nashvillemta.org/TMGTFSRealTimeWebService/vehicle/vehiclepositions.pb"
-   },
-   "live": {
-    "vehicles": 201,
-    "matched": 126,
-    "withRoute": 126
-   }
-  },
-  {
-   "id": "nashville-mta-wego-public-transit-360",
-   "key": "nashville-mta-wego-public-transit-360-rail",
-   "name": "Nashville MTA WeGo Public Transit",
-   "state": "Tennessee",
-   "mode": "rail",
-   "kind": "live",
-   "bbox": [
-    -87.379,
-    35.742,
-    -86.297,
-    36.525
-   ],
-   "stops": 7,
-   "routes": 1,
-   "bytes": 9820,
-   "feeds": {
-    "tripUpdates": "http://transitdata.nashvillemta.org/TMGTFSRealTimeWebService/tripupdate/tripupdates.pb",
-    "alerts": "http://transitdata.nashvillemta.org/TMGTFSRealTimeWebService/alert/alerts.pb",
-    "vehicles": "http://transitdata.nashvillemta.org/TMGTFSRealTimeWebService/vehicle/vehiclepositions.pb"
-   },
-   "live": {
-    "vehicles": 201,
-    "matched": 126,
-    "withRoute": 126
-   }
-  },
-  {
-   "id": "new-castle-area-transit-authority-tld-7030",
-   "key": "new-castle-area-transit-authority-tld-7030",
-   "name": "New Castle Area Transit Authority",
-   "state": "Pennsylvania",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -80.518,
-    40.445,
-    -79.914,
-    41.241
-   ],
-   "stops": 127,
-   "routes": 16,
-   "bytes": 111350,
-   "feeds": {
-    "alerts": "https://ncata.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://ncata.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://ncata.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
     "vehicles": 14,
     "matched": 14,
-    "withRoute": 14
+    "withRoute": 0
+   }
+  },
+  {
+   "id": "nashville-mta-wego-public-transit-360",
+   "key": "nashville-mta-wego-public-transit-360",
+   "name": "Nashville MTA WeGo Public Transit",
+   "state": "Tennessee",
+   "mode": "bus",
+   "kind": "live",
+   "bbox": [
+    -87.379,
+    35.742,
+    -86.297,
+    36.525
+   ],
+   "stops": 1612,
+   "routes": 38,
+   "bytes": 6943237,
+   "feeds": {
+    "tripUpdates": "http://transitdata.nashvillemta.org/TMGTFSRealTimeWebService/tripupdate/tripupdates.pb",
+    "alerts": "http://transitdata.nashvillemta.org/TMGTFSRealTimeWebService/alert/alerts.pb",
+    "vehicles": "http://transitdata.nashvillemta.org/TMGTFSRealTimeWebService/vehicle/vehiclepositions.pb"
+   },
+   "live": {
+    "vehicles": 120,
+    "matched": 75,
+    "withRoute": 76
    }
   },
   {
@@ -2995,9 +2527,9 @@
     -73.988,
     41.472
    ],
-   "stops": 165,
+   "stops": 164,
    "routes": 14,
-   "bytes": 910934
+   "bytes": 891242
   },
   {
    "id": "new-jersey-transit-nj-transit-509",
@@ -3051,33 +2583,6 @@
    "bytes": 803602
   },
   {
-   "id": "new-river-transit-authority-tld-6713",
-   "key": "new-river-transit-authority-tld-6713",
-   "name": "New River Transit Authority",
-   "state": "West Virginia",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -81.54,
-    37.57,
-    -81.104,
-    38.057
-   ],
-   "stops": 55,
-   "routes": 6,
-   "bytes": 48912,
-   "feeds": {
-    "alerts": "https://passio3.com/beckley/passioTransit/gtfs/realtime/serviceAlerts",
-    "tripUpdates": "https://passio3.com/beckley/passioTransit/gtfs/realtime/tripUpdates",
-    "vehicles": "https://passio3.com/beckley/passioTransit/gtfs/realtime/vehiclePositions"
-   },
-   "live": {
-    "vehicles": 5,
-    "matched": 5,
-    "withRoute": 5
-   }
-  },
-  {
    "id": "niagara-frontier-transportation-authorit-tld-6748",
    "key": "niagara-frontier-transportation-authorit-tld-6748",
    "name": "Niagara Frontier Transportation Authority",
@@ -3116,9 +2621,9 @@
     "vehicles": "https://passio3.com/ncstateuni/passioTransit/gtfs/realtime/vehiclePositions"
    },
    "live": {
-    "vehicles": 24,
-    "matched": 24,
-    "withRoute": 24
+    "vehicles": 1,
+    "matched": 1,
+    "withRoute": 1
    }
   },
   {
@@ -3134,18 +2639,18 @@
     -105.21,
     36.979
    ],
-   "stops": 390,
+   "stops": 392,
    "routes": 23,
-   "bytes": 264402,
+   "bytes": 282014,
    "feeds": {
     "alerts": "https://bluebustracker.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
     "tripUpdates": "https://bluebustracker.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
     "vehicles": "https://bluebustracker.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 12,
-    "matched": 12,
-    "withRoute": 12
+    "vehicles": 1,
+    "matched": 1,
+    "withRoute": 1
    }
   },
   {
@@ -3170,9 +2675,9 @@
     "vehicles": "https://nts.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 21,
-    "matched": 21,
-    "withRoute": 21
+    "vehicles": 15,
+    "matched": 15,
+    "withRoute": 15
    }
   },
   {
@@ -3190,7 +2695,7 @@
    ],
    "stops": 444,
    "routes": 12,
-   "bytes": 747200,
+   "bytes": 747199,
    "feeds": {
     "alerts": "http://rt.pasadenatransit.net/rtt/public/utility/gtfsrealtime.aspx/alert",
     "tripUpdates": "http://rt.pasadenatransit.net/rtt/public/utility/gtfsrealtime.aspx/tripupdate",
@@ -3198,7 +2703,7 @@
    },
    "live": {
     "vehicles": 21,
-    "matched": 21,
+    "matched": 20,
     "withRoute": 0
    }
   },
@@ -3217,7 +2722,7 @@
    ],
    "stops": 14,
    "routes": 1,
-   "bytes": 76699
+   "bytes": 59237
   },
   {
    "id": "patriots-party-boats-424",
@@ -3237,33 +2742,6 @@
    "bytes": 3112
   },
   {
-   "id": "philomath-connection-2205",
-   "key": "philomath-connection-2205",
-   "name": "Philomath Connection",
-   "state": "Oregon",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -123.377,
-    44.539,
-    -123.263,
-    44.569
-   ],
-   "stops": 41,
-   "routes": 1,
-   "bytes": 13940,
-   "feeds": {
-    "alerts": "http://www.corvallistransit.com/rtt/public/utility/gtfsrealtime.aspx/alert?ProjectID=PC",
-    "tripUpdates": "http://www.corvallistransit.com/rtt/public/utility/gtfsrealtime.aspx/tripupdate?ProjectID=PC",
-    "vehicles": "http://www.corvallistransit.com/rtt/public/utility/gtfsrealtime.aspx/vehicleposition?ProjectID=PC"
-   },
-   "live": {
-    "vehicles": 1,
-    "matched": 1,
-    "withRoute": 0
-   }
-  },
-  {
    "id": "pierce-county-ferries-tld-2289",
    "key": "pierce-county-ferries-tld-2289",
    "name": "Pierce County Ferries",
@@ -3278,7 +2756,7 @@
    ],
    "stops": 3,
    "routes": 2,
-   "bytes": 8993
+   "bytes": 12156
   },
   {
    "id": "pottstown-area-rapid-transit-tld-7025",
@@ -3302,9 +2780,9 @@
     "vehicles": "https://part.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 4,
-    "matched": 4,
-    "withRoute": 4
+    "vehicles": 1,
+    "matched": 1,
+    "withRoute": 1
    }
   },
   {
@@ -3356,7 +2834,7 @@
    ],
    "stops": 45,
    "routes": 4,
-   "bytes": 203557
+   "bytes": 203485
   },
   {
    "id": "regional-transportation-district-2054",
@@ -3373,7 +2851,7 @@
    ],
    "stops": 96,
    "routes": 6,
-   "bytes": 598860
+   "bytes": 598788
   },
   {
    "id": "regional-transportation-district-rtd-178",
@@ -3388,18 +2866,18 @@
     -104.67,
     40.59
    ],
-   "stops": 7405,
+   "stops": 7403,
    "routes": 121,
-   "bytes": 1072435,
+   "bytes": 19253240,
    "feeds": {
     "tripUpdates": "https://www.rtd-denver.com/files/gtfs-rt/TripUpdate.pb",
     "alerts": "https://www.rtd-denver.com/files/gtfs-rt/Alerts.pb",
     "vehicles": "https://www.rtd-denver.com/files/gtfs-rt/VehiclePosition.pb"
    },
    "live": {
-    "vehicles": 538,
-    "matched": 447,
-    "withRoute": 447
+    "vehicles": 360,
+    "matched": 285,
+    "withRoute": 285
    }
   },
   {
@@ -3417,16 +2895,16 @@
    ],
    "stops": 45,
    "routes": 4,
-   "bytes": 10421,
+   "bytes": 397264,
    "feeds": {
     "tripUpdates": "https://www.rtd-denver.com/files/gtfs-rt/TripUpdate.pb",
     "alerts": "https://www.rtd-denver.com/files/gtfs-rt/Alerts.pb",
     "vehicles": "https://www.rtd-denver.com/files/gtfs-rt/VehiclePosition.pb"
    },
    "live": {
-    "vehicles": 538,
-    "matched": 447,
-    "withRoute": 447
+    "vehicles": 360,
+    "matched": 285,
+    "withRoute": 285
    }
   },
   {
@@ -3444,16 +2922,16 @@
    ],
    "stops": 95,
    "routes": 6,
-   "bytes": 32529,
+   "bytes": 1078061,
    "feeds": {
     "tripUpdates": "https://www.rtd-denver.com/files/gtfs-rt/TripUpdate.pb",
     "alerts": "https://www.rtd-denver.com/files/gtfs-rt/Alerts.pb",
     "vehicles": "https://www.rtd-denver.com/files/gtfs-rt/VehiclePosition.pb"
    },
    "live": {
-    "vehicles": 538,
-    "matched": 447,
-    "withRoute": 447
+    "vehicles": 360,
+    "matched": 285,
+    "withRoute": 285
    }
   },
   {
@@ -3469,17 +2947,17 @@
     -104.815,
     40.59
    ],
-   "stops": 41,
-   "routes": 5,
-   "bytes": 147632,
+   "stops": 46,
+   "routes": 6,
+   "bytes": 207842,
    "feeds": {
     "tripUpdates": "https://www.rtd-denver.com/files/bustang/gtfs-rt/Bustang_TripUpdate.pb",
     "vehicles": "https://www.rtd-denver.com/files/bustang/gtfs-rt/Bustang_VehiclePosition.pb"
    },
    "live": {
-    "vehicles": 14,
-    "matched": 14,
-    "withRoute": 14
+    "vehicles": 11,
+    "matched": 11,
+    "withRoute": 11
    }
   },
   {
@@ -3504,9 +2982,9 @@
     "vehicles": "http://realtime.ripta.com:81/api/vehiclepositions?format=gtfs.proto"
    },
    "live": {
-    "vehicles": 128,
-    "matched": 128,
-    "withRoute": 128
+    "vehicles": 48,
+    "matched": 48,
+    "withRoute": 48
    }
   },
   {
@@ -3524,16 +3002,16 @@
    ],
    "stops": 1260,
    "routes": 24,
-   "bytes": 136497,
+   "bytes": 136554,
    "feeds": {
     "alerts": "https://my.ridervt.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
     "tripUpdates": "https://my.ridervt.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
     "vehicles": "https://my.ridervt.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 12,
-    "matched": 12,
-    "withRoute": 12
+    "vehicles": 2,
+    "matched": 2,
+    "withRoute": 2
    }
   },
   {
@@ -3551,16 +3029,16 @@
    ],
    "stops": 2157,
    "routes": 39,
-   "bytes": 4160204,
+   "bytes": 3593946,
    "feeds": {
     "tripUpdates": "https://rtabus.com/gtfsrt/trips",
     "alerts": "https://rtabus.com/gtfsrt/alerts",
     "vehicles": "https://rtabus.com/gtfsrt/vehicles"
    },
    "live": {
-    "vehicles": 154,
-    "matched": 104,
-    "withRoute": 104
+    "vehicles": 143,
+    "matched": 99,
+    "withRoute": 99
    }
   },
   {
@@ -3583,9 +3061,9 @@
     "vehicles": "https://api.rgrta.com/rtgvehicles?key=00e2dbf6b15742febb37d0a1d7d3acd5"
    },
    "live": {
-    "vehicles": 124,
-    "matched": 124,
-    "withRoute": 120
+    "vehicles": 37,
+    "matched": 37,
+    "withRoute": 36
    }
   },
   {
@@ -3610,8 +3088,8 @@
     "vehicles": "https://gtfsrt.rvtd.cadavl.com/ProfilGtfsRt2_0RSProducer-RVTD/VehiclePosition.pb"
    },
    "live": {
-    "vehicles": 13,
-    "matched": 13,
+    "vehicles": 12,
+    "matched": 12,
     "withRoute": 0
    }
   },
@@ -3637,10 +3115,27 @@
     "vehicles": "https://racine.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
    },
    "live": {
-    "vehicles": 16,
-    "matched": 13,
+    "vehicles": 8,
+    "matched": 7,
     "withRoute": 0
    }
+  },
+  {
+   "id": "sacramento-regional-transit-sacrt-3621",
+   "key": "sacramento-regional-transit-sacrt-3621-subway",
+   "name": "Sacramento Regional Transit (SacRT)",
+   "state": "California",
+   "mode": "subway",
+   "kind": "timetable",
+   "bbox": [
+    -121.764,
+    38.393,
+    -121.092,
+    38.723
+   ],
+   "stops": 108,
+   "routes": 3,
+   "bytes": 241252
   },
   {
    "id": "san-diego-international-airport-metropol-13",
@@ -3657,7 +3152,7 @@
    ],
    "stops": 3,
    "routes": 1,
-   "bytes": 18202
+   "bytes": 18076
   },
   {
    "id": "san-diego-international-airport-metropol-13",
@@ -3674,7 +3169,7 @@
    ],
    "stops": 124,
    "routes": 5,
-   "bytes": 592615
+   "bytes": 591036
   },
   {
    "id": "san-francisco-bay-ferry-3143",
@@ -3691,7 +3186,7 @@
    ],
    "stops": 13,
    "routes": 7,
-   "bytes": 48047
+   "bytes": 48020
   },
   {
    "id": "san-francisco-municipal-transportation-a-2886",
@@ -3708,7 +3203,7 @@
    ],
    "stops": 292,
    "routes": 7,
-   "bytes": 1417857
+   "bytes": 1417785
   },
   {
    "id": "san-luis-obispo-regional-transit-authori-43",
@@ -3732,8 +3227,8 @@
     "vehicles": "http://slo.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
    },
    "live": {
-    "vehicles": 19,
-    "matched": 16,
+    "vehicles": 14,
+    "matched": 14,
     "withRoute": 0
    }
   },
@@ -3759,9 +3254,9 @@
     "vehicles": "https://passio3.com/sandyor/passioTransit/gtfs/realtime/vehiclePositions"
    },
    "live": {
-    "vehicles": 7,
-    "matched": 7,
-    "withRoute": 7
+    "vehicles": 5,
+    "matched": 5,
+    "withRoute": 5
    }
   },
   {
@@ -3779,16 +3274,16 @@
    ],
    "stops": 608,
    "routes": 38,
-   "bytes": 3449065,
+   "bytes": 3442899,
    "feeds": {
     "alerts": "https://bustracker.sbmtd.gov/gtfsrt/alerts",
     "tripUpdates": "https://bustracker.sbmtd.gov/gtfsrt/trips",
     "vehicles": "https://bustracker.sbmtd.gov/gtfsrt/vehicles"
    },
    "live": {
-    "vehicles": 52,
-    "matched": 36,
-    "withRoute": 36
+    "vehicles": 35,
+    "matched": 26,
+    "withRoute": 26
    }
   },
   {
@@ -3806,7 +3301,7 @@
    ],
    "stops": 122,
    "routes": 7,
-   "bytes": 317934
+   "bytes": 327425
   },
   {
    "id": "santa-cruz-metro-scmtd-2425",
@@ -3821,45 +3316,18 @@
     -121.732,
     37.338
    ],
-   "stops": 1503,
+   "stops": 1497,
    "routes": 54,
-   "bytes": 545222,
+   "bytes": 3280143,
    "feeds": {
     "vehicles": "https://rt.scmetro.org/gtfsrt/vehicles",
     "tripUpdates": "https://rt.scmetro.org/gtfsrt/trips",
     "alerts": "https://rt.scmetro.org/gtfsrt/alerts"
    },
    "live": {
-    "vehicles": 64,
-    "matched": 55,
-    "withRoute": 55
-   }
-  },
-  {
-   "id": "schuylkill-transportation-system-tld-4688",
-   "key": "schuylkill-transportation-system-tld-4688",
-   "name": "Schuylkill Transportation System",
-   "state": "Pennsylvania",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -76.355,
-    40.624,
-    -75.914,
-    40.902
-   ],
-   "stops": 360,
-   "routes": 10,
-   "bytes": 65815,
-   "feeds": {
-    "alerts": "https://sts.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://sts.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://sts.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 7,
-    "matched": 7,
-    "withRoute": 7
+    "vehicles": 49,
+    "matched": 36,
+    "withRoute": 36
    }
   },
   {
@@ -3878,33 +3346,6 @@
    "stops": 2,
    "routes": 1,
    "bytes": 51105
-  },
-  {
-   "id": "shenango-valley-shuttle-service-tld-4663",
-   "key": "shenango-valley-shuttle-service-tld-4663",
-   "name": "Shenango Valley Shuttle Service",
-   "state": "Pennsylvania",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -80.519,
-    41.202,
-    -80.449,
-    41.266
-   ],
-   "stops": 160,
-   "routes": 3,
-   "bytes": 26112,
-   "feeds": {
-    "alerts": "https://svss.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://svss.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://svss.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 3,
-    "matched": 3,
-    "withRoute": 3
-   }
   },
   {
    "id": "shore-transit-3149",
@@ -3928,9 +3369,9 @@
     "alerts": "https://myride.shoretransit.org/gtfs/GTFS_ServiceAlerts.pb"
    },
    "live": {
-    "vehicles": 5,
-    "matched": 5,
-    "withRoute": 5
+    "vehicles": 2,
+    "matched": 2,
+    "withRoute": 2
    }
   },
   {
@@ -3955,9 +3396,9 @@
     "vehicles": "https://strweb.skagittransit.org/GTFS/GTFS_VehiclePositions.pb"
    },
    "live": {
-    "vehicles": 21,
-    "matched": 21,
-    "withRoute": 21
+    "vehicles": 19,
+    "matched": 19,
+    "withRoute": 19
    }
   },
   {
@@ -3973,18 +3414,18 @@
     -122.108,
     47.975
    ],
-   "stops": 20,
+   "stops": 19,
    "routes": 2,
-   "bytes": 10166,
+   "bytes": 10110,
    "feeds": {
     "vehicles": "https://feeds.soundtransit.org/vehicle_positions.pb",
     "alerts": "https://s3.amazonaws.com/st-service-alerts-prod/alerts.pb",
     "tripUpdates": "https://feeds.soundtransit.org/trip_updates.pb"
    },
    "live": {
-    "vehicles": 38,
-    "matched": 38,
-    "withRoute": 38
+    "vehicles": 41,
+    "matched": 41,
+    "withRoute": 41
    }
   },
   {
@@ -4009,9 +3450,9 @@
     "tripUpdates": "https://feeds.soundtransit.org/trip_updates.pb"
    },
    "live": {
-    "vehicles": 38,
-    "matched": 38,
-    "withRoute": 38
+    "vehicles": 41,
+    "matched": 41,
+    "withRoute": 41
    }
   },
   {
@@ -4070,8 +3511,8 @@
     "vehicles": "https://gtfsr.tri-rail.com/download.aspx?file=position_updates.pb"
    },
    "live": {
-    "vehicles": 7,
-    "matched": 7,
+    "vehicles": 3,
+    "matched": 3,
     "withRoute": 0
    }
   },
@@ -4097,8 +3538,8 @@
     "vehicles": "https://gtfsr.tri-rail.com/download.aspx?file=position_updates.pb"
    },
    "live": {
-    "vehicles": 7,
-    "matched": 7,
+    "vehicles": 3,
+    "matched": 3,
     "withRoute": 0
    }
   },
@@ -4124,8 +3565,8 @@
     "alerts": "https://mysmartbus.com/gtfs-rt/alerts"
    },
    "live": {
-    "vehicles": 12,
-    "matched": 11,
+    "vehicles": 13,
+    "matched": 13,
     "withRoute": 0
    }
   },
@@ -4151,36 +3592,9 @@
     "vehicles": "https://passio3.com/transpo/passioTransit/gtfs/realtime/vehiclePositions"
    },
    "live": {
-    "vehicles": 22,
+    "vehicles": 4,
     "matched": 0,
-    "withRoute": 22
-   }
-  },
-  {
-   "id": "southeastern-pennsylvania-transportation-502",
-   "key": "southeastern-pennsylvania-transportation-502-bus",
-   "name": "Southeastern Pennsylvania Transportation Authority (SEPTA) (Bus)",
-   "state": "Pennsylvania",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -75.835,
-    39.804,
-    -74.754,
-    40.334
-   ],
-   "stops": 12787,
-   "routes": 155,
-   "bytes": 28734475,
-   "feeds": {
-    "alerts": "https://www3.septa.org/gtfsrt/septa-pa-us/Service/rtServiceAlerts.pb",
-    "tripUpdates": "https://www3.septa.org/gtfsrt/septa-pa-us/Trip/rtTripUpdates.pb",
-    "vehicles": "https://www3.septa.org/gtfsrt/septa-pa-us/Vehicle/rtVehiclePosition.pb"
-   },
-   "live": {
-    "vehicles": 1128,
-    "matched": 817,
-    "withRoute": 817
+    "withRoute": 4
    }
   },
   {
@@ -4189,7 +3603,7 @@
    "name": "Southeastern Pennsylvania Transportation Authority (SEPTA) (Bus)",
    "state": "Pennsylvania",
    "mode": "subway",
-   "kind": "live",
+   "kind": "timetable",
    "bbox": [
     -75.835,
     39.804,
@@ -4198,16 +3612,16 @@
    ],
    "stops": 713,
    "routes": 13,
-   "bytes": 2762178,
+   "bytes": 2434286,
    "feeds": {
     "alerts": "https://www3.septa.org/gtfsrt/septa-pa-us/Service/rtServiceAlerts.pb",
     "tripUpdates": "https://www3.septa.org/gtfsrt/septa-pa-us/Trip/rtTripUpdates.pb",
     "vehicles": "https://www3.septa.org/gtfsrt/septa-pa-us/Vehicle/rtVehiclePosition.pb"
    },
    "live": {
-    "vehicles": 1128,
-    "matched": 817,
-    "withRoute": 817
+    "vehicles": 782,
+    "matched": 322,
+    "withRoute": 322
    }
   },
   {
@@ -4232,9 +3646,9 @@
     "tripUpdates": "https://www3.septa.org/gtfsrt/septarail-pa-us/Trip/rtTripUpdates.pb"
    },
    "live": {
-    "vehicles": 46,
-    "matched": 46,
-    "withRoute": 46
+    "vehicles": 39,
+    "matched": 39,
+    "withRoute": 39
    }
   },
   {
@@ -4259,9 +3673,9 @@
     "alerts": "https://passio3.com/montereyp/passioTransit/gtfs/realtime/serviceAlerts"
    },
    "live": {
-    "vehicles": 1,
-    "matched": 1,
-    "withRoute": 1
+    "vehicles": 4,
+    "matched": 4,
+    "withRoute": 4
    }
   },
   {
@@ -4286,9 +3700,9 @@
     "vehicles": "https://gtfsbridge.spokanetransit.com/realtime/vehicle/VehiclePositions.pb"
    },
    "live": {
-    "vehicles": 106,
-    "matched": 105,
-    "withRoute": 106
+    "vehicles": 67,
+    "matched": 67,
+    "withRoute": 67
    }
   },
   {
@@ -4312,9 +3726,9 @@
     "vehicles": "https://stanrta.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 58,
-    "matched": 58,
-    "withRoute": 58
+    "vehicles": 53,
+    "matched": 53,
+    "withRoute": 53
    }
   },
   {
@@ -4332,43 +3746,43 @@
    ],
    "stops": 814,
    "routes": 18,
-   "bytes": 472519,
+   "bytes": 956805,
    "feeds": {
     "alerts": "https://startran.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/alert",
     "tripUpdates": "https://startran.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/tripupdate",
     "vehicles": "https://startran.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
    },
    "live": {
-    "vehicles": 21,
-    "matched": 20,
+    "vehicles": 4,
+    "matched": 3,
     "withRoute": 0
    }
   },
   {
-   "id": "the-rapid-400",
-   "key": "the-rapid-400",
-   "name": "The Rapid",
-   "state": "Michigan",
+   "id": "streamline-3735",
+   "key": "streamline-3735",
+   "name": "Streamline",
+   "state": "Montana",
    "mode": "bus",
    "kind": "live",
    "bbox": [
-    -85.91,
-    42.838,
-    -85.48,
-    43.692
+    -111.185,
+    45.665,
+    -111.01,
+    45.784
    ],
-   "stops": 1518,
-   "routes": 30,
-   "bytes": 182876,
+   "stops": 172,
+   "routes": 6,
+   "bytes": 92085,
    "feeds": {
-    "alerts": "https://connect.ridetherapid.org/infopoint/GTFS-Realtime.ashx?&Type=Alert",
-    "tripUpdates": "https://connect.ridetherapid.org/infopoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://connect.ridetherapid.org/infopoint/GTFS-Realtime.ashx?Type=VehiclePosition"
+    "tripUpdates": "https://ridestreamline.com/gtfs-rt/tripupdates",
+    "alerts": "https://ridestreamline.com/gtfs-rt/alerts",
+    "vehicles": "https://ridestreamline.com/gtfs-rt/vehiclepositions"
    },
    "live": {
-    "vehicles": 92,
-    "matched": 92,
-    "withRoute": 92
+    "vehicles": 2,
+    "matched": 2,
+    "withRoute": 0
    }
   },
   {
@@ -4403,16 +3817,16 @@
    ],
    "stops": 628,
    "routes": 25,
-   "bytes": 193477,
+   "bytes": 189745,
    "feeds": {
     "tripUpdates": "https://realtimetcatbus.availtec.com/InfoPoint/GTFS-Realtime.ashx?&Type=TripUpdate",
     "alerts": "https://realtimetcatbus.availtec.com/InfoPoint/GTFS-Realtime.ashx?&Type=Alert",
     "vehicles": "https://realtimetcatbus.availtec.com/InfoPoint/GTFS-Realtime.ashx?&Type=VehiclePosition&serverid=0"
    },
    "live": {
-    "vehicles": 25,
-    "matched": 25,
-    "withRoute": 25
+    "vehicles": 8,
+    "matched": 8,
+    "withRoute": 8
    }
   },
   {
@@ -4430,34 +3844,7 @@
    ],
    "stops": 3,
    "routes": 1,
-   "bytes": 451
-  },
-  {
-   "id": "towson-loop-1784",
-   "key": "towson-loop-1784",
-   "name": "Towson Loop",
-   "state": "Maryland",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -76.627,
-    39.373,
-    -76.576,
-    39.412
-   ],
-   "stops": 48,
-   "routes": 2,
-   "bytes": 7327,
-   "feeds": {
-    "tripUpdates": "https://passio3.com/towson/passioTransit/gtfs/realtime/tripUpdates",
-    "alerts": "https://passio3.com/towson/passioTransit/gtfs/realtime/serviceAlerts",
-    "vehicles": "https://passio3.com/towson/passioTransit/gtfs/realtime/vehiclePositions"
-   },
-   "live": {
-    "vehicles": 7,
-    "matched": 7,
-    "withRoute": 7
-   }
+   "bytes": 406
   },
   {
    "id": "transit-authority-of-river-city-tarc-2662",
@@ -4481,9 +3868,9 @@
     "vehicles": "https://tarc.rideralerts.com/InfoPoint/GTFS-realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 68,
-    "matched": 68,
-    "withRoute": 68
+    "vehicles": 32,
+    "matched": 32,
+    "withRoute": 32
    }
   },
   {
@@ -4535,34 +3922,7 @@
    ],
    "stops": 9,
    "routes": 1,
-   "bytes": 45408
-  },
-  {
-   "id": "university-of-georgia-tld-2276",
-   "key": "university-of-georgia-tld-2276",
-   "name": "University of Georgia",
-   "state": "Georgia",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -83.404,
-    33.895,
-    -83.34,
-    33.965
-   ],
-   "stops": 117,
-   "routes": 19,
-   "bytes": 39464,
-   "feeds": {
-    "tripUpdates": "https://passio3.com/uga/passioTransit/gtfs/realtime/tripUpdates",
-    "vehicles": "https://passio3.com/uga/passioTransit/gtfs/realtime/vehiclePositions",
-    "alerts": "https://passio3.com/uga/passioTransit/gtfs/realtime/"
-   },
-   "live": {
-    "vehicles": 33,
-    "matched": 33,
-    "withRoute": 33
-   }
+   "bytes": 45336
   },
   {
    "id": "utah-transit-authority-uta-170",
@@ -4613,16 +3973,16 @@
    ],
    "stops": 7894,
    "routes": 108,
-   "bytes": 810101,
+   "bytes": 9980142,
    "feeds": {
     "tripUpdates": "https://app.mecatran.com/utw/ws/gtfsfeed/realtime/valleymetro?apiKey=4f22263f69671d7f49726c3011333e527368211f",
     "alerts": "https://app.mecatran.com/utw/ws/gtfsfeed/alerts/valleymetro?apiKey=4f22263f69671d7f49726c3011333e527368211f",
     "vehicles": "https://app.mecatran.com/utw/ws/gtfsfeed/vehicles/valleymetro?apiKey=4f22263f69671d7f49726c3011333e527368211f"
    },
    "live": {
-    "vehicles": 591,
-    "matched": 512,
-    "withRoute": 512
+    "vehicles": 602,
+    "matched": 362,
+    "withRoute": 362
    }
   },
   {
@@ -4640,16 +4000,16 @@
    ],
    "stops": 124,
    "routes": 4,
-   "bytes": 20290,
+   "bytes": 434441,
    "feeds": {
     "tripUpdates": "https://app.mecatran.com/utw/ws/gtfsfeed/realtime/valleymetro?apiKey=4f22263f69671d7f49726c3011333e527368211f",
     "alerts": "https://app.mecatran.com/utw/ws/gtfsfeed/alerts/valleymetro?apiKey=4f22263f69671d7f49726c3011333e527368211f",
     "vehicles": "https://app.mecatran.com/utw/ws/gtfsfeed/vehicles/valleymetro?apiKey=4f22263f69671d7f49726c3011333e527368211f"
    },
    "live": {
-    "vehicles": 591,
-    "matched": 512,
-    "withRoute": 512
+    "vehicles": 602,
+    "matched": 362,
+    "withRoute": 362
    }
   },
   {
@@ -4665,17 +4025,17 @@
     -116.118,
     43.678
    ],
-   "stops": 574,
+   "stops": 566,
    "routes": 19,
-   "bytes": 777692,
+   "bytes": 787031,
    "feeds": {
     "alerts": "https://s3.amazonaws.com/etatransit.gtfs/valleyregionaltransit.etaspot.net/alerts.pb",
     "tripUpdates": "https://s3.amazonaws.com/etatransit.gtfs/valleyregionaltransit.etaspot.net/trip_updates.pb",
     "vehicles": "https://s3.amazonaws.com/etatransit.gtfs/valleyregionaltransit.etaspot.net/position_updates.pb"
    },
    "live": {
-    "vehicles": 20,
-    "matched": 17,
+    "vehicles": 10,
+    "matched": 10,
     "withRoute": 0
    }
   },
@@ -4701,36 +4061,9 @@
     "vehicles": "https://itransitnw.com/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
    },
    "live": {
-    "vehicles": 10,
-    "matched": 8,
+    "vehicles": 2,
+    "matched": 2,
     "withRoute": 0
-   }
-  },
-  {
-   "id": "via-metropolitan-transit-tld-217",
-   "key": "via-metropolitan-transit-tld-217",
-   "name": "VIA Metropolitan Transit",
-   "state": "Texas",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -98.743,
-    29.277,
-    -98.307,
-    29.65
-   ],
-   "stops": 6009,
-   "routes": 88,
-   "bytes": 673732,
-   "feeds": {
-    "alerts": "http://gtfs.viainfo.net/alert/alerts.pb",
-    "tripUpdates": "http://gtfs.viainfo.net/tripupdate/tripupdates.pb",
-    "vehicles": "http://gtfs.viainfo.net/vehicle/vehiclepositions.pb"
-   },
-   "live": {
-    "vehicles": 419,
-    "matched": 336,
-    "withRoute": 336
    }
   },
   {
@@ -4755,9 +4088,9 @@
     "vehicles": "https://passio3.com/viaboulder/passioTransit/gtfs/realtime/vehiclePositions"
    },
    "live": {
-    "vehicles": 8,
-    "matched": 8,
-    "withRoute": 8
+    "vehicles": 4,
+    "matched": 4,
+    "withRoute": 4
    }
   },
   {
@@ -4775,7 +4108,7 @@
    ],
    "stops": 19,
    "routes": 38,
-   "bytes": 1015015
+   "bytes": 864660
   },
   {
    "id": "washington-state-ferries-283",
@@ -4792,7 +4125,7 @@
    ],
    "stops": 19,
    "routes": 38,
-   "bytes": 1036787
+   "bytes": 1922507
   },
   {
    "id": "west-hollywood-3655",
@@ -4822,60 +4155,6 @@
    }
   },
   {
-   "id": "western-reserve-transit-authority-tld-1717",
-   "key": "western-reserve-transit-authority-tld-1717",
-   "name": "Western Reserve Transit Authority",
-   "state": "Ohio",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -80.893,
-    40.977,
-    -80.576,
-    41.238
-   ],
-   "stops": 973,
-   "routes": 23,
-   "bytes": 107989,
-   "feeds": {
-    "alerts": "https://myvalleystops.wrtaonline.com/infopoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://myvalleystops.wrtaonline.com/infopoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://myvalleystops.wrtaonline.com/infopoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   },
-   "live": {
-    "vehicles": 30,
-    "matched": 30,
-    "withRoute": 30
-   }
-  },
-  {
-   "id": "westmoreland-county-transit-authority-tld-6785",
-   "key": "westmoreland-county-transit-authority-tld-6785",
-   "name": "Westmoreland County Transit Authority",
-   "state": "Pennsylvania",
-   "mode": "bus",
-   "kind": "live",
-   "bbox": [
-    -80.005,
-    40.093,
-    -78.917,
-    40.617
-   ],
-   "stops": 1008,
-   "routes": 15,
-   "bytes": 247381,
-   "feeds": {
-    "alerts": "https://wcta.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=alert",
-    "tripUpdates": "https://wcta.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=tripupdate",
-    "vehicles": "https://wcta.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=vehicleposition"
-   },
-   "live": {
-    "vehicles": 13,
-    "matched": 13,
-    "withRoute": 13
-   }
-  },
-  {
    "id": "whatcom-transportation-authority-284",
    "key": "whatcom-transportation-authority-284",
    "name": "Whatcom Transportation Authority",
@@ -4890,16 +4169,16 @@
    ],
    "stops": 878,
    "routes": 34,
-   "bytes": 999924,
+   "bytes": 999852,
    "feeds": {
     "alerts": "https://bustracker.ridewta.com/gtfsrt/alerts",
     "tripUpdates": "https://bustracker.ridewta.com/gtfsrt/trips",
     "vehicles": "https://bustracker.ridewta.com/gtfsrt/vehicles"
    },
    "live": {
-    "vehicles": 53,
-    "matched": 37,
-    "withRoute": 37
+    "vehicles": 48,
+    "matched": 29,
+    "withRoute": 29
    }
   },
   {
@@ -4917,16 +4196,16 @@
    ],
    "stops": 1125,
    "routes": 23,
-   "bytes": 116239,
+   "bytes": 1434720,
    "feeds": {
     "alerts": "https://bus.wichitatransit.org/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
     "tripUpdates": "https://bus.wichitatransit.org/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
     "vehicles": "https://bus.wichitatransit.org/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
    },
    "live": {
-    "vehicles": 25,
-    "matched": 24,
-    "withRoute": 24
+    "vehicles": 4,
+    "matched": 3,
+    "withRoute": 3
    }
   },
   {
@@ -4951,8 +4230,8 @@
     "vehicles": "https://ycta.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
    },
    "live": {
-    "vehicles": 6,
-    "matched": 6,
+    "vehicles": 3,
+    "matched": 3,
     "withRoute": 0
    }
   }
@@ -4991,7 +4270,7 @@
   {
    "id": "adirondack-trailways-new-york-trailways--ntd-20177",
    "name": "Adirondack Trailways, New York Trailways, Pine Hill Trailways, Burlington Trailways",
-   "reason": "feed is 218 MB, over the 80 MB limit"
+   "reason": "feed is 221 MB, over the 80 MB limit"
   },
   {
    "id": "adirondack-trailways-nyp-824",
@@ -5054,14 +4333,24 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "area-transit-authority-tld-4551",
+   "name": "Area Transit Authority",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
    "id": "arlington-transit-485",
    "name": "Arlington Transit",
-   "reason": "bus: no live feed that matches the schedule (28 of 51 vehicles matched)"
+   "reason": "bus: no live feed that matches the schedule (9 of 30 vehicles matched)"
   },
   {
    "id": "asheville-rides-transit-903",
    "name": "Asheville Rides Transit",
    "reason": "bus: no live feed that matches the schedule"
+  },
+  {
+   "id": "athens-clarke-county-transit-tld-4777",
+   "name": "Athens Clarke County Transit",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
   },
   {
    "id": "atomic-city-transit-1240",
@@ -5076,7 +4365,7 @@
   {
    "id": "avon-transit-2433",
    "name": "Avon Transit",
-   "reason": "could not download (UND_ERR_CONNECT_TIMEOUT)"
+   "reason": "bus: no live feed that matches the schedule"
   },
   {
    "id": "baldwin-park-transit-2247",
@@ -5304,6 +4593,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "butler-transit-authority-tld-4659",
+   "name": "Butler Transit Authority",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
    "id": "c-tran-258",
    "name": "C-TRAN (Clark County Public Transportation Benefit Area)",
    "reason": "bus: no live feed that matches the schedule (live feed unreachable)"
@@ -5339,6 +4633,16 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "capital-area-transit-tld-4298",
+   "name": "Capital Area Transit",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
+   "id": "capital-area-transportation-authority-ca-402",
+   "name": "Capital Area Transportation Authority (CATA)",
+   "reason": "could not download (UND_ERR_CONNECT_TIMEOUT)"
+  },
+  {
    "id": "capital-transit-294",
    "name": "Capital Transit",
    "reason": "bus: no live feed that matches the schedule"
@@ -5371,7 +4675,7 @@
   {
    "id": "central-florida-regional-transit-authori-347",
    "name": "Central Florida Regional Transit Authority (LYNX)",
-   "reason": "bus: no live feed that matches the schedule (0 of 198 vehicles matched)"
+   "reason": "bus: no live feed that matches the schedule (0 of 96 vehicles matched)"
   },
   {
    "id": "central-indiana-regional-transportation--ntd-50209",
@@ -5381,7 +4685,7 @@
   {
    "id": "central-ohio-transit-authority-cota-404",
    "name": "Central Ohio Transit Authority (COTA)",
-   "reason": "schedule is out of service (ends before today)"
+   "reason": "bus: no live feed that matches the schedule (live feed unreachable)"
   },
   {
    "id": "central-oregon-breeze-139",
@@ -5390,6 +4694,11 @@
   },
   {
    "id": "central-puget-sound-regional-transit-aut-ntd-40-1",
+   "name": "Central Puget Sound Regional Transit Authority",
+   "reason": "bus: no live feed that matches the schedule"
+  },
+  {
+   "id": "central-puget-sound-regional-transit-aut-ntd-40-2",
    "name": "Central Puget Sound Regional Transit Authority",
    "reason": "bus: no live feed that matches the schedule"
   },
@@ -5584,6 +4893,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "city-of-jacksonville-tld-6735",
+   "name": "City of Jacksonville",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
    "id": "city-of-jefferson-ntd-70043",
    "name": "City of Jefferson",
    "reason": "bus: no live feed that matches the schedule"
@@ -5592,6 +4906,11 @@
    "id": "city-of-kingsport-ntd-40080",
    "name": "City of Kingsport",
    "reason": "bus: no live feed that matches the schedule"
+  },
+  {
+   "id": "city-of-kokomo-ntd-50145",
+   "name": "City of Kokomo",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
   },
   {
    "id": "city-of-long-beach-transportation-916",
@@ -5622,6 +4941,11 @@
    "id": "city-of-milton-freewater-public-transpor-2189",
    "name": "City of Milton-Freewater Public Transportation",
    "reason": "bus: no live feed that matches the schedule"
+  },
+  {
+   "id": "city-of-mobile-tld-6773",
+   "name": "City of Mobile",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
   },
   {
    "id": "city-of-pigeon-forge-ntd-41136",
@@ -5721,7 +5045,7 @@
   {
    "id": "collier-area-transit-cat-2259",
    "name": "Collier Area Transit (CAT)",
-   "reason": "bus: no live feed that matches the schedule"
+   "reason": "could not download (ENOTFOUND)"
   },
   {
    "id": "colorado-mountain-express-172",
@@ -5781,7 +5105,7 @@
   {
    "id": "connect-douglas-tld-5551",
    "name": "Connect Douglas",
-   "reason": "bus: no live feed that matches the schedule"
+   "reason": "download is not a zip file"
   },
   {
    "id": "connect-niagara-tld-5791",
@@ -5844,6 +5168,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "crawford-area-transportation-authority-tld-4674",
+   "name": "Crawford Area Transportation Authority",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
    "id": "cripple-creek-transportation-2042",
    "name": "Cripple Creek Transportation (Flex v2 included)",
    "reason": "bus: no live feed that matches the schedule"
@@ -5876,12 +5205,12 @@
   {
    "id": "dana-point-trolley-2361",
    "name": "Dana Point Trolley",
-   "reason": "download is not a zip file"
+   "reason": "download answered 403"
   },
   {
    "id": "danville-transit-2440",
    "name": "Danville Transit (Flex)",
-   "reason": "bus: no live feed that matches the schedule"
+   "reason": "could not download (UND_ERR_SOCKET)"
   },
   {
    "id": "danville-transit-tld-4145",
@@ -6011,7 +5340,12 @@
   {
    "id": "elwha-transit-2307",
    "name": "Elwha Transit",
-   "reason": "bus: no live feed that matches the schedule"
+   "reason": "could not download (UND_ERR_SOCKET)"
+  },
+  {
+   "id": "endless-mountains-transportation-authori-tld-7021",
+   "name": "Endless Mountains Transportation Authority",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
   },
   {
    "id": "envida-2044",
@@ -6074,6 +5408,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "fort-worth-transit-authority-885",
+   "name": "Fort Worth Transit Authority",
+   "reason": "could not download (UND_ERR_CONNECT_TIMEOUT)"
+  },
+  {
    "id": "four-county-transit-2308",
    "name": "Four County Transit",
    "reason": "bus: no live feed that matches the schedule"
@@ -6097,6 +5436,16 @@
    "id": "franklin-transit-authority-361",
    "name": "Franklin Transit Authority",
    "reason": "bus: no live feed that matches the schedule"
+  },
+  {
+   "id": "frederick-county-transit-2432",
+   "name": "Frederick County TransIT",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
+   "id": "freedom-transit-tld-4134",
+   "name": "Freedom Transit",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
   },
   {
    "id": "fresno-county-rural-transit-agency-fcrta-85",
@@ -6171,6 +5520,11 @@
   {
    "id": "graham-transit-611",
    "name": "Graham Transit",
+   "reason": "bus: no live feed that matches the schedule"
+  },
+  {
+   "id": "grand-canyon-national-park-1905",
+   "name": "Grand Canyon National Park (South Rim Shuttle)",
    "reason": "bus: no live feed that matches the schedule"
   },
   {
@@ -6252,6 +5606,11 @@
    "id": "harpers-ferry-national-historical-park-tld-6678",
    "name": "Harpers Ferry National Historical Park (Hafe Shuttle Transport)",
    "reason": "bus: no live feed that matches the schedule"
+  },
+  {
+   "id": "hazleton-public-transit-tld-4665",
+   "name": "Hazleton Public Transit",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
   },
   {
    "id": "hendry-county-transit-system-tld-7914",
@@ -6374,6 +5733,11 @@
    "reason": "could not download (ENOTFOUND)"
   },
   {
+   "id": "kalamazoo-metro-transit-tld-674",
+   "name": "Kalamazoo Metro Transit",
+   "reason": "bus: no live feed that matches the schedule (0 of 1 vehicles matched)"
+  },
+  {
    "id": "kalkaska-public-transit-authority-ntd-50282",
    "name": "Kalkaska Public Transit Authority",
    "reason": "schedule is out of service (ends before today)"
@@ -6426,7 +5790,7 @@
   {
    "id": "lakeland-area-mass-transit-district-tld-5899",
    "name": "Lakeland Area Mass Transit District",
-   "reason": "bus: no live feed that matches the schedule (0 of 26 vehicles matched)"
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
   },
   {
    "id": "lakes-region-explorer-452",
@@ -6644,6 +6008,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "mason-city-public-transit-204",
+   "name": "Mason City Public Transit",
+   "reason": "bus: no live feed that matches the schedule"
+  },
+  {
    "id": "mason-transit-authority-264",
    "name": "Mason Transit Authority",
    "reason": "bus: no live feed that matches the schedule"
@@ -6844,6 +6213,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "mountain-line-292",
+   "name": "Mountain Line",
+   "reason": "bus: no live feed that matches the schedule (9 of 22 vehicles matched)"
+  },
+  {
    "id": "mountain-line-transit-authority-407",
    "name": "Mountain Line Transit Authority",
    "reason": "download answered 403"
@@ -6904,6 +6278,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "muskegon-area-transit-system-tld-4831",
+   "name": "Muskegon Area Transit System",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
    "id": "nantucket-regional-transit-authority-wav-426",
    "name": "Nantucket Regional Transit Authority (WAVE)",
    "reason": "bus: no live feed that matches the schedule"
@@ -6924,9 +6303,19 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "new-castle-area-transit-authority-tld-7030",
+   "name": "New Castle Area Transit Authority",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
    "id": "new-jersey-transit-nj-transit-508",
    "name": "New Jersey Transit (NJ Transit) (Bus)",
    "reason": "bus: no live feed that matches the schedule"
+  },
+  {
+   "id": "new-river-transit-authority-tld-6713",
+   "name": "New River Transit Authority",
+   "reason": "download is not a zip file"
   },
   {
    "id": "niagara-frontier-transportation-authorit-tld-401",
@@ -6936,11 +6325,6 @@
   {
    "id": "nmdot-park-and-ride-tld-5537",
    "name": "NMDOT Park and Ride",
-   "reason": "bus: no live feed that matches the schedule"
-  },
-  {
-   "id": "north-country-express-transit-546",
-   "name": "North Country Express Transit",
    "reason": "bus: no live feed that matches the schedule"
   },
   {
@@ -6976,7 +6360,7 @@
   {
    "id": "omnitrans-97",
    "name": "OmniTrans",
-   "reason": "download answered 404"
+   "reason": "bus: no live feed that matches the schedule"
   },
   {
    "id": "oneonta-public-transit-tld-6777",
@@ -7021,7 +6405,7 @@
   {
    "id": "ozark-regional-transit-tld-4470",
    "name": "Ozark Regional Transit",
-   "reason": "bus: no live feed that matches the schedule"
+   "reason": "download is not a zip file"
   },
   {
    "id": "pace-bus-2347",
@@ -7109,6 +6493,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "philomath-connection-2205",
+   "name": "Philomath Connection",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
    "id": "phlash-2877",
    "name": "PHLASH (Philly PHLASH)",
    "reason": "bus: no live feed that matches the schedule"
@@ -7166,7 +6555,7 @@
   {
    "id": "propark-mobility-columbia-county-public--tld-6745",
    "name": "Propark Mobility, Columbia County Public Transportation",
-   "reason": "could not download (UND_ERR_SOCKET)"
+   "reason": "bus: no live feed that matches the schedule"
   },
   {
    "id": "pueblo-transit-1232",
@@ -7341,7 +6730,7 @@
   {
    "id": "roseville-transit-1067",
    "name": "Roseville Transit",
-   "reason": "could not download (CERT_HAS_EXPIRED)"
+   "reason": "bus: no live feed that matches the schedule"
   },
   {
    "id": "roswell-transit-3701",
@@ -7351,7 +6740,7 @@
   {
    "id": "roswell-transit-ntd-60167",
    "name": "Roswell Transit",
-   "reason": "could not download (UND_ERR_CONNECT_TIMEOUT)"
+   "reason": "bus: no live feed that matches the schedule"
   },
   {
    "id": "routt-county-council-on-aging-rccoca-tra-2178",
@@ -7386,7 +6775,7 @@
   {
    "id": "saint-mary-s-transit-system-2268",
    "name": "Saint Maryʼs Transit System",
-   "reason": "bus: no live feed that matches the schedule"
+   "reason": "could not download (UND_ERR_CONNECT_TIMEOUT)"
   },
   {
    "id": "san-benito-county-express-sbce-58",
@@ -7449,6 +6838,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "schuylkill-transportation-system-tld-4688",
+   "name": "Schuylkill Transportation System",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
    "id": "seneca-transit-system-ntd-22929",
    "name": "Seneca Transit System",
    "reason": "bus: no live feed that matches the schedule"
@@ -7462,6 +6856,11 @@
    "id": "shawnee-mass-transit-district-2332",
    "name": "Shawnee Mass Transit District",
    "reason": "bus: no live feed that matches the schedule"
+  },
+  {
+   "id": "shenango-valley-shuttle-service-tld-4663",
+   "name": "Shenango Valley Shuttle Service",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
   },
   {
    "id": "shoreline-metro-399",
@@ -7564,11 +6963,6 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
-   "id": "southeastern-regional-transit-authority--421",
-   "name": "Southeastern Regional Transit Authority (SRTA)",
-   "reason": "bus: no live feed that matches the schedule"
-  },
-  {
    "id": "southern-teton-area-rapid-transit-start--ntd-80188",
    "name": "Southern Teton Area Rapid Transit (START Bus)",
    "reason": "bus: no live feed that matches the schedule"
@@ -7606,7 +7000,7 @@
   {
    "id": "st-lawrence-county-public-transit-2611",
    "name": "St Lawrence County Public Transit",
-   "reason": "bus: no live feed that matches the schedule"
+   "reason": "download is not a zip file"
   },
   {
    "id": "stanford-marguerite-shuttle-sms-59",
@@ -7634,6 +7028,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "starmetro-3736",
+   "name": "StarMetro",
+   "reason": "bus: no live feed that matches the schedule"
+  },
+  {
    "id": "staten-island-ferry-518",
    "name": "Staten Island Ferry",
    "reason": "download answered 403"
@@ -7651,11 +7050,6 @@
   {
    "id": "steuben-county-transit-851",
    "name": "Steuben County Transit",
-   "reason": "bus: no live feed that matches the schedule"
-  },
-  {
-   "id": "streamline-295",
-   "name": "Streamline",
    "reason": "bus: no live feed that matches the schedule"
   },
   {
@@ -7804,6 +7198,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "towson-loop-1784",
+   "name": "Towson Loop",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
    "id": "trans-bridge-lines-ntd-20169",
    "name": "Trans-Bridge Lines",
    "reason": "bus: no live feed that matches the schedule"
@@ -7904,6 +7303,11 @@
    "reason": "bus: no live feed that matches the schedule"
   },
   {
+   "id": "university-of-georgia-tld-2276",
+   "name": "University of Georgia",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
    "id": "university-of-iowa-cambus-cambus-197",
    "name": "University of Iowa - CAMBUS (CAMBUS)",
    "reason": "bus: no live feed that matches the schedule"
@@ -7967,6 +7371,11 @@
    "id": "vermont-translines-450",
    "name": "Vermont Translines",
    "reason": "bus: no live feed that matches the schedule"
+  },
+  {
+   "id": "via-metropolitan-transit-tld-217",
+   "name": "VIA Metropolitan Transit",
+   "reason": "bus: no live feed that matches the schedule (182 of 425 vehicles matched)"
   },
   {
    "id": "vine-transit-1288",
@@ -8057,6 +7466,16 @@
    "id": "westcat-78",
    "name": "WestCAT",
    "reason": "bus: no live feed that matches the schedule"
+  },
+  {
+   "id": "western-reserve-transit-authority-tld-1717",
+   "name": "Western Reserve Transit Authority",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
+  },
+  {
+   "id": "westmoreland-county-transit-authority-tld-6785",
+   "name": "Westmoreland County Transit Authority",
+   "reason": "bus: no live feed that matches the schedule (0 of 0 vehicles matched)"
   },
   {
    "id": "williamsburg-area-transit-authority-2438",
