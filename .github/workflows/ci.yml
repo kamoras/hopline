@@ -67,11 +67,26 @@ jobs:
                 for (const i of (a.details?.items ?? []).slice(0, 5)) console.log(`    ${i.node?.snippet ?? ""}  ${i.node?.explanation ?? ""}`);
               }
             }'
+      - name: "TEMP: page console errors on current Chrome"
+        if: failure()
+        env:
+          HOPLINE_DEMO: "1"
+        run: |
+          npm run start -- -p 3123 > /tmp/server.log 2>&1 &
+          sleep 8
+          for u in "/" "/?route=bus/boston/1"; do
+            echo "== $u"
+            google-chrome --headless=new --no-sandbox --enable-logging=stderr --v=0 --virtual-time-budget=15000 \
+              --dump-dom "http://localhost:3123$u" 2>/tmp/chrome.log | head -c 600; echo
+            grep -iE "CONSOLE|Uncaught|Error" /tmp/chrome.log | head -40
+          done
+          tail -40 /tmp/server.log
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: lighthouse-reports
           path: .lighthouseci
+          include-hidden-files: true
 
   # Dependabot PRs (dependency, major and security updates) merge themselves, but only
   # after `verify` and `lighthouse` pass in this same run. Gating on `needs: verify` keeps this safe
