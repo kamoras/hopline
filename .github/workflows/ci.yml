@@ -49,6 +49,24 @@ jobs:
       - run: npx lhci autorun --config=lighthouserc.desktop.json
         env:
           HOPLINE_DEMO: "1"
+      # The score alone doesn't say what broke: list each failing audit and its elements, and keep the full reports.
+      - name: Show failing accessibility audits
+        if: failure()
+        run: |
+          node -e '
+            const fs = require("fs");
+            for (const f of fs.readdirSync(".lighthouseci").filter((f) => /^lhr-.*\.json$/.test(f))) {
+              const r = JSON.parse(fs.readFileSync(".lighthouseci/" + f, "utf8"));
+              for (const a of Object.values(r.audits).filter((a) => a.score !== null && a.score < 1)) {
+                console.log(`${r.finalDisplayedUrl}  ${a.id}: ${a.title}`);
+                for (const i of (a.details?.items ?? []).slice(0, 5)) console.log(`    ${i.node?.snippet ?? ""}  ${i.node?.explanation ?? ""}`);
+              }
+            }'
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: lighthouse-reports
+          path: .lighthouseci
 
   # Dependabot PRs (dependency, major and security updates) merge themselves, but only
   # after `verify` and `lighthouse` pass in this same run. Gating on `needs: verify` keeps this safe
