@@ -43,6 +43,11 @@ jobs:
         env:
           HOPLINE_DEMO: "1"
           NEXT_PUBLIC_MAP_STYLE_URL: http://localhost:3123/ci-map-style.json
+      - name: "TEMP: current stable Chrome"
+        run: |
+          wget -q https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+          sudo apt-get install -y --allow-downgrades ./google-chrome-stable_current_amd64.deb
+          google-chrome --version
       - run: npx lhci autorun --config=lighthouserc.json
         env:
           HOPLINE_DEMO: "1"
