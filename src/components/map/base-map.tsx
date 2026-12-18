@@ -31,7 +31,7 @@ export function BaseMap({ bounds, onReady, controlsPosition = "top-right", child
   const boundsKey = bounds.join(",");
   const container = useRef<HTMLDivElement>(null);
   const ready = useRef(onReady);
-  const [failed, setFailed] = useState(false);
+  const [failure, setFailure] = useState<"style" | "webgl" | null>(null);
 
   useEffect(() => {
     ready.current = onReady;
@@ -39,22 +39,31 @@ export function BaseMap({ bounds, onReady, controlsPosition = "top-right", child
 
   useEffect(() => {
     if (!container.current) return;
-    const map = new MapLibreMap({
-      container: container.current,
-      style: STYLE_URL || (prefersDark() ? DARK_STYLE : LIGHT_STYLE),
-      bounds,
-      fitBoundsOptions: { padding: 24 },
-      attributionControl: { compact: true },
-      dragRotate: false,
-      pitchWithRotate: false,
-    });
+    let map: MapLibreMap;
+    try {
+      map = new MapLibreMap({
+        container: container.current,
+        style: STYLE_URL || (prefersDark() ? DARK_STYLE : LIGHT_STYLE),
+        bounds,
+        fitBoundsOptions: { padding: 24 },
+        attributionControl: { compact: true },
+        dragRotate: false,
+        pitchWithRotate: false,
+      });
+    } catch (error) {
+      // MapLibre throws when the browser has no WebGL2 (switched off, a blocklisted GPU, headless Chrome 159+). Uncaught,
+      // that reaches the root and Next replaces the whole app with its error page; the rest of the app works without a map.
+      console.error(error);
+      setFailure("webgl"); // eslint-disable-line react-hooks/set-state-in-effect -- once, on a failure only an attempt reveals
+      return;
+    }
     map.touchZoomRotate.disableRotation();
     map.addControl(new NavigationControl({ showCompass: false }), controlsPosition);
 
     let loaded = false;
     map.on("error", (e) => {
       // Style/tiles unreachable: show a notice, keep the app usable.
-      if (!loaded && e.error) setFailed(true);
+      if (!loaded && e.error) setFailure("style");
     });
     map.on("load", () => {
       loaded = true;
@@ -67,9 +76,11 @@ export function BaseMap({ bounds, onReady, controlsPosition = "top-right", child
   return (
     <div className="relative h-full w-full overflow-hidden bg-surface-2">
       <div ref={container} className="h-full w-full" />
-      {failed && (
+      {failure && (
         <div className="absolute inset-x-3 top-14 rounded-xl border border-line bg-surface p-3 text-sm text-muted shadow">
-          The base map couldn&apos;t load. Trips will appear once it does.
+          {failure === "webgl"
+            ? "This browser can\u2019t draw the map (it needs WebGL2). Everything else still works."
+            : "The base map couldn\u2019t load. Trips will appear once it does."}
         </div>
       )}
       {children}
