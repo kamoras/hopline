@@ -1,6 +1,6 @@
 {
  "source": "https://files.mobilitydatabase.org/feeds_v2.csv",
- "generatedOn": "2026-12-08",
+ "generatedOn": "2026-12-22",
  "agencies": [
   {
    "id": "birmingham-jefferson-county-transit-auth-3434",
@@ -69,7 +69,7 @@
    "state": "Alabama",
    "municipality": "Montgomery",
    "mdbId": "mdb-338",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/montgomerytransit-al-us/montgomerytransit-al-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/montgomerytransit-al-us/montgomerytransit-al-us.zip",
    "bbox": [
     -86.401,
     32.294,
@@ -97,7 +97,7 @@
    "state": "Alaska",
    "municipality": "Anchorage",
    "mdbId": "mdb-225",
-   "staticUrl": "http://gtfs.muni.org/People_Mover.gtfs.zip",
+   "staticUrl": "https://gtfs.muni.org/People_Mover.gtfs.zip",
    "bbox": [
     -149.979,
     61.109,
@@ -114,7 +114,7 @@
    "state": "Alaska",
    "municipality": "Juneau",
    "mdbId": "mdb-294",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/cityandboroughofjuneau-ak-us/cityandboroughofjuneau-ak-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/cityandboroughofjuneau-ak-us/cityandboroughofjuneau-ak-us.zip",
    "bbox": [
     -134.647,
     58.275,
@@ -128,7 +128,7 @@
    "state": "Alaska",
    "municipality": "Ketchikan",
    "mdbId": "mdb-243",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/interisland-ak-us/interisland-ak-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/interisland-ak-us/interisland-ak-us.zip",
    "bbox": [
     -132.622,
     55.354,
@@ -142,7 +142,7 @@
    "state": "Alaska",
    "municipality": "Ketchikan Gateway",
    "mdbId": "mdb-244",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/kgb-ak-us/kgb-ak-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/kgb-ak-us/kgb-ak-us.zip",
    "bbox": [
     -131.82,
     55.294,
@@ -170,7 +170,7 @@
    "state": "Arizona",
    "municipality": "Mohave County",
    "mdbId": "mdb-109",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/bullheadareatransit-az-us/bullheadareatransit-az-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/bullheadareatransit-az-us/bullheadareatransit-az-us.zip",
    "bbox": [
     -114.641,
     35.05,
@@ -240,12 +240,26 @@
    "state": "Arizona",
    "municipality": "Cottonwood",
    "mdbId": "mdb-158",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/cottonwood-az-us/cottonwood-az-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/cottonwood-az-us/cottonwood-az-us.zip",
    "bbox": [
     -112.069,
     34.69,
     -111.76,
     34.873
+   ]
+  },
+  {
+   "id": "grand-canyon-national-park-1905",
+   "name": "Grand Canyon National Park (South Rim Shuttle)",
+   "state": "Arizona",
+   "municipality": "Coconino County",
+   "mdbId": "mdb-1905",
+   "staticUrl": "https://www.nps.gov/external-resources/gtfs/grca/south-rim-shuttle-service.zip",
+   "bbox": [
+    -112.21,
+    35.97,
+    -112.083,
+    36.073
    ]
   },
   {
@@ -268,7 +282,7 @@
    "state": "Arizona",
    "municipality": "Coconino County",
    "mdbId": "mdb-1979",
-   "staticUrl": "http://mountainline.syncromatics.com/gtfs",
+   "staticUrl": "https://mountainline.syncromatics.com/gtfs",
    "bbox": [
     -111.696,
     35.16,
@@ -299,7 +313,7 @@
    "id": "valley-metro-vm-147",
    "name": "Valley Metro (VM)",
    "state": "Arizona",
-   "municipality": "Avondale",
+   "municipality": "Maricopa County",
    "mdbId": "mdb-147",
    "staticUrl": "https://phoenixopendata.com/dataset/3eae9a4a-98b9-40c8-8df7-8c00c1756235/resource/28ccc0a5-49c8-495c-b91f-193de5ce2cb7/download/googletransit.zip",
    "license": "http://www.opendefinition.org/licenses/odc-by",
@@ -321,7 +335,7 @@
    "state": "Arizona",
    "municipality": "Yavapai County",
    "mdbId": "ntd-99419",
-   "staticUrl": "http://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/5156/yrt_gtfs.zip",
+   "staticUrl": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/5156/yrt_gtfs.zip",
    "bbox": [
     -112.487,
     34.542,
@@ -335,7 +349,7 @@
    "state": "Arizona",
    "municipality": "San Luis",
    "mdbId": "mdb-17",
-   "staticUrl": "http://www.ycipta.org/gtfs/google_transit.zip",
+   "staticUrl": "https://www.ycipta.org/gtfs/google_transit.zip",
    "bbox": [
     -115.57,
     32.485,
@@ -366,7 +380,7 @@
    "staticUrl": "https://passio3.com/ozark/passioTransit/gtfs/google_transit.zip",
    "bbox": [
     -94.225,
-    36.033,
+    36.004,
     -94.094,
     36.38
    ]
@@ -377,7 +391,7 @@
    "state": "California",
    "municipality": "Amador County",
    "mdbId": "mdb-92",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/amador-ca-us/amador-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/amador-ca-us/amador-ca-us.zip",
    "bbox": [
     -121.504,
     38.294,
@@ -447,7 +461,7 @@
    "state": "California",
    "municipality": "Alameda County",
    "mdbId": "mdb-53",
-   "staticUrl": "http://www.bart.gov/dev/schedules/google_transit.zip",
+   "staticUrl": "https://www.bart.gov/dev/schedules/google_transit.zip",
    "license": "http://www.bart.gov/schedules/developers/developer-license-agreement",
    "bbox": [
     -122.469,
@@ -456,8 +470,8 @@
     38.019
    ],
    "rt": {
-    "alerts": "http://api.bart.gov/gtfsrt/alerts.aspx",
-    "tripUpdates": "http://api.bart.gov/gtfsrt/tripupdate.aspx"
+    "alerts": "https://api.bart.gov/gtfsrt/alerts.aspx",
+    "tripUpdates": "https://api.bart.gov/gtfsrt/tripupdate.aspx"
    }
   },
   {
@@ -480,7 +494,7 @@
    "state": "California",
    "municipality": "Riverside County",
    "mdbId": "mdb-106",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/beaumont-ca-us/beaumont-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/beaumont-ca-us/beaumont-ca-us.zip",
    "bbox": [
     -117.297,
     33.913,
@@ -494,7 +508,7 @@
    "state": "California",
    "municipality": "Los Angeles County",
    "mdbId": "mdb-37",
-   "staticUrl": "http://gtfs.bigbluebus.com/current.zip",
+   "staticUrl": "https://gtfs.bigbluebus.com/current.zip",
    "bbox": [
     -118.549,
     33.951,
@@ -502,9 +516,9 @@
     34.076
    ],
    "rt": {
-    "vehicles": "http://gtfs.bigbluebus.com/vehiclepositions.bin",
-    "alerts": "http://gtfs.bigbluebus.com/alerts.bin",
-    "tripUpdates": "http://gtfs.bigbluebus.com/tripupdates.bin"
+    "vehicles": "https://gtfs.bigbluebus.com/vehiclepositions.bin",
+    "alerts": "https://gtfs.bigbluebus.com/alerts.bin",
+    "tripUpdates": "https://gtfs.bigbluebus.com/tripupdates.bin"
    }
   },
   {
@@ -560,7 +574,7 @@
    "state": "California",
    "municipality": "Angels Camp",
    "mdbId": "mdb-93",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/calaveras-ca-us/calaveras-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/calaveras-ca-us/calaveras-ca-us.zip",
    "bbox": [
     -120.839,
     37.932,
@@ -574,7 +588,7 @@
    "state": "California",
    "municipality": "San Mateo",
    "mdbId": "mdb-54",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/caltrain-ca-us/caltrain-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/caltrain-ca-us/caltrain-ca-us.zip",
    "bbox": [
     -122.412,
     37.003,
@@ -645,7 +659,7 @@
    "state": "California",
    "municipality": "Banning",
    "mdbId": "mdb-220",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/banning-ca-us/banning-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/banning-ca-us/banning-ca-us.zip",
    "bbox": [
     -116.952,
     33.9,
@@ -706,7 +720,7 @@
    "state": "California",
    "municipality": "Los Angeles County",
    "mdbId": "tld-1256",
-   "staticUrl": "http://apps.santaclaritatransit.com/rtt/public/utility/gtfs.aspx",
+   "staticUrl": "https://apps.santaclaritatransit.com/rtt/public/utility/gtfs.aspx",
    "bbox": [
     -118.664,
     34.043,
@@ -756,7 +770,7 @@
    "id": "commerce-municipal-bus-lines-994",
    "name": "Commerce Municipal Bus Lines",
    "state": "California",
-   "municipality": "Bell",
+   "municipality": "Los Angeles County",
    "mdbId": "mdb-994",
    "staticUrl": "https://citycommbus.com/gtfs",
    "bbox": [
@@ -777,7 +791,7 @@
    "state": "California",
    "municipality": "San Mateo County",
    "mdbId": "mdb-61",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/commute-ca-us/commute-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/commute-ca-us/commute-ca-us.zip",
    "bbox": [
     -122.47,
     37.424,
@@ -791,7 +805,7 @@
    "state": "California",
    "municipality": "Corona",
    "mdbId": "mdb-104",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/corona-ca-us/corona-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/corona-ca-us/corona-ca-us.zip",
    "bbox": [
     -117.601,
     33.814,
@@ -875,26 +889,12 @@
    "state": "California",
    "municipality": "Mono County",
    "mdbId": "mdb-25",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/easternsierra-ca-us/easternsierra-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/easternsierra-ca-us/easternsierra-ca-us.zip",
    "bbox": [
-    -119.775,
+    -119.776,
     34.696,
     -117.817,
     39.535
-   ]
-  },
-  {
-   "id": "el-dorado-transit-75",
-   "name": "El Dorado Transit",
-   "state": "California",
-   "municipality": "El Dorado County",
-   "mdbId": "mdb-75",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/eldoradotransit-ca-us/eldoradotransit-ca-us.zip",
-   "bbox": [
-    -121.503,
-    38.552,
-    -119.942,
-    38.958
    ]
   },
   {
@@ -965,6 +965,25 @@
    }
   },
   {
+   "id": "fresno-area-express-fax-90",
+   "name": "Fresno Area Express (FAX)",
+   "state": "California",
+   "municipality": "Fresno County",
+   "mdbId": "mdb-90",
+   "staticUrl": "https://gis4u.fresno.gov/downloads/fax_gtfs.zip",
+   "bbox": [
+    -119.909,
+    36.678,
+    -119.682,
+    36.889
+   ],
+   "rt": {
+    "alerts": "https://gis4u.fresno.gov/TMGTFSRealTimeWebService/Alert/Alerts.pb",
+    "tripUpdates": "https://gis4u.fresno.gov/TMGTFSRealTimeWebService/TripUpdate/TripUpdates.pb",
+    "vehicles": "https://gis4u.fresno.gov/TMGTFSRealTimeWebService/Vehicle/VehiclePositions.pb"
+   }
+  },
+  {
    "id": "fresno-county-rural-transit-agency-fcrta-85",
    "name": "Fresno County Rural Transit Agency (FCRTA)",
    "state": "California",
@@ -1012,12 +1031,26 @@
    "state": "California",
    "municipality": "Kern County",
    "mdbId": "mdb-46",
-   "staticUrl": "http://eta.getbus.org/rtt/public/utility/gtfs.aspx",
+   "staticUrl": "https://eta.getbus.org/rtt/public/utility/gtfs.aspx",
    "bbox": [
     -119.146,
     35.267,
     -118.914,
     35.447
+   ]
+  },
+  {
+   "id": "golden-gate-national-recreation-area-alc-3208",
+   "name": "Golden Gate National Recreation Area (Alcatraz Island) (Alcatraz Cruises Ferry)",
+   "state": "California",
+   "municipality": "San Francisco",
+   "mdbId": "mdb-3208",
+   "staticUrl": "https://www.nps.gov/external-resources/gtfs/alca/alcatraz-cruises-ferry.zip",
+   "bbox": [
+    -122.421,
+    37.807,
+    -122.404,
+    37.827
    ]
   },
   {
@@ -1068,7 +1101,7 @@
    "state": "California",
    "municipality": "Guadalupe",
    "mdbId": "mdb-617",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/guadalupeflyer-ca-us/guadalupeflyer-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/guadalupeflyer-ca-us/guadalupeflyer-ca-us.zip",
    "bbox": [
     -120.589,
     34.946,
@@ -1096,7 +1129,7 @@
    "state": "California",
    "municipality": "Arvin",
    "mdbId": "mdb-47",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/kerncounty-ca-us/kerncounty-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/kerncounty-ca-us/kerncounty-ca-us.zip",
    "bbox": [
     -119.694,
     34.414,
@@ -1110,7 +1143,7 @@
    "state": "California",
    "municipality": "Fresno County",
    "mdbId": "mdb-2204",
-   "staticUrl": "http://kart.connexionz.net/rtt/public/utility/gtfs.aspx",
+   "staticUrl": "https://kart.connexionz.net/rtt/public/utility/gtfs.aspx",
    "bbox": [
     -120.145,
     36.003,
@@ -1129,7 +1162,7 @@
    "state": "California",
    "municipality": "Orange County",
    "mdbId": "mdb-16",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/lagunabeach-ca-us/lagunabeach-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/lagunabeach-ca-us/lagunabeach-ca-us.zip",
    "bbox": [
     -117.8,
     33.476,
@@ -1143,7 +1176,7 @@
    "state": "California",
    "municipality": "Clearlake",
    "mdbId": "mdb-68",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/laketransit-ca-us/laketransit-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/laketransit-ca-us/laketransit-ca-us.zip",
    "bbox": [
     -123.226,
     38.543,
@@ -1157,7 +1190,7 @@
    "state": "California",
    "municipality": "Lassen County",
    "mdbId": "mdb-118",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/lassen-ca-us/lassen-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/lassen-ca-us/lassen-ca-us.zip",
    "bbox": [
     -121.339,
     40.026,
@@ -1185,7 +1218,7 @@
    "state": "California",
    "municipality": "Lawndale",
    "mdbId": "mdb-36",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/cityoflawndale-ca-us/cityoflawndale-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/cityoflawndale-ca-us/cityoflawndale-ca-us.zip",
    "bbox": [
     -118.37,
     33.871,
@@ -1213,7 +1246,7 @@
    "state": "California",
    "municipality": "Los Angeles County",
    "mdbId": "mdb-28",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/dpwlacounty-ca-us/dpwlacounty-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/dpwlacounty-ca-us/dpwlacounty-ca-us.zip",
    "bbox": [
     -118.526,
     33.909,
@@ -1225,7 +1258,7 @@
    "id": "los-angeles-county-metropolitan-transpor-29",
    "name": "Los Angeles County Metropolitan Transportation Authority (LA Metro) (Bus)",
    "state": "California",
-   "municipality": "Beverly Hills",
+   "municipality": "Los Angeles County",
    "mdbId": "mdb-29",
    "staticUrl": "https://gitlab.com/LACMTA/gtfs_bus/raw/master/gtfs_bus.zip",
    "license": "http://developer.metro.net/the-basics/policies/terms-and-conditions/",
@@ -1275,7 +1308,7 @@
    "state": "California",
    "municipality": "Madera County",
    "mdbId": "mdb-572",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/maderactc-ca-us/maderactc-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/maderactc-ca-us/maderactc-ca-us.zip",
    "bbox": [
     -120.276,
     36.852,
@@ -1283,7 +1316,7 @@
     37.338
    ],
    "rt": {
-    "alerts": "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/maderactc-ca-us/service_alerts.proto"
+    "alerts": "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/maderactc-ca-us/service_alerts.proto"
    }
   },
   {
@@ -1320,7 +1353,7 @@
    "state": "California",
    "municipality": "Mendocino County",
    "mdbId": "mdb-69",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/mendocino-ca-us/mendocino-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/mendocino-ca-us/mendocino-ca-us.zip",
    "bbox": [
     -123.816,
     38.324,
@@ -1365,7 +1398,7 @@
    "state": "California",
    "municipality": "San Francisco",
    "mdbId": "mdb-51",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/missionbaytma-ca-us/missionbaytma-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/missionbaytma-ca-us/missionbaytma-ca-us.zip",
    "bbox": [
     -122.416,
     37.768,
@@ -1432,7 +1465,7 @@
    "state": "California",
    "municipality": "Ventura County",
    "mdbId": "mdb-578",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/moorparkcitytransit-ca-us/moorparkcitytransit-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/moorparkcitytransit-ca-us/moorparkcitytransit-ca-us.zip",
    "bbox": [
     -118.901,
     34.263,
@@ -1446,7 +1479,7 @@
    "state": "California",
    "municipality": "San Bernardino County",
    "mdbId": "mdb-579",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/morongobasin-ca-us/morongobasin-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/morongobasin-ca-us/morongobasin-ca-us.zip",
    "bbox": [
     -116.584,
     33.824,
@@ -1460,7 +1493,7 @@
    "state": "California",
    "municipality": "San Bernardino County",
    "mdbId": "mdb-107",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/bigbear-ca-us/bigbear-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/bigbear-ca-us/bigbear-ca-us.zip",
    "bbox": [
     -117.326,
     34.1,
@@ -1478,7 +1511,7 @@
    "license": "https://opendatacommons.org/licenses/by/summary/",
    "bbox": [
     -122.108,
-    37.369,
+    37.37,
     -122.06,
     37.415
    ]
@@ -1518,12 +1551,26 @@
    "state": "California",
    "municipality": "Needles",
    "mdbId": "mdb-583",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/needles-ca-us/needles-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/needles-ca-us/needles-ca-us.zip",
    "bbox": [
     -114.624,
     34.822,
     -114.595,
     34.851
+   ]
+  },
+  {
+   "id": "north-county-transit-district-nctd-3093",
+   "name": "North County Transit District (NCTD)",
+   "state": "California",
+   "municipality": "Oceanside",
+   "mdbId": "mdb-3093",
+   "staticUrl": "https://lfportal.nctd.org/staticGTFS/google_transit.zip",
+   "bbox": [
+    -117.514,
+    32.717,
+    -116.87,
+    33.394
    ]
   },
   {
@@ -1565,7 +1612,7 @@
    "state": "California",
    "municipality": "San Bernardino County",
    "mdbId": "mdb-97",
-   "staticUrl": "http://www.omnitrans.org/google/google_transit.zip",
+   "staticUrl": "https://www.omnitrans.org/google/google_transit.zip",
    "bbox": [
     -117.752,
     33.977,
@@ -1589,8 +1636,8 @@
    ],
    "rt": {
     "tripUpdates": "https://api.octa.net/GTFSRealTime/protoBuf/tripupdates.aspx",
-    "alerts": "http://api.octa.net/GTFSRealTime/protoBuf/servicealerts.aspx",
-    "vehicles": "http://api.octa.net/GTFSRealTime/protoBuf/VehiclePositions.aspx"
+    "alerts": "https://api.octa.net/GTFSRealTime/protoBuf/servicealerts.aspx",
+    "vehicles": "https://api.octa.net/GTFSRealTime/protoBuf/VehiclePositions.aspx"
    }
   },
   {
@@ -1613,7 +1660,7 @@
    "state": "California",
    "municipality": "Los Angeles County",
    "mdbId": "mdb-35",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/pvpta-ca-us/pvpta-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/pvpta-ca-us/pvpta-ca-us.zip",
    "bbox": [
     -118.423,
     33.721,
@@ -1627,7 +1674,7 @@
    "state": "California",
    "municipality": "Los Angeles County",
    "mdbId": "mdb-41",
-   "staticUrl": "http://rt.pasadenatransit.net/rtt/public/utility/gtfs.aspx",
+   "staticUrl": "https://rt.pasadenatransit.net/rtt/public/utility/gtfs.aspx",
    "license": "https://www.cityofpasadena.net/pasadena-transit/real-time-applications/",
    "bbox": [
     -118.193,
@@ -1636,8 +1683,8 @@
     34.198
    ],
    "rt": {
-    "alerts": "http://rt.pasadenatransit.net/rtt/public/utility/gtfsrealtime.aspx/alert",
-    "tripUpdates": "http://rt.pasadenatransit.net/rtt/public/utility/gtfsrealtime.aspx/tripupdate",
+    "alerts": "https://rt.pasadenatransit.net/rtt/public/utility/gtfsrealtime.aspx/alert",
+    "tripUpdates": "https://rt.pasadenatransit.net/rtt/public/utility/gtfsrealtime.aspx/tripupdate",
     "vehicles": "http://rt.pasadenatransit.net/rtt/public/utility/gtfsrealtime.aspx/vehicleposition"
    }
   },
@@ -1661,7 +1708,7 @@
    "state": "California",
    "municipality": "Plumas County",
    "mdbId": "mdb-119",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/plumas-ca-us/plumas-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/plumas-ca-us/plumas-ca-us.zip",
    "bbox": [
     -121.241,
     39.766,
@@ -1690,7 +1737,7 @@
    "state": "California",
    "municipality": "Hemet",
    "mdbId": "mdb-98",
-   "staticUrl": "http://www.riversidetransit.com/google_transit.zip",
+   "staticUrl": "https://www.riversidetransit.com/google_transit.zip",
    "bbox": [
     -117.916,
     33.452,
@@ -1738,12 +1785,27 @@
    ]
   },
   {
+   "id": "sacramento-regional-transit-sacrt-3621",
+   "name": "Sacramento Regional Transit (SacRT)",
+   "state": "California",
+   "municipality": "Sacramento",
+   "mdbId": "mdb-3621",
+   "staticUrl": "https://apps.sacrt.com/gtfs/srtd/google_transit.zip",
+   "license": "https://www.sacrt.com/transit-data-portal/",
+   "bbox": [
+    -121.764,
+    38.393,
+    -121.092,
+    38.723
+   ]
+  },
+  {
    "id": "san-benito-county-express-sbce-58",
    "name": "San Benito County Express (SBCE)",
    "state": "California",
    "municipality": "San Benito County",
    "mdbId": "mdb-58",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/sanbenitocounty-ca-us/sanbenitocounty-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/sanbenitocounty-ca-us/sanbenitocounty-ca-us.zip",
    "bbox": [
     -121.571,
     36.828,
@@ -1830,7 +1892,7 @@
    "state": "California",
    "municipality": "Alameda County",
    "mdbId": "mdb-886",
-   "staticUrl": "http://sjrtd.com/RTD-GTFS/RTD-GTFS.zip",
+   "staticUrl": "https://sjrtd.com/RTD-GTFS/RTD-GTFS.zip",
    "license": "http://sanjoaquinrtd.com/preview/terms-of-use/",
    "bbox": [
     -121.898,
@@ -1843,9 +1905,9 @@
    "id": "san-luis-obispo-regional-transit-authori-43",
    "name": "San Luis Obispo Regional Transit Authority (SLORTA)",
    "state": "California",
-   "municipality": "Paso Robles",
+   "municipality": "San Luis Obispo County",
    "mdbId": "mdb-43",
-   "staticUrl": "http://slo.connexionz.net/rtt/public/resource/gtfs.zip",
+   "staticUrl": "https://slo.connexionz.net/rtt/public/resource/gtfs.zip",
    "bbox": [
     -121.187,
     34.944,
@@ -1864,7 +1926,7 @@
    "state": "California",
    "municipality": "Goleta",
    "mdbId": "mdb-1246",
-   "staticUrl": "http://sbmtd.gov/google_transit/feed.zip",
+   "staticUrl": "https://sbmtd.gov/google_transit/feed.zip",
    "bbox": [
     -119.906,
     34.383,
@@ -1881,7 +1943,7 @@
    "id": "santa-clara-valley-transportation-author-57",
    "name": "Santa Clara Valley Transportation Authority (VTA)",
    "state": "California",
-   "municipality": "Campbell",
+   "municipality": "Santa Clara County",
    "mdbId": "mdb-57",
    "staticUrl": "https://gtfs.vta.org/gtfs_vta.zip",
    "bbox": [
@@ -1900,7 +1962,7 @@
    "staticUrl": "https://developer.scmetro.org/gtfs.zip",
    "license": "https://developer.scmetro.org/",
    "bbox": [
-    -122.222,
+    -122.195,
     36.904,
     -121.732,
     37.338
@@ -1931,7 +1993,7 @@
    "state": "California",
    "municipality": "Santa Barbara County",
    "mdbId": "mdb-813",
-   "staticUrl": "http://mjcaction.com/MJC_GTFS_Public/syvt_google_transit.zip",
+   "staticUrl": "https://mjcaction.com/MJC_GTFS_Public/syvt_google_transit.zip",
    "bbox": [
     -120.205,
     34.596,
@@ -1976,7 +2038,7 @@
    "state": "California",
    "municipality": "Simi Valley",
    "mdbId": "mdb-40",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/simivalley-ca-us/simivalley-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/simivalley-ca-us/simivalley-ca-us.zip",
    "bbox": [
     -118.836,
     34.23,
@@ -1990,7 +2052,7 @@
    "state": "California",
    "municipality": "Yreka",
    "mdbId": "mdb-117",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/siskiyou-ca-us/siskiyou-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/siskiyou-ca-us/siskiyou-ca-us.zip",
    "bbox": [
     -123.545,
     41.149,
@@ -2119,7 +2181,7 @@
    "mdbId": "mdb-3727",
    "staticUrl": "https://feed.actionfigure.ai/tahoe-area-regional-transit.zip",
    "bbox": [
-    -120.236,
+    -120.333,
     39.058,
     -119.929,
     39.342
@@ -2131,7 +2193,7 @@
    "state": "California",
    "municipality": "South Lake Tahoe",
    "mdbId": "mdb-897",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/tahoe-ca-us/tahoe-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/tahoe-ca-us/tahoe-ca-us.zip",
    "bbox": [
     -120.01,
     38.895,
@@ -2173,7 +2235,7 @@
    "state": "California",
    "municipality": "Contra Costa County",
    "mdbId": "ntd-90162",
-   "staticUrl": "http://rta.trideltatransit.com/rtt/public/resource/gtfs.zip",
+   "staticUrl": "https://rta.trideltatransit.com/rtt/public/resource/gtfs.zip",
    "bbox": [
     -122.139,
     37.919,
@@ -2215,7 +2277,7 @@
    "state": "California",
    "municipality": "Stanislaus County",
    "mdbId": "mdb-619",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/turlock-ca-us/turlock-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/turlock-ca-us/turlock-ca-us.zip",
    "bbox": [
     -120.906,
     37.478,
@@ -2306,7 +2368,7 @@
    "state": "California",
    "municipality": "Contra Costa County",
    "mdbId": "mdb-78",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/westcat-ca-us/westcat-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/westcat-ca-us/westcat-ca-us.zip",
    "bbox": [
     -122.396,
     37.79,
@@ -2362,7 +2424,7 @@
    "state": "California",
    "municipality": "Yuba City",
    "mdbId": "mdb-79",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/yubasutter-ca-us/yubasutter-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/yubasutter-ca-us/yubasutter-ca-us.zip",
    "bbox": [
     -121.673,
     38.573,
@@ -2376,7 +2438,7 @@
    "state": "Colorado",
    "municipality": "Montrose",
    "mdbId": "mdb-212",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/allpointstransit-co-us/allpointstransit-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/allpointstransit-co-us/allpointstransit-co-us.zip",
    "bbox": [
     -108.572,
     37.937,
@@ -2433,7 +2495,7 @@
    "state": "Colorado",
    "municipality": "Gilpin County",
    "mdbId": "mdb-234",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/blackhawktramway-co-us/blackhawktramway-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/blackhawktramway-co-us/blackhawktramway-co-us.zip",
    "bbox": [
     -105.513,
     39.798,
@@ -2490,7 +2552,7 @@
    "state": "Colorado",
    "municipality": "El Paso County",
    "mdbId": "mdb-309",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/cityoffountaintransit-co-us/cityoffountaintransit-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/cityoffountaintransit-co-us/cityoffountaintransit-co-us.zip",
    "bbox": [
     -104.785,
     38.664,
@@ -2504,26 +2566,12 @@
    "state": "Colorado",
    "municipality": "Clear Creek County",
    "mdbId": "mdb-313",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/clearcreek-co-us/clearcreek-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/clearcreek-co-us/clearcreek-co-us.zip",
    "bbox": [
     -105.897,
     39.68,
     -105.328,
     39.766
-   ]
-  },
-  {
-   "id": "colorado-mountain-express-172",
-   "name": "Colorado Mountain Express",
-   "state": "Colorado",
-   "municipality": "Glenwood Springs",
-   "mdbId": "mdb-172",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/cme-co-us/cme-co-us.zip",
-   "bbox": [
-    -107.328,
-    39.187,
-    -104.673,
-    39.849
    ]
   },
   {
@@ -2546,7 +2594,7 @@
    "state": "Colorado",
    "municipality": "Cripple Creek",
    "mdbId": "mdb-317",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/cripplecreek-co-us/cripplecreek-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/cripplecreek-co-us/cripplecreek-co-us.zip",
    "bbox": [
     -105.288,
     38.71,
@@ -2630,7 +2678,7 @@
    "state": "Colorado",
    "municipality": "El Paso County",
    "mdbId": "mdb-455",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/dsi-co-us/dsi-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/dsi-co-us/dsi-co-us.zip",
    "bbox": [
     -104.816,
     38.826,
@@ -2667,6 +2715,20 @@
    ]
   },
   {
+   "id": "grand-valley-transit-161",
+   "name": "Grand Valley Transit",
+   "state": "Colorado",
+   "municipality": "Mesa County",
+   "mdbId": "mdb-161",
+   "staticUrl": "https://emap.mesacounty.us/datadownload/Google_Transit_Feed/google_transit.zip",
+   "bbox": [
+    -108.738,
+    39.031,
+    -108.348,
+    39.164
+   ]
+  },
+  {
    "id": "greeley-evans-transit-get-2076",
    "name": "Greeley-Evans Transit (GET)",
    "state": "Colorado",
@@ -2686,7 +2748,7 @@
    "state": "Colorado",
    "municipality": "Gunnison",
    "mdbId": "mdb-163",
-   "staticUrl": "http://mjcaction.com/MJC_GTFS_Public/gunnisonrta_google_transit.zip",
+   "staticUrl": "https://mjcaction.com/MJC_GTFS_Public/gunnisonrta_google_transit.zip",
    "bbox": [
     -106.981,
     38.544,
@@ -2700,7 +2762,7 @@
    "state": "Colorado",
    "municipality": "Grand County",
    "mdbId": "mdb-607",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/homejames-co-us/homejames-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/homejames-co-us/homejames-co-us.zip",
    "bbox": [
     -105.94,
     39.848,
@@ -2742,7 +2804,7 @@
    "state": "Colorado",
    "municipality": "Sterling",
    "mdbId": "mdb-801",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/prairieexpress-co-us/prairieexpress-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/prairieexpress-co-us/prairieexpress-co-us.zip",
    "bbox": [
     -103.236,
     40.611,
@@ -2906,7 +2968,7 @@
    "state": "Colorado",
    "municipality": "Pitkin County",
    "mdbId": "mdb-164",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/snowmassvillagetransportation-co-us/snowmassvillagetransportation-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/snowmassvillagetransportation-co-us/snowmassvillagetransportation-co-us.zip",
    "bbox": [
     -106.958,
     39.204,
@@ -2948,7 +3010,7 @@
    "state": "Colorado",
    "municipality": "Summit County",
    "mdbId": "mdb-820",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/summitstage-co-us/summitstage-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/summitstage-co-us/summitstage-co-us.zip",
    "bbox": [
     -106.302,
     39.222,
@@ -2962,7 +3024,7 @@
    "state": "Colorado",
    "municipality": "Woodland Park",
    "mdbId": "mdb-827",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/tsctransit-co-us/tsctransit-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/tsctransit-co-us/tsctransit-co-us.zip",
    "bbox": [
     -105.075,
     38.937,
@@ -3028,12 +3090,26 @@
    ]
   },
   {
+   "id": "tsc-transit-2052",
+   "name": "TSC Transit (Flex v2 included)",
+   "state": "Colorado",
+   "municipality": "Woodland Park",
+   "mdbId": "mdb-2052",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/tsctransit-co-us/tsctransit-co-us--flex-v2.zip",
+   "bbox": [
+    -105.075,
+    38.937,
+    -105.017,
+    39.014
+   ]
+  },
+  {
    "id": "university-of-colorado-boulder-181",
    "name": "University of Colorado Boulder",
    "state": "Colorado",
    "municipality": "Boulder County",
    "mdbId": "mdb-181",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/universitycoloradoboulder-co-us/universitycoloradoboulder-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/universitycoloradoboulder-co-us/universitycoloradoboulder-co-us.zip",
    "bbox": [
     -105.276,
     39.997,
@@ -3061,7 +3137,7 @@
    "state": "Colorado",
    "municipality": "Eagle County",
    "mdbId": "mdb-174",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/vailtransit-co-us/vailtransit-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/vailtransit-co-us/vailtransit-co-us.zip",
    "bbox": [
     -106.433,
     39.618,
@@ -3073,7 +3149,7 @@
    "id": "via-mobility-2395",
    "name": "Via Mobility",
    "state": "Colorado",
-   "municipality": "Boulder",
+   "municipality": "Boulder County",
    "mdbId": "mdb-2395",
    "staticUrl": "https://passio3.com/viaboulder/passioTransit/gtfs/google_transit.zip",
    "bbox": [
@@ -3094,7 +3170,7 @@
    "state": "Colorado",
    "municipality": "Grand County",
    "mdbId": "mdb-175",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/winterpark-co-us/winterpark-co-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/winterpark-co-us/winterpark-co-us.zip",
    "bbox": [
     -105.961,
     39.875,
@@ -3123,7 +3199,7 @@
    "state": "Connecticut",
    "municipality": "Fairfield County",
    "mdbId": "mdb-530",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/gbt-ct-us/gbt-ct-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/gbt-ct-us/gbt-ct-us.zip",
    "bbox": [
     -73.415,
     41.118,
@@ -3151,7 +3227,7 @@
    "state": "Connecticut",
    "municipality": "Ansonia",
    "mdbId": "mdb-524",
-   "staticUrl": "http://web.mta.info/developers/data/mnr/google_transit.zip",
+   "staticUrl": "https://web.mta.info/developers/data/mnr/google_transit.zip",
    "license": "http://web.mta.info/developers/developer-data-terms.html",
    "bbox": [
     -73.985,
@@ -3170,7 +3246,7 @@
    "state": "Connecticut",
    "municipality": "Middlesex County",
    "mdbId": "mdb-551",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/ninetown-connecticut-us/ninetown-connecticut-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/ninetown-connecticut-us/ninetown-connecticut-us.zip",
    "bbox": [
     -72.8,
     41.261,
@@ -3195,26 +3271,6 @@
     -72.998,
     41.237
    ]
-  },
-  {
-   "id": "pioneer-valley-transit-authority-pvta-2416",
-   "name": "Pioneer Valley Transit Authority (PVTA)",
-   "state": "Connecticut",
-   "municipality": "Enfield",
-   "mdbId": "mdb-2416",
-   "staticUrl": "https://www.pvta.com/g_trans/google_transit.zip",
-   "license": "https://www.mass.gov/doc/developers-license-agreement-11132009/download",
-   "bbox": [
-    -73.254,
-    42.018,
-    -71.795,
-    42.596
-   ],
-   "rt": {
-    "tripUpdates": "https://api.goswift.ly/real-time/pioneer-valley-pvta/gtfs-rt-trip-updates",
-    "vehicles": "https://api.goswift.ly/real-time/pioneer-valley-pvta/gtfs-rt-vehicle-positions",
-    "alerts": "https://api.goswift.ly/real-time/pioneer-valley-pvta/gtfs-rt-alerts/v2"
-   }
   },
   {
    "id": "river-valley-transit-tld-5750",
@@ -3264,7 +3320,7 @@
    "state": "Delaware",
    "municipality": "New Castle County",
    "mdbId": "mdb-1235",
-   "staticUrl": "http://dartfirststate.com/RiderInfo/Routes/gtfs_data/dartfirststate_de_us.zip",
+   "staticUrl": "https://dartfirststate.com/RiderInfo/Routes/gtfs_data/dartfirststate_de_us.zip",
    "bbox": [
     -75.77,
     38.455,
@@ -3341,7 +3397,7 @@
    "state": "Florida",
    "municipality": "Miami-Dade County",
    "mdbId": "mdb-1126",
-   "staticUrl": "http://feed.gobrightline.com/bl_gtfs.zip",
+   "staticUrl": "https://feed.gobrightline.com/bl_gtfs.zip",
    "bbox": [
     -81.308,
     25.78,
@@ -3395,7 +3451,7 @@
    "mdbId": "mdb-2322",
    "staticUrl": "https://data.trilliumtransit.com/gtfs/miamibeach-fl-us/miamibeach-fl-us.zip",
    "bbox": [
-    -80.192,
+    -80.185,
     25.768,
     -80.12,
     25.872
@@ -3490,9 +3546,9 @@
    "id": "hillsborough-area-regional-transit-hart-325",
    "name": "Hillsborough Area Regional Transit (HART)",
    "state": "Florida",
-   "municipality": "Hillsborough County",
+   "municipality": "Tampa",
    "mdbId": "mdb-325",
-   "staticUrl": "http://www.gohart.org/google/google_transit.zip",
+   "staticUrl": "https://www.gohart.org/google/google_transit.zip",
    "bbox": [
     -82.585,
     27.706,
@@ -3632,7 +3688,7 @@
    "state": "Florida",
    "municipality": "Miami-Dade County",
    "mdbId": "mdb-331",
-   "staticUrl": "http://www.miamidade.gov/transit/googletransit/current/google_transit.zip",
+   "staticUrl": "https://www.miamidade.gov/transit/googletransit/current/google_transit.zip",
    "bbox": [
     -81.076,
     24.716,
@@ -3646,7 +3702,7 @@
    "state": "Florida",
    "municipality": "Boca Raton",
    "mdbId": "mdb-332",
-   "staticUrl": "http://www.palmtran.org/feed/google_transit.zip",
+   "staticUrl": "https://www.palmtran.org/feed/google_transit.zip",
    "bbox": [
     -80.721,
     26.329,
@@ -3665,7 +3721,7 @@
    "state": "Florida",
    "municipality": "New Port Richey",
    "mdbId": "mdb-340",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/pascocountypublictransit-fl-us/pascocountypublictransit-fl-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/pascocountypublictransit-fl-us/pascocountypublictransit-fl-us.zip",
    "bbox": [
     -82.758,
     28.141,
@@ -3679,7 +3735,7 @@
    "state": "Florida",
    "municipality": "Melbourne",
    "mdbId": "mdb-348",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/spacecoast-fl-us/spacecoast-fl-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/spacecoast-fl-us/spacecoast-fl-us.zip",
    "bbox": [
     -80.874,
     27.95,
@@ -3719,6 +3775,25 @@
     -80.567,
     28.755
    ]
+  },
+  {
+   "id": "starmetro-3736",
+   "name": "StarMetro",
+   "state": "Florida",
+   "municipality": "Tallahassee",
+   "mdbId": "mdb-3736",
+   "staticUrl": "https://www.talgov.com/Uploads/Public/documents/starmetro/GTFS.zip",
+   "bbox": [
+    -84.365,
+    30.376,
+    -84.202,
+    30.543
+   ],
+   "rt": {
+    "vehicles": "http://167.75.254.5/TMGTFSRealTimeWebService/Vehicle/VehiclePositions.pb",
+    "tripUpdates": "http://167.75.254.5/TMGTFSRealTimeWebService/TripUpdate/TripUpdates.pb",
+    "alerts": "http://167.75.254.5/TMGTFSRealTimeWebService/Alert/Alerts.pb"
+   }
   },
   {
    "id": "usf-bull-runner-329",
@@ -4001,7 +4076,7 @@
    "id": "valley-regional-transit-142",
    "name": "Valley Regional Transit",
    "state": "Idaho",
-   "municipality": "Ada County",
+   "municipality": "Boise",
    "mdbId": "mdb-142",
    "staticUrl": "https://www.valleyregionaltransit.org/GTFS/vrt_transit1.zip",
    "license": "https://www.valleyregionaltransit.org/about-us/resources/",
@@ -4015,25 +4090,6 @@
     "alerts": "https://s3.amazonaws.com/etatransit.gtfs/valleyregionaltransit.etaspot.net/alerts.pb",
     "tripUpdates": "https://s3.amazonaws.com/etatransit.gtfs/valleyregionaltransit.etaspot.net/trip_updates.pb",
     "vehicles": "https://s3.amazonaws.com/etatransit.gtfs/valleyregionaltransit.etaspot.net/position_updates.pb"
-   }
-  },
-  {
-   "id": "champaign-urbana-mass-transit-district-ntd-50060",
-   "name": "Champaign-Urbana Mass Transit District",
-   "state": "Illinois",
-   "municipality": "Champaign County",
-   "mdbId": "ntd-50060",
-   "staticUrl": "https://developer.mtd.org/gtfs/google_transit.zip",
-   "bbox": [
-    -88.323,
-    40.048,
-    -88.16,
-    40.153
-   ],
-   "rt": {
-    "alerts": "https://gtfs-rt.mtd.org/service-alerts",
-    "tripUpdates": "https://gtfs-rt.mtd.org/trip-updates",
-    "vehicles": "https://gtfs-rt.mtd.org/vehicle-positions"
    }
   },
   {
@@ -4086,7 +4142,7 @@
    "mdbId": "mdb-2267",
    "staticUrl": "https://rideconnecttransit.com/gtfs",
    "bbox": [
-    -89.057,
+    -89.056,
     40.449,
     -88.91,
     40.537
@@ -4112,7 +4168,7 @@
    "state": "Illinois",
    "municipality": "DeKalb County",
    "mdbId": "mdb-308",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/cityofdekalb-il-us/cityofdekalb-il-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/cityofdekalb-il-us/cityofdekalb-il-us.zip",
    "bbox": [
     -88.788,
     41.891,
@@ -4188,7 +4244,7 @@
    "state": "Illinois",
    "municipality": "Chicago",
    "mdbId": "mdb-585",
-   "staticUrl": "http://www.mysouthshoreline.com/google/google_transit.zip",
+   "staticUrl": "https://www.mysouthshoreline.com/google/google_transit.zip",
    "bbox": [
     -87.624,
     41.524,
@@ -4333,7 +4389,7 @@
    "state": "Indiana",
    "municipality": "Elkhart County",
    "mdbId": "mdb-571",
-   "staticUrl": "http://macog.com/google/google_transit.zip",
+   "staticUrl": "https://macog.com/google/google_transit.zip",
    "bbox": [
     -86.251,
     41.227,
@@ -4380,7 +4436,7 @@
    "state": "Indiana",
    "municipality": "Porter County",
    "mdbId": "mdb-620",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/valpotransit-chi-us/valpotransit-chi-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/valpotransit-chi-us/valpotransit-chi-us.zip",
    "bbox": [
     -87.635,
     41.455,
@@ -4394,7 +4450,7 @@
    "state": "Iowa",
    "municipality": "Ottumwa",
    "mdbId": "mdb-195",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/10-15transit-ia-us/10-15transit-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/10-15transit-ia-us/10-15transit-ia-us.zip",
    "bbox": [
     -92.67,
     40.993,
@@ -4422,7 +4478,7 @@
    "state": "Iowa",
    "municipality": "Des Moines County",
    "mdbId": "mdb-199",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/burlington-ia-us/burlington-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/burlington-ia-us/burlington-ia-us.zip",
    "bbox": [
     -91.175,
     40.775,
@@ -4436,7 +4492,7 @@
    "state": "Iowa",
    "municipality": "Linn County",
    "mdbId": "mdb-198",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/cedarrapids-ia-us/cedarrapids-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/cedarrapids-ia-us/cedarrapids-ia-us.zip",
    "bbox": [
     -91.755,
     41.882,
@@ -4450,7 +4506,7 @@
    "state": "Iowa",
    "municipality": "Clinton",
    "mdbId": "mdb-202",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/clintonmta-ia-us/clintonmta-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/clintonmta-ia-us/clintonmta-ia-us.zip",
    "bbox": [
     -90.254,
     41.815,
@@ -4464,7 +4520,7 @@
    "state": "Iowa",
    "municipality": "Johnson County",
    "mdbId": "mdb-196",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/coralvilletransitsystem-ia-us/coralvilletransitsystem-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/coralvilletransitsystem-ia-us/coralvilletransitsystem-ia-us.zip",
    "bbox": [
     -91.615,
     41.66,
@@ -4478,7 +4534,7 @@
    "state": "Iowa",
    "municipality": "Johnson County",
    "mdbId": "mdb-316",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/corridorrides-ia-us/corridorrides-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/corridorrides-ia-us/corridorrides-ia-us.zip",
    "bbox": [
     -91.666,
     41.657,
@@ -4525,7 +4581,7 @@
    "state": "Iowa",
    "municipality": "Webster County",
    "mdbId": "mdb-203",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/dart-ia-us/dart-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/dart-ia-us/dart-ia-us.zip",
    "bbox": [
     -94.223,
     42.476,
@@ -4539,7 +4595,7 @@
    "state": "Iowa",
    "municipality": "Johnson County",
    "mdbId": "mdb-559",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/iowacitytransit-ia-us/iowacitytransit-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/iowacitytransit-ia-us/iowacitytransit-ia-us.zip",
    "bbox": [
     -91.599,
     41.628,
@@ -4553,12 +4609,26 @@
    "state": "Iowa",
    "municipality": "Marshall County",
    "mdbId": "mdb-194",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/marshalltownmunicipaltransit-ia-us/marshalltownmunicipaltransit-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/marshalltownmunicipaltransit-ia-us/marshalltownmunicipaltransit-ia-us.zip",
    "bbox": [
     -92.935,
     42.001,
     -92.884,
     42.063
+   ]
+  },
+  {
+   "id": "mason-city-public-transit-204",
+   "name": "Mason City Public Transit",
+   "state": "Iowa",
+   "municipality": "Mason City",
+   "mdbId": "mdb-204",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/masoncity-ia-us/masoncity-ia-us.zip",
+   "bbox": [
+    -93.268,
+    43.13,
+    -93.131,
+    43.169
    ]
   },
   {
@@ -4581,7 +4651,7 @@
    "state": "Iowa",
    "municipality": "Muscatine County",
    "mdbId": "mdb-200",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/muscabus-ia-us/muscabus-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/muscabus-ia-us/muscabus-ia-us.zip",
    "bbox": [
     -91.085,
     41.399,
@@ -4595,7 +4665,7 @@
    "state": "Iowa",
    "municipality": "Sioux City",
    "mdbId": "mdb-191",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/siouxcity-ia-us/siouxcity-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/siouxcity-ia-us/siouxcity-ia-us.zip",
    "bbox": [
     -96.498,
     42.372,
@@ -4623,7 +4693,7 @@
    "state": "Iowa",
    "municipality": "Johnson County",
    "mdbId": "mdb-197",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/cambus-ia-us/cambus-ia-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/cambus-ia-us/cambus-ia-us.zip",
    "bbox": [
     -91.605,
     41.656,
@@ -4651,7 +4721,7 @@
    "state": "Kansas",
    "municipality": "Geary County",
    "mdbId": "tld-4273",
-   "staticUrl": "http://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/5197/FH_ATA_GTFS.zip",
+   "staticUrl": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/5197/FH_ATA_GTFS.zip",
    "bbox": [
     -96.877,
     38.991,
@@ -4671,20 +4741,6 @@
     38.883,
     -94.573,
     39.114
-   ]
-  },
-  {
-   "id": "kansas-city-area-transportation-authorit-3519",
-   "name": "Kansas City Area Transportation Authority (KCATA)",
-   "state": "Kansas",
-   "municipality": "Kansas City",
-   "mdbId": "mdb-3519",
-   "staticUrl": "https://ridekc.org/static-gtfs",
-   "bbox": [
-    -94.831,
-    38.881,
-    -94.403,
-    39.313
    ]
   },
   {
@@ -4768,7 +4824,7 @@
    "state": "Kentucky",
    "municipality": "Scott County",
    "mdbId": "mdb-362",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/bgcap-ky-us/bgcap-ky-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/bgcap-ky-us/bgcap-ky-us.zip",
    "bbox": [
     -84.779,
     37.645,
@@ -4913,7 +4969,7 @@
    "state": "Louisiana",
    "municipality": "Bossier City",
    "mdbId": "mdb-1060",
-   "staticUrl": "http://sportranbus.com/gtfs",
+   "staticUrl": "https://sportranbus.com/gtfs",
    "bbox": [
     -93.9,
     32.382,
@@ -4946,7 +5002,7 @@
    "state": "Louisiana",
    "municipality": "Tangipahoa Parish",
    "mdbId": "ntd-60196",
-   "staticUrl": "http://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11510/tangipahoa_gtfs.zip",
+   "staticUrl": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11510/tangipahoa_gtfs.zip",
    "bbox": [
     -90.509,
     30.424,
@@ -5002,7 +5058,7 @@
    "state": "Maine",
    "municipality": "Cumberland County",
    "mdbId": "mdb-452",
-   "staticUrl": "http://trilliumtransit.com/transit_feeds/rtp-me-us/rtp-me-us.zip",
+   "staticUrl": "https://trilliumtransit.com/transit_feeds/rtp-me-us/rtp-me-us.zip",
    "bbox": [
     -70.714,
     43.658,
@@ -5160,7 +5216,7 @@
    "state": "Maryland",
    "municipality": "Anne Arundel County",
    "mdbId": "mdb-489",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/centralmarylandrta-md-us/centralmarylandrta-md-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/centralmarylandrta-md-us/centralmarylandrta-md-us.zip",
    "bbox": [
     -76.919,
     38.967,
@@ -5240,7 +5296,7 @@
    "state": "Massachusetts",
    "municipality": "Berkshire County",
    "mdbId": "mdb-537",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/berkshire-ma-us/berkshire-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/berkshire-ma-us/berkshire-ma-us.zip",
    "bbox": [
     -73.381,
     42.174,
@@ -5296,7 +5352,7 @@
    "state": "Massachusetts",
    "municipality": "Brockton",
    "mdbId": "mdb-422",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/brockton-ma-us/brockton-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/brockton-ma-us/brockton-ma-us.zip",
    "bbox": [
     -71.149,
     41.984,
@@ -5310,7 +5366,7 @@
    "state": "Massachusetts",
    "municipality": "Essex County",
    "mdbId": "mdb-447",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/capeann-ma-us/capeann-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/capeann-ma-us/capeann-ma-us.zip",
    "bbox": [
     -70.944,
     42.539,
@@ -5319,12 +5375,26 @@
    ]
   },
   {
+   "id": "cape-cod-regional-transit-authority-2446",
+   "name": "Cape Cod Regional Transit Authority (Flex)",
+   "state": "Massachusetts",
+   "municipality": "Barnstable County",
+   "mdbId": "mdb-2446",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/capecod-ma-us/capecod-ma-us--flex-v2.zip",
+   "bbox": [
+    -70.67,
+    41.523,
+    -69.962,
+    42.079
+   ]
+  },
+  {
    "id": "cape-cod-regional-transportation-authori-645",
    "name": "Cape Cod Regional Transportation Authority (Cape Cod RTA)",
    "state": "Massachusetts",
    "municipality": "Barnstable County",
    "mdbId": "mdb-645",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/capecod-ma-us/capecod-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/capecod-ma-us/capecod-ma-us.zip",
    "bbox": [
     -70.67,
     41.523,
@@ -5338,7 +5408,7 @@
    "state": "Massachusetts",
    "municipality": "Bristol County",
    "mdbId": "mdb-423",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/cuttyhunkferryco-ma-us/cuttyhunkferryco-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/cuttyhunkferryco-ma-us/cuttyhunkferryco-ma-us.zip",
    "bbox": [
     -70.923,
     41.424,
@@ -5361,26 +5431,12 @@
    ]
   },
   {
-   "id": "green-mountain-community-network-gmcn-539",
-   "name": "Green Mountain Community Network (GMCN)",
-   "state": "Massachusetts",
-   "municipality": "Williamstown",
-   "mdbId": "mdb-539",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/greenmtncn-vt-us/greenmtncn-vt-us.zip",
-   "bbox": [
-    -73.247,
-    42.695,
-    -72.852,
-    43.189
-   ]
-  },
-  {
    "id": "hy-line-cruises-427",
    "name": "Hy-Line Cruises",
    "state": "Massachusetts",
    "municipality": "Barnstable County",
    "mdbId": "mdb-427",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/hylinecruises-ma-us/hylinecruises-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/hylinecruises-ma-us/hylinecruises-ma-us.zip",
    "bbox": [
     -70.279,
     41.285,
@@ -5394,7 +5450,7 @@
    "state": "Massachusetts",
    "municipality": "Dukes County",
    "mdbId": "mdb-420",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/marthasvineyard-ma-us/marthasvineyard-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/marthasvineyard-ma-us/marthasvineyard-ma-us.zip",
    "bbox": [
     -70.836,
     41.324,
@@ -5423,7 +5479,7 @@
    "state": "Massachusetts",
    "municipality": "Amesbury",
    "mdbId": "mdb-445",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/merrimackvalley-ma-us/merrimackvalley-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/merrimackvalley-ma-us/merrimackvalley-ma-us.zip",
    "bbox": [
     -71.314,
     42.636,
@@ -5437,7 +5493,7 @@
    "state": "Massachusetts",
    "municipality": "Middlesex County",
    "mdbId": "mdb-439",
-   "staticUrl": "http://vc.mwrta.com/gtfs/google_transit.zip",
+   "staticUrl": "https://vc.mwrta.com/gtfs/google_transit.zip",
    "bbox": [
     -71.612,
     42.089,
@@ -5451,7 +5507,7 @@
    "state": "Massachusetts",
    "municipality": "Bedford",
    "mdbId": "mdb-442",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/middlesex-ma-us/middlesex-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/middlesex-ma-us/middlesex-ma-us.zip",
    "bbox": [
     -71.278,
     42.363,
@@ -5465,7 +5521,7 @@
    "state": "Massachusetts",
    "municipality": "Worcester County",
    "mdbId": "mdb-433",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/montachusett-ma-us/montachusett-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/montachusett-ma-us/montachusett-ma-us.zip",
    "bbox": [
     -72.315,
     42.261,
@@ -5479,7 +5535,7 @@
    "state": "Massachusetts",
    "municipality": "Nantucket County",
    "mdbId": "mdb-426",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/nantucket-ma-us/nantucket-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/nantucket-ma-us/nantucket-ma-us.zip",
    "bbox": [
     -70.2,
     41.244,
@@ -5493,7 +5549,7 @@
    "state": "Massachusetts",
    "municipality": "Barnstable County",
    "mdbId": "mdb-424",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/patriotpartyboats-ma-us/patriotpartyboats-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/patriotpartyboats-ma-us/patriotpartyboats-ma-us.zip",
    "bbox": [
     -70.607,
     41.459,
@@ -5507,7 +5563,7 @@
    "state": "Massachusetts",
    "municipality": "Barnstable",
    "mdbId": "mdb-556",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/plymouthbrockton-ma-us/plymouthbrockton-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/plymouthbrockton-ma-us/plymouthbrockton-ma-us.zip",
    "bbox": [
     -71.056,
     41.522,
@@ -5516,31 +5572,12 @@
    ]
   },
   {
-   "id": "rhode-island-public-transit-authority-624",
-   "name": "Rhode Island Public Transit Authority",
-   "state": "Massachusetts",
-   "municipality": "Bristol County",
-   "mdbId": "mdb-624",
-   "staticUrl": "https://ripta.com/RIPTA-GTFS.zip",
-   "bbox": [
-    -71.83,
-    41.374,
-    -71.154,
-    42.019
-   ],
-   "rt": {
-    "tripUpdates": "http://realtime.ripta.com:81/api/tripupdates?format=gtfs.proto",
-    "alerts": "http://realtime.ripta.com:81/api/servicealerts?format=gtfs.proto",
-    "vehicles": "http://realtime.ripta.com:81/api/vehiclepositions?format=gtfs.proto"
-   }
-  },
-  {
    "id": "southeastern-regional-transit-authority--421",
    "name": "Southeastern Regional Transit Authority (SRTA)",
    "state": "Massachusetts",
    "municipality": "Bristol County",
    "mdbId": "mdb-421",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/srta-ma-us/srta-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/srta-ma-us/srta-ma-us.zip",
    "bbox": [
     -71.22,
     41.597,
@@ -5554,7 +5591,7 @@
    "state": "Massachusetts",
    "municipality": "Acton",
    "mdbId": "mdb-443",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/yankeeline-ma-us/yankeeline-ma-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/yankeeline-ma-us/yankeeline-ma-us.zip",
    "bbox": [
     -71.411,
     42.35,
@@ -5617,26 +5654,6 @@
     -82.42,
     43.049
    ]
-  },
-  {
-   "id": "capital-area-transportation-authority-ca-402",
-   "name": "Capital Area Transportation Authority (CATA)",
-   "state": "Michigan",
-   "municipality": "Clinton County",
-   "mdbId": "mdb-402",
-   "staticUrl": "http://developers.cata.org/gtfsdownload.ashx?key=5b4690ed-0a69-4320-897b-7d92def4b96f&data=base",
-   "license": "https://www.cata.org/Portals/0/CATAGTFSLicenseAgreement20150323.pdf",
-   "bbox": [
-    -84.631,
-    42.567,
-    -84.174,
-    42.775
-   ],
-   "rt": {
-    "vehicles": "http://developers.cata.org/gtfsrt/vehicle/vehiclepositions.pb",
-    "alerts": "http://developers.cata.org/gtfsrt/alert/alerts.pb",
-    "tripUpdates": "http://developers.cata.org/gtfsrt/tripupdate/tripupdates.pb"
-   }
   },
   {
    "id": "city-of-houghton-ntd-50386",
@@ -5712,7 +5729,7 @@
    "id": "kalamazoo-metro-transit-tld-674",
    "name": "Kalamazoo Metro Transit",
    "state": "Michigan",
-   "municipality": "Kalamazoo",
+   "municipality": "Kalamazoo County",
    "mdbId": "tld-674",
    "staticUrl": "https://trackmybus.kmetro.org/InfoPoint/GTFS-Zip.ashx",
    "bbox": [
@@ -5822,12 +5839,12 @@
    "state": "Michigan",
    "municipality": "Kent County",
    "mdbId": "mdb-400",
-   "staticUrl": "http://connect.ridetherapid.org/InfoPoint/gtfs-zip.ashx",
+   "staticUrl": "https://connect.ridetherapid.org/InfoPoint/gtfs-zip.ashx",
    "bbox": [
     -85.91,
     42.838,
-    -85.48,
-    43.692
+    -85.53,
+    43.044
    ],
    "rt": {
     "alerts": "https://connect.ridetherapid.org/infopoint/GTFS-Realtime.ashx?&Type=Alert",
@@ -5991,7 +6008,7 @@
    "state": "Minnesota",
    "municipality": "Dakota County",
    "mdbId": "mdb-206",
-   "staticUrl": "http://srv.mvta.com/InfoPoint/GTFS-Zip.ashx",
+   "staticUrl": "https://srv.mvta.com/InfoPoint/GTFS-Zip.ashx",
    "bbox": [
     -93.555,
     44.688,
@@ -6121,7 +6138,7 @@
    "state": "Missouri",
    "municipality": "Saint Louis County",
    "mdbId": "mdb-190",
-   "staticUrl": "http://metrostlouis.org/Transit/google_transit.zip",
+   "staticUrl": "https://metrostlouis.org/Transit/google_transit.zip",
    "bbox": [
     -90.662,
     38.47,
@@ -6131,7 +6148,7 @@
    "rt": {
     "vehicles": "https://www.metrostlouis.org/RealTimeData/StlRealTimeVehicles.pb",
     "alerts": "https://www.metrostlouis.org/RealTimeData/StlRealTimeAlerts.pb",
-    "tripUpdates": "http://www.metrostlouis.org/RealTimeData/StlRealTimeTrips.pb"
+    "tripUpdates": "https://www.metrostlouis.org/RealTimeData/StlRealTimeTrips.pb"
    }
   },
   {
@@ -6159,7 +6176,7 @@
    "state": "Montana",
    "municipality": "Missoula",
    "mdbId": "mdb-292",
-   "staticUrl": "http://www.mountainline.com/files/MUTD_GTFS.zip",
+   "staticUrl": "https://www.mountainline.com/files/MUTD_GTFS.zip",
    "bbox": [
     -114.088,
     46.82,
@@ -6192,7 +6209,7 @@
    "state": "Montana",
    "municipality": "Gallatin County",
    "mdbId": "ntd-80255",
-   "staticUrl": "http://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11497/Skyline_GTFS.zip",
+   "staticUrl": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11497/Skyline_GTFS.zip",
    "bbox": [
     -111.432,
     45.194,
@@ -6201,18 +6218,23 @@
    ]
   },
   {
-   "id": "streamline-295",
+   "id": "streamline-3735",
    "name": "Streamline",
    "state": "Montana",
    "municipality": "Bozeman",
-   "mdbId": "mdb-295",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/streamlinetransit-mt-us/streamlinetransit-mt-us.zip",
+   "mdbId": "mdb-3735",
+   "staticUrl": "https://ridestreamline.com/gtfs",
    "bbox": [
     -111.185,
-    45.655,
-    -110.572,
-    45.783
-   ]
+    45.665,
+    -110.896,
+    45.817
+   ],
+   "rt": {
+    "tripUpdates": "https://ridestreamline.com/gtfs-rt/tripupdates",
+    "alerts": "https://ridestreamline.com/gtfs-rt/alerts",
+    "vehicles": "https://ridestreamline.com/gtfs-rt/vehiclepositions"
+   }
   },
   {
    "id": "sunny-valley-transit-demo-3473",
@@ -6295,7 +6317,7 @@
    "state": "Nevada",
    "municipality": "Washoe County",
    "mdbId": "mdb-120",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/rtc-nv-us/rtc-nv-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/rtc-nv-us/rtc-nv-us.zip",
    "license": "https://www.rtcwashoe.com/terms-of-use/",
    "bbox": [
     -119.897,
@@ -6324,7 +6346,7 @@
    "state": "Nevada",
    "municipality": "Reno",
    "mdbId": "mdb-113",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/sagestage-ca-us/sagestage-ca-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/sagestage-ca-us/sagestage-ca-us.zip",
    "license": "http://sagestage.com/gtfs-data/",
    "bbox": [
     -122.393,
@@ -6339,7 +6361,7 @@
    "state": "New Hampshire",
    "municipality": "Grafton County",
    "mdbId": "mdb-631",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/advancetransit-vt-us/advancetransit-vt-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/advancetransit-vt-us/advancetransit-vt-us.zip",
    "bbox": [
     -72.344,
     43.625,
@@ -6353,7 +6375,7 @@
    "state": "New Hampshire",
    "municipality": "Cheshire County",
    "mdbId": "ntd-10159",
-   "staticUrl": "http://www.swrpc.org/wp-content/uploads/2024/03/HCS_GTFS.zip",
+   "staticUrl": "https://www.swrpc.org/wp-content/uploads/2024/03/HCS_GTFS.zip",
    "bbox": [
     -72.327,
     42.91,
@@ -6409,7 +6431,7 @@
    "state": "New Hampshire",
    "municipality": "Grafton County",
    "mdbId": "mdb-448",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/ruralcommunity-vt-us/ruralcommunity-vt-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/ruralcommunity-vt-us/ruralcommunity-vt-us.zip",
    "bbox": [
     -73.299,
     44.141,
@@ -6620,7 +6642,7 @@
    "id": "north-central-regional-transit-district-tld-1319",
    "name": "North Central Regional Transit District",
    "state": "New Mexico",
-   "municipality": "Dulce",
+   "municipality": "Rio Arriba County",
    "mdbId": "tld-1319",
    "staticUrl": "https://bluebustracker.availtec.com/InfoPoint/GTFS-Zip.ashx",
    "bbox": [
@@ -6641,7 +6663,7 @@
    "state": "New Mexico",
    "municipality": "San Juan County",
    "mdbId": "mdb-160",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/redappletransit-nm-us/redappletransit-nm-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/redappletransit-nm-us/redappletransit-nm-us.zip",
    "bbox": [
     -108.36,
     36.701,
@@ -6792,6 +6814,26 @@
     -75.806,
     42.169
    ]
+  },
+  {
+   "id": "capital-district-transportation-authorit-538",
+   "name": "Capital District Transportation Authority (CDTA)",
+   "state": "New York",
+   "municipality": "Albany County",
+   "mdbId": "mdb-538",
+   "staticUrl": "https://www.cdta.org/schedules/google_transit.zip",
+   "license": "https://www.cdta.org/developer-license-agreement/169",
+   "bbox": [
+    -74.219,
+    42.467,
+    -73.573,
+    43.422
+   ],
+   "rt": {
+    "tripUpdates": "http://gtfs.cdta.org:8080/gtfsrealtime/TripUpdates",
+    "vehicles": "http://gtfs.cdta.org:8080/gtfsrealtime/VehiclePositions",
+    "alerts": "https://www.cdta.org/gtfsrealtime/ServiceAlerts"
+   }
   },
   {
    "id": "centro-534",
@@ -7132,7 +7174,7 @@
    "state": "New York",
    "municipality": "Clinton County",
    "mdbId": "mdb-547",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/lctferries-vt-us/lctferries-vt-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/lctferries-vt-us/lctferries-vt-us.zip",
    "bbox": [
     -73.403,
     44.301,
@@ -7219,7 +7261,7 @@
    "state": "New York",
    "municipality": "Bronx County",
    "mdbId": "mdb-528",
-   "staticUrl": "http://web.mta.info/developers/data/nyct/bus/google_transit_bronx.zip",
+   "staticUrl": "https://web.mta.info/developers/data/nyct/bus/google_transit_bronx.zip",
    "license": "http://web.mta.info/developers/developer-data-terms.html",
    "bbox": [
     -73.956,
@@ -7234,7 +7276,7 @@
    "state": "New York",
    "municipality": "Kings County",
    "mdbId": "mdb-512",
-   "staticUrl": "http://web.mta.info/developers/data/nyct/bus/google_transit_brooklyn.zip",
+   "staticUrl": "https://web.mta.info/developers/data/nyct/bus/google_transit_brooklyn.zip",
    "license": "http://web.mta.info/developers/developer-data-terms.html",
    "bbox": [
     -74.041,
@@ -7249,7 +7291,7 @@
    "state": "New York",
    "municipality": "New York County",
    "mdbId": "mdb-513",
-   "staticUrl": "http://web.mta.info/developers/data/nyct/bus/google_transit_manhattan.zip",
+   "staticUrl": "https://web.mta.info/developers/data/nyct/bus/google_transit_manhattan.zip",
    "license": "http://web.mta.info/developers/developer-data-terms.html",
    "bbox": [
     -74.018,
@@ -7264,7 +7306,7 @@
    "state": "New York",
    "municipality": "Bronx County",
    "mdbId": "mdb-510",
-   "staticUrl": "http://web.mta.info/developers/data/busco/google_transit.zip",
+   "staticUrl": "https://web.mta.info/developers/data/busco/google_transit.zip",
    "license": "http://web.mta.info/developers/developer-data-terms.html",
    "bbox": [
     -74.016,
@@ -7282,7 +7324,7 @@
    "state": "New York",
    "municipality": "Kings County",
    "mdbId": "mdb-511",
-   "staticUrl": "http://web.mta.info/developers/files/google_transit_supplemented.zip",
+   "staticUrl": "https://web.mta.info/developers/files/google_transit_supplemented.zip",
    "bbox": [
     -74.252,
     40.513,
@@ -7296,7 +7338,7 @@
    "state": "New York",
    "municipality": "Bronx County",
    "mdbId": "mdb-516",
-   "staticUrl": "http://web.mta.info/developers/data/nyct/subway/google_transit.zip",
+   "staticUrl": "https://web.mta.info/developers/data/nyct/subway/google_transit.zip",
    "bbox": [
     -74.252,
     40.513,
@@ -7315,7 +7357,7 @@
    "state": "New York",
    "municipality": "Queens County",
    "mdbId": "mdb-520",
-   "staticUrl": "http://web.mta.info/developers/data/nyct/bus/google_transit_queens.zip",
+   "staticUrl": "https://web.mta.info/developers/data/nyct/bus/google_transit_queens.zip",
    "license": "http://web.mta.info/developers/developer-data-terms.html",
    "bbox": [
     -73.987,
@@ -7330,7 +7372,7 @@
    "state": "New York",
    "municipality": "Richmond County",
    "mdbId": "mdb-514",
-   "staticUrl": "http://web.mta.info/developers/data/nyct/bus/google_transit_staten_island.zip",
+   "staticUrl": "https://web.mta.info/developers/data/nyct/bus/google_transit_staten_island.zip",
    "license": "http://web.mta.info/developers/developer-data-terms.html",
    "bbox": [
     -74.252,
@@ -7396,7 +7438,7 @@
     40.863
    ],
    "rt": {
-    "alerts": "http://nicebus.com/downloads/gtfs/NYC_NICE.proto"
+    "alerts": "https://nicebus.com/downloads/gtfs/NYC_NICE.proto"
    }
   },
   {
@@ -7425,20 +7467,6 @@
     42.874,
     -78.82,
     42.954
-   ]
-  },
-  {
-   "id": "north-country-express-transit-546",
-   "name": "North Country Express Transit",
-   "state": "New York",
-   "municipality": "Plattsburgh",
-   "mdbId": "mdb-546",
-   "staticUrl": "https://s3.amazonaws.com/datatools-511ny/public/North_Country_Express.zip",
-   "bbox": [
-    -74.989,
-    44.663,
-    -73.436,
-    44.934
    ]
   },
   {
@@ -7615,7 +7643,7 @@
    "state": "New York",
    "municipality": "Monroe County",
    "mdbId": "mdb-533",
-   "staticUrl": "http://scheduledata.rgrta.com/google_transit.zip",
+   "staticUrl": "https://scheduledata.rgrta.com/google_transit.zip",
    "bbox": [
     -77.759,
     43.045,
@@ -7703,7 +7731,7 @@
    "state": "New York",
    "municipality": "New York County",
    "mdbId": "mdb-518",
-   "staticUrl": "http://www.nyc.gov/html/dot/downloads/misc/siferry-gtfs.zip",
+   "staticUrl": "https://www.nyc.gov/html/dot/downloads/misc/siferry-gtfs.zip",
    "bbox": [
     -74.072,
     40.644,
@@ -7757,7 +7785,7 @@
    "id": "tompkins-consolidated-area-transit-inc-535",
    "name": "Tompkins Consolidated Area Transit Inc",
    "state": "New York",
-   "municipality": "East Ithaca",
+   "municipality": "Tompkins County",
    "mdbId": "mdb-535",
    "staticUrl": "https://s3.amazonaws.com/tcat-gtfs/tcat-ny-us.zip",
    "bbox": [
@@ -7824,7 +7852,7 @@
    "bbox": [
     -75.962,
     43.951,
-    -75.877,
+    -75.875,
     43.995
    ]
   },
@@ -7834,7 +7862,7 @@
    "state": "North Carolina",
    "municipality": "Asheville",
    "mdbId": "mdb-903",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/asheville-nc-us/asheville-nc-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/asheville-nc-us/asheville-nc-us.zip",
    "bbox": [
     -82.633,
     35.425,
@@ -7842,7 +7870,7 @@
     35.644
    ],
    "rt": {
-    "alerts": "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/asheville-nc-us/service_alerts.proto"
+    "alerts": "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/asheville-nc-us/service_alerts.proto"
    }
   },
   {
@@ -7884,7 +7912,7 @@
    "state": "North Carolina",
    "municipality": "Chapel Hill",
    "mdbId": "tld-89",
-   "staticUrl": "http://mychtransit.org/gtfs",
+   "staticUrl": "https://mychtransit.org/gtfs",
    "bbox": [
     -79.102,
     35.854,
@@ -8005,7 +8033,7 @@
    "id": "godurham-tld-98",
    "name": "GoDurham",
    "state": "North Carolina",
-   "municipality": "Durham",
+   "municipality": "Durham County",
    "mdbId": "tld-98",
    "staticUrl": "https://godurham.rideralerts.com/InfoPoint/GTFS-Zip.ashx",
    "bbox": [
@@ -8026,7 +8054,7 @@
    "state": "North Carolina",
    "municipality": "Durham",
    "mdbId": "mdb-3183",
-   "staticUrl": "http://gotriangle.org/gtfs",
+   "staticUrl": "https://gotriangle.org/gtfs",
    "bbox": [
     -79.27,
     35.633,
@@ -8087,7 +8115,7 @@
    "state": "North Carolina",
    "municipality": "Guilford County",
    "mdbId": "mdb-373",
-   "staticUrl": "http://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/5137/gtfs.zip",
+   "staticUrl": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/5137/gtfs.zip",
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "bbox": [
     -80.246,
@@ -8102,7 +8130,7 @@
    "state": "North Carolina",
    "municipality": "Nash County",
    "mdbId": "mdb-472",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/tarriver-nc-us/tarriver-nc-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/tarriver-nc-us/tarriver-nc-us.zip",
    "bbox": [
     -77.899,
     35.917,
@@ -8224,7 +8252,7 @@
    "state": "Ohio",
    "municipality": "Columbus",
    "mdbId": "mdb-404",
-   "staticUrl": "http://www.cota.com/data/cota.gtfs.zip",
+   "staticUrl": "https://www.cota.com/data/cota.gtfs.zip",
    "license": "http://www.cota.com/data",
    "bbox": [
     -83.168,
@@ -8236,25 +8264,6 @@
     "vehicles": "http://realtime.cota.com/TMGTFSRealTimeWebService/Vehicle/VehiclePositions.pb",
     "alerts": "http://realtime.cota.com/TMGTFSRealTimeWebService/Alert/Alerts.pb",
     "tripUpdates": "http://realtime.cota.com/TMGTFSRealTimeWebService/TripUpdate/TripUpdates.pb"
-   }
-  },
-  {
-   "id": "cincinnati-metro-307",
-   "name": "Cincinnati Metro",
-   "state": "Ohio",
-   "municipality": "Cincinnati",
-   "mdbId": "mdb-307",
-   "staticUrl": "http://www.go-metro.com/uploads/GTFS/google_transit_info.zip",
-   "bbox": [
-    -84.794,
-    39.064,
-    -84.26,
-    39.356
-   ],
-   "rt": {
-    "tripUpdates": "https://tmgtfsprd.sorttrpcloud.com/TMGTFSRealTimeWebService/tripupdate/tripupdates.pb",
-    "vehicles": "https://tmgtfsprd.sorttrpcloud.com/TMGTFSRealTimeWebService/vehicle/vehiclepositions.pb",
-    "alerts": "https://tmgtfsprd.sorttrpcloud.com/TMGTFSRealTimeWebService/alert/alerts.pb"
    }
   },
   {
@@ -8283,7 +8292,7 @@
    "state": "Ohio",
    "municipality": "Montgomery County",
    "mdbId": "mdb-403",
-   "staticUrl": "http://proc.greaterdaytonrta.org/gtfs/google_transit.zip",
+   "staticUrl": "https://proc.greaterdaytonrta.org/gtfs/google_transit.zip",
    "bbox": [
     -84.33,
     39.602,
@@ -8297,7 +8306,7 @@
    "state": "Ohio",
    "municipality": "Lake County",
    "mdbId": "mdb-410",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/lakecounty-oh-us/lakecounty-oh-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/lakecounty-oh-us/lakecounty-oh-us.zip",
    "bbox": [
     -81.7,
     41.498,
@@ -8414,7 +8423,7 @@
    "state": "Oklahoma",
    "municipality": "Cleveland County",
    "mdbId": "mdb-182",
-   "staticUrl": "http://www.cartgps.com/gtfs",
+   "staticUrl": "https://www.cartgps.com/gtfs",
    "bbox": [
     -97.466,
     35.183,
@@ -8526,7 +8535,7 @@
     44.678
    ],
    "rt": {
-    "alerts": "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/benton-or-us/service_alerts.proto"
+    "alerts": "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/benton-or-us/service_alerts.proto"
    }
   },
   {
@@ -8573,25 +8582,6 @@
    ]
   },
   {
-   "id": "c-tran-258",
-   "name": "C-TRAN (Clark County Public Transportation Benefit Area)",
-   "state": "Oregon",
-   "municipality": "Multnomah County",
-   "mdbId": "mdb-258",
-   "staticUrl": "https://www.c-tran.com/images/Google/GoogleTransitUpload.zip",
-   "license": "https://c-tran.com/about-c-tran/business/c-tran-gtfs-data",
-   "bbox": [
-    -122.708,
-    45.497,
-    -122.322,
-    45.867
-   ],
-   "rt": {
-    "vehicles": "http://gtfs-rt.c-tran.org/gtfsrealtime/VehiclePostions",
-    "tripUpdates": "http://gtfs-rt.c-tran.org/gtfsrealtime/TripUpdates"
-   }
-  },
-  {
    "id": "canby-area-transit-cat-252",
    "name": "Canby Area Transit (CAT)",
    "state": "Oregon",
@@ -8599,10 +8589,24 @@
    "mdbId": "mdb-252",
    "staticUrl": "https://oregon-gtfs.trilliumtransit.com/gtfs_data/canbytransit-or-us/canbytransit-or-us.zip",
    "bbox": [
-    -122.839,
-    45.152,
+    -122.835,
+    45.151,
     -122.604,
     45.36
+   ]
+  },
+  {
+   "id": "canby-ferry-605",
+   "name": "Canby Ferry",
+   "state": "Oregon",
+   "municipality": "Clackamas County",
+   "mdbId": "mdb-605",
+   "staticUrl": "https://oregon-gtfs.trilliumtransit.com/gtfs_data/canbyferry-or-us/canbyferry-or-us.zip",
+   "bbox": [
+    -122.693,
+    45.299,
+    -122.693,
+    45.301
    ]
   },
   {
@@ -8644,12 +8648,12 @@
    "state": "Oregon",
    "municipality": "Benton County",
    "mdbId": "mdb-2283",
-   "staticUrl": "http://www.corvallistransit.com/rtt/public/resource/gtfs.zip",
+   "staticUrl": "https://www.corvallistransit.com/rtt/public/resource/gtfs.zip",
    "bbox": [
     -123.325,
     44.531,
     -123.234,
-    44.615
+    44.604
    ],
    "rt": {
     "alerts": "http://www.corvallistransit.com/rtt/public/utility/gtfsrealtime.aspx/alert"
@@ -8675,7 +8679,7 @@
    "state": "Oregon",
    "municipality": "Clackamas County",
    "mdbId": "mdb-312",
-   "staticUrl": "http://oregon-gtfs.trilliumtransit.com/gtfs_data/clackamascounty-or-us/clackamascounty-or-us.zip",
+   "staticUrl": "https://oregon-gtfs.trilliumtransit.com/gtfs_data/clackamascounty-or-us/clackamascounty-or-us.zip",
    "bbox": [
     -122.626,
     45.286,
@@ -8725,9 +8729,9 @@
    "staticUrl": "https://oregon-gtfs.trilliumtransit.com/gtfs_data/hoodriver-or-us/hoodriver-or-us.zip",
    "bbox": [
     -122.563,
-    45.52,
+    45.32,
     -121.512,
-    45.715
+    45.716
    ]
   },
   {
@@ -8947,7 +8951,7 @@
    "state": "Oregon",
    "municipality": "Josephine County",
    "mdbId": "mdb-800",
-   "staticUrl": "http://oregon-gtfs.trilliumtransit.com/gtfs_data/point-or-us/point-or-us.zip",
+   "staticUrl": "https://oregon-gtfs.trilliumtransit.com/gtfs_data/point-or-us/point-or-us.zip",
    "license": "https://oregon-gtfs.trilliumtransit.com",
    "bbox": [
     -124.498,
@@ -9018,7 +9022,7 @@
    "state": "Oregon",
    "municipality": "Benton County",
    "mdbId": "mdb-2205",
-   "staticUrl": "http://www.corvallistransit.com/rtt/public/resource/gtfs_PC.zip",
+   "staticUrl": "https://www.corvallistransit.com/rtt/public/resource/gtfs_PC.zip",
    "bbox": [
     -123.377,
     44.539,
@@ -9176,14 +9180,14 @@
    "id": "sunset-empire-transportation-district-se-246",
    "name": "Sunset Empire Transportation District (SETD), Tillamook County Transportation District, Columbia County Rider",
    "state": "Oregon",
-   "municipality": "Cannon Beach",
+   "municipality": "Tillamook County",
    "mdbId": "mdb-246",
    "staticUrl": "https://oregon-gtfs.trilliumtransit.com/gtfs_data/tillamookcounty-or-us/tillamookcounty-or-us.zip",
    "bbox": [
     -124.01,
     44.925,
     -122.677,
-    46.199
+    45.898
    ]
   },
   {
@@ -9206,7 +9210,7 @@
    "state": "Oregon",
    "municipality": "Multnomah County",
    "mdbId": "mdb-247",
-   "staticUrl": "http://developer.trimet.org/schedule/gtfs.zip",
+   "staticUrl": "https://developer.trimet.org/schedule/gtfs.zip",
    "bbox": [
     -123.115,
     45.285,
@@ -9242,7 +9246,7 @@
     45.523
    ],
    "rt": {
-    "alerts": "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/washingtonparkshuttle-or-us/service_alerts.proto"
+    "alerts": "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/washingtonparkshuttle-or-us/service_alerts.proto"
    }
   },
   {
@@ -9265,7 +9269,7 @@
    "state": "Oregon",
    "municipality": "Forest Grove",
    "mdbId": "mdb-250",
-   "staticUrl": "http://ycta.connexionz.net/rtt/public/resource/gtfs.zip",
+   "staticUrl": "https://ycta.connexionz.net/rtt/public/resource/gtfs.zip",
    "bbox": [
     -123.617,
     44.951,
@@ -9583,7 +9587,7 @@
    "id": "mid-mon-valley-transit-authority-tld-5503",
    "name": "Mid Mon Valley Transit Authority",
    "state": "Pennsylvania",
-   "municipality": "Allegheny County",
+   "municipality": "Washington County",
    "mdbId": "tld-5503",
    "staticUrl": "https://mmvta.rideralerts.com/InfoPoint/gtfs-zip.ashx",
    "bbox": [
@@ -9665,29 +9669,10 @@
    ]
   },
   {
-   "id": "pottstown-area-rapid-transit-tld-7025",
-   "name": "Pottstown Area Rapid Transit",
-   "state": "Pennsylvania",
-   "municipality": "Douglass Township",
-   "mdbId": "tld-7025",
-   "staticUrl": "https://part.rideralerts.com/InfoPoint/gtfs-zip.ashx",
-   "bbox": [
-    -75.688,
-    40.228,
-    -75.571,
-    40.334
-   ],
-   "rt": {
-    "alerts": "https://part.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert",
-    "tripUpdates": "https://part.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=TripUpdate",
-    "vehicles": "https://part.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=VehiclePosition"
-   }
-  },
-  {
    "id": "river-valley-transit-tld-4548",
    "name": "River Valley Transit",
    "state": "Pennsylvania",
-   "municipality": "Clinton County",
+   "municipality": "Lycoming County",
    "mdbId": "tld-4548",
    "staticUrl": "https://my.ridervt.com/InfoPoint/gtfs-zip.ashx",
    "bbox": [
@@ -9869,7 +9854,7 @@
    "state": "Puerto Rico",
    "municipality": "Morovis",
    "mdbId": "ntd-40117",
-   "staticUrl": "http://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11526/MUVB_GTFS.zip",
+   "staticUrl": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11526/MUVB_GTFS.zip",
    "bbox": [
     -66.432,
     18.347,
@@ -9911,7 +9896,7 @@
    "state": "Rhode Island",
    "municipality": "South County",
    "mdbId": "mdb-554",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/blockislandferry-ri-us/blockislandferry-ri-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/blockislandferry-ri-us/blockislandferry-ri-us.zip",
    "bbox": [
     -71.557,
     41.174,
@@ -9920,12 +9905,31 @@
    ]
   },
   {
+   "id": "rhode-island-public-transit-authority-624",
+   "name": "Rhode Island Public Transit Authority",
+   "state": "Rhode Island",
+   "municipality": "Providence County",
+   "mdbId": "mdb-624",
+   "staticUrl": "https://ripta.com/RIPTA-GTFS.zip",
+   "bbox": [
+    -71.83,
+    41.374,
+    -71.154,
+    42.019
+   ],
+   "rt": {
+    "tripUpdates": "http://realtime.ripta.com:81/api/tripupdates?format=gtfs.proto",
+    "alerts": "http://realtime.ripta.com:81/api/servicealerts?format=gtfs.proto",
+    "vehicles": "http://realtime.ripta.com:81/api/vehiclepositions?format=gtfs.proto"
+   }
+  },
+  {
    "id": "charleston-area-regional-transportation--352",
    "name": "Charleston Area Regional Transportation Authority (CARTA)",
    "state": "South Carolina",
    "municipality": "Berkeley County",
    "mdbId": "mdb-352",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/carta-sc-us/carta-sc-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/carta-sc-us/carta-sc-us.zip",
    "bbox": [
     -80.574,
     32.569,
@@ -9933,7 +9937,7 @@
     33.581
    ],
    "rt": {
-    "alerts": "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/carta-sc-us/service_alerts.proto"
+    "alerts": "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/carta-sc-us/service_alerts.proto"
    }
   },
   {
@@ -10002,7 +10006,7 @@
    "state": "South Carolina",
    "municipality": "Charleston County",
    "mdbId": "ntd-40206",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/tricountylink-sc-us/tricountylink-sc-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/tricountylink-sc-us/tricountylink-sc-us.zip",
    "bbox": [
     -80.574,
     32.569,
@@ -10016,7 +10020,7 @@
    "state": "Tennessee",
    "municipality": "Bristol",
    "mdbId": "mdb-238",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/bristol-va-us/bristol-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/bristol-va-us/bristol-va-us.zip",
    "bbox": [
     -82.221,
     36.594,
@@ -10058,7 +10062,7 @@
    "state": "Tennessee",
    "municipality": "Sevier County",
    "mdbId": "tld-6775",
-   "staticUrl": "http://gatlinburg.connexionz.net/rtt/public/utility/gtfs.aspx",
+   "staticUrl": "https://gatlinburg.connexionz.net/rtt/public/utility/gtfs.aspx",
    "bbox": [
     -83.529,
     35.703,
@@ -10114,7 +10118,7 @@
    "state": "Tennessee",
    "municipality": "Franklin",
    "mdbId": "mdb-361",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/tma-tn-us/tma-tn-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/tma-tn-us/tma-tn-us.zip",
    "bbox": [
     -86.903,
     35.908,
@@ -10140,7 +10144,7 @@
    "id": "knoxville-area-transit-kat-3512",
    "name": "Knoxville Area Transit (KAT)",
    "state": "Tennessee",
-   "municipality": "Knox County",
+   "municipality": "Knoxville",
    "mdbId": "mdb-3512",
    "staticUrl": "https://knoxville.syncromatics.com/gtfs",
    "license": "https://www.knoxvilletn.gov/government/opendata/knoxville_area_transit_kat_gtfs_feed",
@@ -10174,7 +10178,7 @@
    "id": "nashville-mta-wego-public-transit-360",
    "name": "Nashville MTA WeGo Public Transit",
    "state": "Tennessee",
-   "municipality": "Cheatham County",
+   "municipality": "Davidson County",
    "mdbId": "mdb-360",
    "staticUrl": "https://www.wegotransit.com/googleexport/google_transit.zip",
    "license": "https://www.wegotransit.com/contact-us/data-request-submission/",
@@ -10194,7 +10198,7 @@
    "id": "capital-metro-150",
    "name": "Capital Metro",
    "state": "Texas",
-   "municipality": "Austin",
+   "municipality": "Travis County",
    "mdbId": "mdb-150",
    "staticUrl": "https://data.texas.gov/download/r4v4-vz24/application/zip",
    "license": "https://www.capmetro.org/metrolabs/",
@@ -10211,12 +10215,12 @@
    }
   },
   {
-   "id": "citibus-569",
+   "id": "citibus-3737",
    "name": "Citibus",
    "state": "Texas",
-   "municipality": "Lubbock County",
-   "mdbId": "mdb-569",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/lubbock-tx-us/lubbock-tx-us.zip",
+   "municipality": "Lubbock",
+   "mdbId": "mdb-3737",
+   "staticUrl": "https://api.us.sparelabs.com/v1/fixedRoute/public/7d762b49-17a7-400a-b4bc-eeb204534a32/gtfs.zip",
    "bbox": [
     -101.949,
     33.487,
@@ -10244,7 +10248,7 @@
    "state": "Texas",
    "municipality": "Dallas County",
    "mdbId": "mdb-152",
-   "staticUrl": "http://www.dart.org/transitdata/latest/google_transit.zip",
+   "staticUrl": "https://www.dart.org/transitdata/latest/google_transit.zip",
    "license": "https://www.dart.org/transitdata/legalnotices.asp",
    "bbox": [
     -97.328,
@@ -10316,7 +10320,7 @@
    "state": "Texas",
    "municipality": "Tarrant County",
    "mdbId": "mdb-885",
-   "staticUrl": "http://sched.ridetm.org/gtfs/fwtatransitdata.zip",
+   "staticUrl": "https://sched.ridetm.org/gtfs/fwtatransitdata.zip",
    "license": "https://ridetrinitymetro.org/gtfs-data/",
    "bbox": [
     -97.479,
@@ -10388,7 +10392,7 @@
    "state": "Texas",
    "municipality": "Midland",
    "mdbId": "ntd-60097",
-   "staticUrl": "http://nebula.wsimg.com/d1765d43782cc9d2d026c4925e8a189b?AccessKeyId=9E919CD400BCF69A0E80&disposition=0&alloworigin=1",
+   "staticUrl": "https://nebula.wsimg.com/d1765d43782cc9d2d026c4925e8a189b?AccessKeyId=9E919CD400BCF69A0E80&disposition=0&alloworigin=1",
    "bbox": [
     -102.412,
     31.83,
@@ -10402,7 +10406,7 @@
    "state": "Texas",
    "municipality": "Balch Springs",
    "mdbId": "mdb-153",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/startransit-tx-us/startransit-tx-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/startransit-tx-us/startransit-tx-us.zip",
    "bbox": [
     -96.946,
     32.565,
@@ -10445,7 +10449,7 @@
    "state": "Texas",
    "municipality": "Bexar County",
    "mdbId": "tld-217",
-   "staticUrl": "http://www.viainfo.net/BusService/google_transit.zip",
+   "staticUrl": "https://www.viainfo.net/BusService/google_transit.zip",
    "bbox": [
     -98.743,
     29.277,
@@ -10492,7 +10496,7 @@
    "state": "Utah",
    "municipality": "St. George",
    "mdbId": "mdb-111",
-   "staticUrl": "http://www.fivecounty.utah.gov/transit/google_transit.zip",
+   "staticUrl": "https://www.fivecounty.utah.gov/transit/google_transit.zip",
    "bbox": [
     -113.68,
     37.062,
@@ -10563,7 +10567,7 @@
    "state": "Vermont",
    "municipality": "Addison County",
    "mdbId": "mdb-629",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/ccta-vt-us/ccta-vt-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/ccta-vt-us/ccta-vt-us.zip",
    "bbox": [
     -73.299,
     44.01,
@@ -10572,12 +10576,26 @@
    ]
   },
   {
+   "id": "green-mountain-community-network-gmcn-539",
+   "name": "Green Mountain Community Network (GMCN)",
+   "state": "Vermont",
+   "municipality": "Bennington County",
+   "mdbId": "mdb-539",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/greenmtncn-vt-us/greenmtncn-vt-us.zip",
+   "bbox": [
+    -73.247,
+    42.695,
+    -72.852,
+    43.189
+   ]
+  },
+  {
    "id": "marble-valley-regional-transit-district--430",
    "name": "Marble Valley Regional Transit District (MVRTD)",
    "state": "Vermont",
    "municipality": "Addison County",
    "mdbId": "mdb-430",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/thebus-vt-us/thebus-vt-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/thebus-vt-us/thebus-vt-us.zip",
    "bbox": [
     -73.276,
     43.164,
@@ -10617,7 +10635,7 @@
    "id": "rural-community-transportation-rct-2882",
    "name": "Rural Community Transportation (RCT)",
    "state": "Vermont",
-   "municipality": "Saint Johnsbury",
+   "municipality": "Stowe",
    "mdbId": "mdb-2882",
    "staticUrl": "https://data.trilliumtransit.com/gtfs/ruralcommunity-vt-us/ruralcommunity-vt-us--flex-v2.zip",
    "bbox": [
@@ -10633,7 +10651,7 @@
    "state": "Vermont",
    "municipality": "Addison County",
    "mdbId": "mdb-852",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/trivalleytransit-vt-us/trivalleytransit-vt-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/trivalleytransit-vt-us/trivalleytransit-vt-us.zip",
    "bbox": [
     -73.263,
     43.606,
@@ -10647,7 +10665,7 @@
    "state": "Vermont",
    "municipality": "Manchester",
    "mdbId": "mdb-450",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/vttranslines-vt-us/vttranslines-vt-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/vttranslines-vt-us/vttranslines-vt-us.zip",
    "bbox": [
     -73.809,
     42.641,
@@ -10675,7 +10693,7 @@
    "state": "Virginia",
    "municipality": "Altavista",
    "mdbId": "mdb-882",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/altavista-va-us/altavista-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/altavista-va-us/altavista-va-us.zip",
    "bbox": [
     -79.304,
     37.11,
@@ -10707,7 +10725,7 @@
    "state": "Virginia",
    "municipality": "Gloucester County",
    "mdbId": "mdb-224",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/baytransit-va-us/baytransit-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/baytransit-va-us/baytransit-va-us.zip",
    "bbox": [
     -76.995,
     37.26,
@@ -10730,12 +10748,26 @@
    ]
   },
   {
+   "id": "blacksburg-transit-1189",
+   "name": "Blacksburg Transit",
+   "state": "Virginia",
+   "municipality": "Montgomery County",
+   "mdbId": "mdb-1189",
+   "staticUrl": "https://www.bt4uclassic.org/gtfs/google_transit.zip",
+   "bbox": [
+    -80.453,
+    37.126,
+    -80.352,
+    37.256
+   ]
+  },
+  {
    "id": "blackstone-area-bus-service-235",
    "name": "Blackstone Area Bus Service",
    "state": "Virginia",
    "municipality": "Nottoway County",
    "mdbId": "mdb-235",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/blackstone-va-us/blackstone-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/blackstone-va-us/blackstone-va-us.zip",
    "bbox": [
     -78.551,
     36.749,
@@ -10806,7 +10838,7 @@
    "state": "Virginia",
    "municipality": "Prince Edward County",
    "mdbId": "mdb-461",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/farmville-va-us/farmville-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/farmville-va-us/farmville-va-us.zip",
    "bbox": [
     -78.681,
     37.088,
@@ -10848,7 +10880,7 @@
    "state": "Virginia",
    "municipality": "Tazewell County",
    "mdbId": "mdb-611",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/grahamtransit-va-us/grahamtransit-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/grahamtransit-va-us/grahamtransit-va-us.zip",
    "bbox": [
     -81.346,
     37.232,
@@ -10862,7 +10894,7 @@
    "state": "Virginia",
    "municipality": "",
    "mdbId": "mdb-381",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/gltc-lynchburg-va-us/gltc-lynchburg-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/gltc-lynchburg-va-us/gltc-lynchburg-va-us.zip",
    "bbox": [
     -79.25,
     37.33,
@@ -10876,7 +10908,7 @@
    "state": "Virginia",
    "municipality": "Emporia",
    "mdbId": "mdb-463",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/get-va-us/get-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/get-va-us/get-va-us.zip",
    "bbox": [
     -77.564,
     36.678,
@@ -10962,7 +10994,7 @@
    "state": "Virginia",
    "municipality": "Washington County",
    "mdbId": "mdb-334",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/districtthree-va-us/districtthree-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/districtthree-va-us/districtthree-va-us.zip",
    "bbox": [
     -82.227,
     36.588,
@@ -10990,7 +11022,7 @@
    "state": "Virginia",
    "municipality": "Prince William County",
    "mdbId": "mdb-1156",
-   "staticUrl": "http://omniride.com/omniride/assets/File/google_transit.zip",
+   "staticUrl": "https://omniride.com/omniride/assets/File/google_transit.zip",
    "license": "https://www.omniride.com/contact/developer-tools/",
    "bbox": [
     -78.196,
@@ -11005,7 +11037,7 @@
    "state": "Virginia",
    "municipality": "Petersburg",
    "mdbId": "mdb-591",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/petersburg-va-us/petersburg-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/petersburg-va-us/petersburg-va-us.zip",
    "bbox": [
     -77.487,
     37.147,
@@ -11033,7 +11065,7 @@
    "state": "Virginia",
    "municipality": "Accomack County",
    "mdbId": "mdb-828",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/ponyexpress-va-us/ponyexpress-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/ponyexpress-va-us/ponyexpress-va-us.zip",
    "bbox": [
     -75.405,
     37.902,
@@ -11075,7 +11107,7 @@
    "state": "Virginia",
    "municipality": "Clifton Forge",
    "mdbId": "mdb-832",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/radar-va-us/radar-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/radar-va-us/radar-va-us.zip",
    "bbox": [
     -80.022,
     36.627,
@@ -11117,7 +11149,7 @@
    "state": "Virginia",
    "municipality": "Exmore",
    "mdbId": "mdb-819",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/startransit-va-us/startransit-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/startransit-va-us/startransit-va-us.zip",
    "bbox": [
     -76.021,
     37.133,
@@ -11159,7 +11191,7 @@
    "state": "Virginia",
    "municipality": "Culpeper County",
    "mdbId": "mdb-621",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/vatransit-va-us/vatransit-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/vatransit-va-us/vatransit-va-us.zip",
    "bbox": [
     -78.677,
     38.029,
@@ -11215,7 +11247,7 @@
    "state": "Virginia",
    "municipality": "Frederick County",
    "mdbId": "mdb-608",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/wintran-va-us/wintran-va-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/wintran-va-us/wintran-va-us.zip",
    "bbox": [
     -78.268,
     39.036,
@@ -11227,7 +11259,7 @@
    "id": "ben-franklin-transit-2122",
    "name": "Ben Franklin Transit",
    "state": "Washington",
-   "municipality": "Benton City",
+   "municipality": "Benton County",
    "mdbId": "mdb-2122",
    "staticUrl": "https://myride.bft.org/Static/google_transit.zip",
    "bbox": [
@@ -11243,6 +11275,25 @@
    }
   },
   {
+   "id": "c-tran-258",
+   "name": "C-TRAN (Clark County Public Transportation Benefit Area)",
+   "state": "Washington",
+   "municipality": "Clark County",
+   "mdbId": "mdb-258",
+   "staticUrl": "https://www.c-tran.com/images/Google/GoogleTransitUpload.zip",
+   "license": "https://c-tran.com/about-c-tran/business/c-tran-gtfs-data",
+   "bbox": [
+    -122.708,
+    45.497,
+    -122.322,
+    45.867
+   ],
+   "rt": {
+    "vehicles": "https://gtfs-rt.c-tran.org/gtfsrealtime/VehiclePostions",
+    "tripUpdates": "https://gtfs-rt.c-tran.org/gtfsrealtime/TripUpdates"
+   }
+  },
+  {
    "id": "central-puget-sound-regional-transit-aut-ntd-40-1",
    "name": "Central Puget Sound Regional Transit Authority",
    "state": "Washington",
@@ -11254,6 +11305,20 @@
     47.592,
     -121.601,
     48.279
+   ]
+  },
+  {
+   "id": "central-puget-sound-regional-transit-aut-ntd-40-2",
+   "name": "Central Puget Sound Regional Transit Authority",
+   "state": "Washington",
+   "municipality": "Tacoma",
+   "mdbId": "ntd-40-2",
+   "staticUrl": "https://www.soundtransit.org/GTFS-PT/gtfs.zip",
+   "bbox": [
+    -122.64,
+    47.069,
+    -122.185,
+    47.621
    ]
   },
   {
@@ -11393,7 +11458,7 @@
    "state": "Washington",
    "municipality": "Everett",
    "mdbId": "mdb-3038",
-   "staticUrl": "https://everett.prod.mapstrat.com/current/google_transit.zip",
+   "staticUrl": "https://everett.mapstrat.com/current/google_transit.zip",
    "bbox": [
     -122.306,
     47.88,
@@ -11438,7 +11503,7 @@
    "id": "intercity-transit-266",
    "name": "Intercity Transit",
    "state": "Washington",
-   "municipality": "Joint Base Lewis-McChord",
+   "municipality": "Olympia",
    "mdbId": "mdb-266",
    "staticUrl": "https://its.rideralerts.com/InfoPoint/gtfs-zip.ashx",
    "bbox": [
@@ -11473,7 +11538,7 @@
    "state": "Washington",
    "municipality": "Jefferson County",
    "mdbId": "mdb-838",
-   "staticUrl": "http://mjcaction.com/MJC_GTFS_Public/jefferson_google_transit.zip",
+   "staticUrl": "https://mjcaction.com/MJC_GTFS_Public/jefferson_google_transit.zip",
    "bbox": [
     -124.423,
     47.459,
@@ -11520,7 +11585,7 @@
    "state": "Washington",
    "municipality": "Cowlitz County",
    "mdbId": "mdb-568",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/lowercolumbiacap-wa-us/lowercolumbiacap-wa-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/lowercolumbiacap-wa-us/lowercolumbiacap-wa-us.zip",
    "bbox": [
     -122.935,
     45.691,
@@ -11590,7 +11655,7 @@
    "state": "Washington",
    "municipality": "Klickitat County",
    "mdbId": "mdb-580",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/mountadams-wa-us/mountadams-wa-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/mountadams-wa-us/mountadams-wa-us.zip",
    "bbox": [
     -122.65,
     45.533,
@@ -11688,7 +11753,7 @@
    "state": "Washington",
    "municipality": "Cowlitz County",
    "mdbId": "mdb-259",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/rivercitiestransit-wa-us/rivercitiestransit-wa-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/rivercitiestransit-wa-us/rivercitiestransit-wa-us.zip",
    "bbox": [
     -123.023,
     45.69,
@@ -11716,7 +11781,7 @@
    "state": "Washington",
    "municipality": "Tenino",
    "mdbId": "mdb-822",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/thurston-wa-us/thurston-wa-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/thurston-wa-us/thurston-wa-us.zip",
    "bbox": [
     -123.171,
     46.711,
@@ -11838,7 +11903,7 @@
    "state": "Washington",
    "municipality": "King County",
    "mdbId": "mdb-267",
-   "staticUrl": "http://metro.kingcounty.gov/GTFS/google_transit.zip",
+   "staticUrl": "https://metro.kingcounty.gov/GTFS/google_transit.zip",
    "bbox": [
     -122.507,
     47.189,
@@ -11864,7 +11929,7 @@
    "id": "spokane-transit-authority-sta-290",
    "name": "Spokane Transit Authority (STA)",
    "state": "Washington",
-   "municipality": "Airway Heights",
+   "municipality": "Spokane County",
    "mdbId": "mdb-290",
    "staticUrl": "https://www.spokanetransit.com/gtfs",
    "bbox": [
@@ -11927,7 +11992,7 @@
    "state": "Washington",
    "municipality": "Union Gap",
    "mdbId": "mdb-277",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/uniongap-wa-us/uniongap-wa-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/uniongap-wa-us/uniongap-wa-us.zip",
    "bbox": [
     -120.531,
     46.536,
@@ -11960,7 +12025,7 @@
    "state": "Washington",
    "municipality": "Longview",
    "mdbId": "mdb-249",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/wotm-wa-us/wotm-wa-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/wotm-wa-us/wotm-wa-us.zip",
    "bbox": [
     -123.805,
     46.12,
@@ -12119,20 +12184,6 @@
    }
   },
   {
-   "id": "west-virginia-university-morgantown-pers-tld-7068_1",
-   "name": "West Virginia University Morgantown Personal Rapid Transit",
-   "state": "West Virginia",
-   "municipality": "Monongalia County",
-   "mdbId": "tld-7068_1",
-   "staticUrl": "https://prt.wvu.edu/files/d/fcc4abeb-9e23-477b-b648-30623cb8ad80/gtfs-3.zip",
-   "bbox": [
-    -79.973,
-    39.63,
-    -79.956,
-    39.655
-   ]
-  },
-  {
    "id": "beloit-transit-system-tld-77",
    "name": "Beloit Transit System",
    "state": "Wisconsin",
@@ -12180,7 +12231,7 @@
    "state": "Wisconsin",
    "municipality": "Winnebago County",
    "mdbId": "mdb-397",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/oshkosh-wi-us/oshkosh-wi-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/oshkosh-wi-us/oshkosh-wi-us.zip",
    "bbox": [
     -88.616,
     43.982,
@@ -12194,7 +12245,7 @@
    "state": "Wisconsin",
    "municipality": "Janesville",
    "mdbId": "mdb-393",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/jts-wi-us/jts-wi-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/jts-wi-us/jts-wi-us.zip",
    "bbox": [
     -89.066,
     42.497,
@@ -12208,7 +12259,7 @@
    "state": "Wisconsin",
    "municipality": "Marathon County",
    "mdbId": "mdb-830",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/wausau-wi-us/wausau-wi-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/wausau-wi-us/wausau-wi-us.zip",
    "bbox": [
     -89.681,
     44.931,
@@ -12222,7 +12273,7 @@
    "state": "Wisconsin",
    "municipality": "Dane County",
    "mdbId": "mdb-394",
-   "staticUrl": "http://transitdata.cityofmadison.com/GTFS/mmt_gtfs.zip",
+   "staticUrl": "https://transitdata.cityofmadison.com/GTFS/mmt_gtfs.zip",
    "bbox": [
     -89.564,
     42.987,
@@ -12260,7 +12311,7 @@
    "state": "Wisconsin",
    "municipality": "Sheboygan County",
    "mdbId": "mdb-399",
-   "staticUrl": "http://data.trilliumtransit.com/gtfs/sheboygan-wi-us/sheboygan-wi-us.zip",
+   "staticUrl": "https://data.trilliumtransit.com/gtfs/sheboygan-wi-us/sheboygan-wi-us.zip",
    "bbox": [
     -87.824,
     43.702,
