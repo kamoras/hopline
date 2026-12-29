@@ -6,7 +6,7 @@
  *
  * One source failing (a feed down, a key missing) never stops the others: it is reported and its old data is kept.
  * Exits non-zero only when nothing at all could be refreshed. Sources that need a key are skipped when it is not set.
- * Hartford Line and Shore Line East have no public download (their files are provided by hand), so they are not here.
+ * Shore Line East comes from Amtrak's public GTFS and the Hartford Line from CT DOT's, so both are refreshed like the rest.
  */
 import { spawnSync } from "node:child_process";
 
@@ -27,6 +27,9 @@ const SOURCES: Source[] = [
   { id: "njt-bus", script: "data:njt-bus" },
   { id: "subway", script: "data:subway" },
   { id: "amtrak", script: "data:amtrak" },
+  // Connecticut rail: timetable only (no public live feed), so a stale schedule would make these trains disappear.
+  { id: "shoreline-east", script: "data:shoreline-east" },
+  { id: "hartford-line", script: "data:hartford-line" },
   { id: "marc", script: "data:marc" },
   { id: "vre", script: "data:vre" },
   { id: "mbta-cr", script: "data:mbta-cr" },

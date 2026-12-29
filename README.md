@@ -41,7 +41,7 @@ HOPLINE_DEMO=1 npm run dev
 | `npm test` | Unit tests (Vitest) |
 | `npm run lint` · `npm run typecheck` | ESLint · TypeScript |
 | `npm run data:mnr` | Regenerate Metro-North schedule data from official GTFS (also `data:mbta-bus`, `data:septa-bus`, `data:wmata-bus`, `data:mta-bus`, `data:mbta-cr`, `data:lirr`, `data:septa-rail`, `data:septa-metro`, `data:nyc-ferry`, `data:nyc-sif`, `data:mbta-ferry`, `data:cttransit`, `data:norwalk`, `data:hart`, `data:portland-me`, `data:prt-bus`, `data:prt-rail`, `data:fairfax-connector`, `data:dash`, `data:lanta`, `data:barta`, `data:red-rose`, `data:rabbittransit`, `data:nywaterway`, `data:seastreak`, `data:statue-ferries`, `data:roosevelt-tram`, `data:mbta-subway`, `data:wmata` (needs `WMATA_API_KEY`, or `-- --zip`), `data:marc`, `data:vre`, `data:njt`, `data:njt-light-rail`, `data:njt-bus`) |
-| `npm run data:shoreline-east -- --zip feed.zip` | Build Shore Line East timetable data from a GTFS zip (also `data:hartford-line`, and `data:amtrak` for Amtrak's track geometry) |
+| `npm run data:shoreline-east` | Build Shore Line East timetable data from Amtrak's GTFS, or add `-- --zip feed.zip` for a local copy (also `data:hartford-line`, and `data:amtrak` for Amtrak's track geometry) |
 | `npm run a11y` | Accessibility audit (Lighthouse, must score 100); builds in demo mode with a blank map, then audits mobile-light and desktop-dark |
 
 ## Deploying on Vercel
