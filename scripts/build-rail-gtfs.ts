@@ -81,6 +81,11 @@ interface Agency {
   clipTo?: [number, number, number, number];
   /** Keep only track geometry (no trips or stations), for operators whose trips come from a live feed. */
   linesOnly?: boolean;
+  /**
+   * Fail rather than write a schedule with no trips, so the old data is kept (the weekly refresh reports the failure).
+   * For timetable-only operators in a shared feed, where a renumbered route would otherwise make every train vanish.
+   */
+  requireTrips?: boolean;
 }
 
 const AGENCIES: Record<string, Agency> = {
@@ -92,17 +97,20 @@ const AGENCIES: Record<string, Agency> = {
     // The name Amtrak uses for the same station, so each is listed once.
     stationNames: { "Penn Station": "New York Penn" },
   },
-  // Both live in other feeds: Shore Line East is route 42948 of Amtrak's GTFS, the Hartford Line has CT DOT's own.
+  // CTtransit's developer page (cttransit.com/about/developers) lists both: Shore Line East is route 42948 of Amtrak's
+  // GTFS, and the Hartford Line has CT DOT's own feed.
   "shoreline-east": {
-    url: process.env.SHORELINE_EAST_GTFS_URL,
+    url: process.env.SHORELINE_EAST_GTFS_URL ?? "https://content.amtrak.com/content/gtfs/GTFS.zip",
     routes: ["42948"],
+    requireTrips: true,
     style: { name: "Shore Line East", color: "#1b7f4b" },
     stationNames: { STS: "New Haven-State St" },
     // This feed has no geometry for it, but it runs on the Northeast Corridor: borrow Northeast Regional and Acela track.
     trackFrom: ["88", "40751"],
   },
   "hartford-line": {
-    url: process.env.HARTFORD_LINE_GTFS_URL,
+    url: process.env.HARTFORD_LINE_GTFS_URL ?? "https://ctrides.com/hlgtfs.zip",
+    requireTrips: true,
     numberPrefix: /^CTrail\s+/i,
     headsignPrefix: /^(north|south)bound to /i,
     stationNames: { "New Haven Union Station": "New Haven", "State Street Station": "New Haven-State St" },
@@ -847,6 +855,12 @@ async function main() {
       ...(agency.routeShort?.[r.route_id!] ? { short: agency.routeShort[r.route_id!] } : {}), // a chosen badge beats the feed's
       ...(agency.routeTextColor && r.route_text_color ? { text: `#${r.route_text_color}` } : {}),
     };
+  }
+
+  // A feed that no longer has this agency's trips (a renumbered route, a timetable not published yet) must not replace
+  // the bundled schedule with an empty one: fail instead, so the weekly refresh keeps the old data.
+  if (agency.requireTrips && Object.keys(trips).length === 0) {
+    throw new Error(`No trips for ${agencyId} in the next ${days} days of this feed; the bundled data was left unchanged`);
   }
 
   mkdirSync(OUT_DIR, { recursive: true });
