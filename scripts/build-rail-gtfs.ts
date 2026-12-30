@@ -111,6 +111,8 @@ const AGENCIES: Record<string, Agency> = {
   "hartford-line": {
     url: process.env.HARTFORD_LINE_GTFS_URL ?? "https://ctrides.com/hlgtfs.zip",
     requireTrips: true,
+    // The feed gives the line's color as white, which would hide its track and badge.
+    style: { color: "#ea0d2a" },
     numberPrefix: /^CTrail\s+/i,
     headsignPrefix: /^(north|south)bound to /i,
     stationNames: { "New Haven Union Station": "New Haven", "State Street Station": "New Haven-State St" },
